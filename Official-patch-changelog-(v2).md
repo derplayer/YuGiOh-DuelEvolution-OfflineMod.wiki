@@ -912,54 +912,57 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
 <details>
   <summary>Click to expand</summary>
 
-  $\color{gray}{\textsf{A bit of advice, make sure you manually restart after the update; for me there were two updates, first a 20 meg one, followed by a 9 meg one. I’ve played previously when an update didn’t complete with weird text results.}}$
+  A bit of advice, make sure you manually restart after the update; for me there were two updates, first a 20 meg one, followed by a 9 meg one. I’ve played previously when an update didn’t complete with weird text results.
   
-  $\color{blue}{\textsf{Two new clothing additions}}$, not sure of what they are called yet Not Available yet, It’s Johan and Johnouchi’s Cloth, Maybe in the future NPC will award you their cloth.
+  Two new clothing additions, not sure of what they are called yet Not Available yet, It’s Johan and Johnouchi’s Cloth, Maybe in the future NPC will award you their cloth.
   
-  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/img143.imageshack.us/img143/1316/johanandersonclothft7.png)
+  ![Jesse’s Garms](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/avatar-part-johan-suit.jpg)
   
-  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/img297.imageshack.us/img297/5599/johnoucihkatsuyaclothwb5.png)
+  ![Joey’s Garms](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/avatar-part-katsuya-suit.jpg)
   
   If you are curious on that t-shirt design here is a better image:
   
-  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i8.tinypic.com/8g3yiqf.jpg)
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/katsuya-cloth-detail.jpg)
   
   The logo on the blue and white t-shirt is some short of reference to the “Konami Code” or like a lot of people knows it as the “Contra Code”. The Konami code is Up, Up, Down, Down, Left, Right, Left, Right, B, A and Start. (Thanks to Kaido for pointing this out).
   
-  There is also a $\color{blue}{\textsf{New Avatar Pieces}}$ (Scapegoat’s Avatar), which seems to be referred to in the code as ‘Afro Lvl 4’ (Personally I think it looks like a sheep creature, brain hugger) Look like’s all of this are Hat/Avatar’s Part on character head.
+  There is also a New Avatar Pieces (Scapegoat’s Avatar), which seems to be referred to in the code as ‘Afro LV 4′ (Personally I think it looks like a sheep creature, brain hugger) Look like’s all of this are Hat/Avatar’s Part on character head.
   
-  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/img90.imageshack.us/img90/440/scapegoatavatar1lr0.png)
+  ![hair style afro lv4 color1](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/afro-lv4-color-1.jpg)
   
-  ![image](https://web.archive.org/web/2012/img87.imageshack.us/img87/8506/scapegoatavatarad2.jpg)
+  ![hair style afro lv4 color2](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/afro-lv4-color-2.jpg)
   
-  ![image](https://web.archive.org/web/2012/img87.imageshack.us/img87/7422/scapegoatavatar2zi9.jpg)
+  ![hair style afro lv4 color3](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/afro-lv4-color-3.jpg)
   
-  ![image](https://web.archive.org/web/2012/img89.imageshack.us/img89/4442/scapegoatavatar3xb7.jpg)
+  ![hair style afro lv4 color4](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/afro-lv4-color-4.jpg)
   
-  ![image](https://web.archive.org/web/2012/img100.imageshack.us/img100/8100/scapegoatavatar4ri5.jpg)
+  ![hair style afro lv4 color5](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/afro-lv4-color-5.jpg)
   
-  ![image](https://web.archive.org/web/2012/img292.imageshack.us/img292/3404/scapegoatavatar5yg4.jpg)
+  ![hair style afro lv4 color6](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/afro-lv4-color-6.jpg)
   
-  $\color{blue}{\textsf{Something interesting}}$, This Avatar’s Part look like It’s Rare Hunter avatar’s or maybe It’s NDS Qualifier’s Robe for NDS World Championship 2008 Qualifiers or new npc.
+  Something interesting, This Avatar’s Part look like It’s Rare Hunter avatar’s or maybe It’s NDS Qualifier’s Robe for NDS World Championship 2008 Qualifiers or new npc.
   
-  ![image](https://web.archive.org/web/2012/img242.imageshack.us/img242/552/avatarsrarehunteruc9.png)
+  ![rare hunter suit](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/chibi-rare-hunter-suit.jpg)
   
-  $\color{blue}{\textsf{New chibi}}$ (the pictures used when you are running around) have been added to support the above clothes, as well as extra ones – possibly
+  New chibi (the pictures used when you are running around) have been added to support the above clothes, as well as extra ones - possibly
   
-  $\color{blue}{\textsf{Upcoming NPCS From YU-GI-OH and YU-GI-OH GX Series}}$
+  Upcoming NPCS From YU-GI-OH and YU-GI-OH GX Series
   
-  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i7.tinypic.com/6sjzk7b.png) ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i10.tinypic.com/6tndk52.png) ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i1.tinypic.com/6kymc1w.png) ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i12.tinypic.com/720f5p2.png) ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i10.tinypic.com/7xv1xfa.png) ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i2.tinypic.com/8fchmiv.png)
+  ![npc chibi kaiser ryo](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-kaiser.jpg) ![npc chibi edo phoenix](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-edo-phoenix.jpg) ![npc chibi jim crocodile](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-jim.jpg)
+  
+  ![npc chibi marik](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-marik.jpg) ![npc chibi bakura](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-bakura.jpg) ![npc chibi mai](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-mai.jpg)
   
   Kaiser’s Ryo, Edo Phoenix, Jim Crocodile Cook, Marik Ishtar, Bakura Ryo, Kujaku Mai (I really hate dub name)
   
-  There doesn’t seem to be any new cards added, although there is a new reptile/dinosaur recipe – possibly for a tackleberry npc, or a structure deck. I’ll list the cards in additional comments.
+  There doesn’t seem to be any new cards added, although there is a new reptile/dinosaur recipe - possibly for a tackleberry npc, or a structure deck. I’ll list the cards in additional comments.
   
   Now It’s confirm on Konami Style New Duel Pass is Rainbow Explosion
   http://www.konamistyle.jp/ecitem/item46208.html
   
-  Now $\color{gray}{\textsf{Duel Log from previous Jump Festa 2008 are available,}}$ This event got sponsored by Korea. The Final got 60 Duel Pass+Nintendo DS Lite+ other thing.
+  **NowDuel Log from previous Jump Festa 2008 are available, This event got sponsored by Korea. The Final got 60 Duel Pass+Nintendo DS Lite+ other thing.**
   
   **From** : http://yowiki.yugioh-portal.net/
+
 </details>
 
 # Patch From Konami on 18 January 2008
