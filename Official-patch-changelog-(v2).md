@@ -278,19 +278,819 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
 </details>
 
 # Patch From Konami on 31 August 2007
+<details>
+  <summary>Click to expand</summary>
+
+  This patch seems to primarily add more content for upcoming npcs and shops.
+  
+  In particular three cards have been added
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i4.tinypic.com/4mkfrs5.png)
+  
+**ONE IMAGE IS MISSING (NOT BACKED UP)**
+  
+  ![image](https://web.archive.org/web/2012/i17.tinypic.com/4u4jq6o.png)
+  
+  Kaibaman in particular is a card made for Seto Kaiba and his Blue-eyes white dragons.
+  
+  -Further npc quotes have been added for in-duel commentary, demonstrating that Konami will have a wide range of decks for its bots.
+  -Extra images of playing character with the white uniforms animations have been added, so using them walking around is now possible. Im guessing these will be available from the shops, probably along with the cyclone black disk judging from the shop buy buttons.
+  These animations are referred to in the code as ‘chibi’; which I think means ‘small’ or ‘child’ in japanese. (Just another example of untranslated language, like in your profile directory there is a file called ‘kaban’, or ‘suitcase’ in japanese – it defines what decks you have out)
+  
+  $\color{blue}{\textsf{-Lastly the script for shops has been better defined, confirming that the currency will be mp. In places in the code MP=mileage points;}}$ maybe there will be new ways to earn it ?
+  
+**Shop quotes:**
+
+**“Hello There.”**
+
+**“So, what’s it you’re after… Ho ho.”**
+
+**“That’ll be @@dMP. You all right with that?”**
+
+**“I’m afraid you’re short on points.”**
+
+**“Ho ho ho… See you again soon!”**
+
+**“Hello.”**
+
+**“How can I help? Hard Decision? Just take your time.”**
+
+**“That will be @@dMP. Is that OK?”**
+
+**“Sorry, I’m afraid you’re a bit short. ”**
+
+**“Thank you! Please come by again.”**
+  
+  The double up in quotes is because there will be two shops.
+</details>
+
 # Patch From Konami on 07 September 2007
+<details>
+  <summary>Click to expand</summary>
+
+  The new update (amongst other things) has enabled the following cards:
+
+  ** IMAGES NOT BACKED UP **
+
+  ![image](https://web.archive.org/web/2012/i9.tinypic.com/4v7ajqg.png) ![image](https://web.archive.org/web/2012/i7.tinypic.com/4y5mru0.png) ![image](https://web.archive.org/web/2012/i6.tinypic.com/6c58xsw.png)
+  
+  ![image](https://web.archive.org/web/2012/i10.tinypic.com/6gx3t74.png) ![image](https://web.archive.org/web/2012/i6.tinypic.com/6cfjlz9.png) ![image](https://web.archive.org/web/2012/i16.tinypic.com/6fsbzns.png)
+  
+  ![image](https://web.archive.org/web/2012/i17.tinypic.com/4vdmcxt.png) ![image](https://web.archive.org/web/2012/i18.tinypic.com/4t50ldy.png) ![image](https://web.archive.org/web/2012/i8.tinypic.com/5zmrk91.png)
+  
+  ![image](https://web.archive.org/web/2012/i9.tinypic.com/507t4d0.png) ![image](https://web.archive.org/web/2012/i18.tinypic.com/4pv9c9i.png) ![image](https://web.archive.org/web/2012/i1.tinypic.com/6gvze68.png)
+  
+  ![image](https://web.archive.org/web/2012/i14.tinypic.com/61mis21.png) ![image](https://web.archive.org/web/2012/i2.tinypic.com/4unx555.png) ![image](https://web.archive.org/web/2012/i1.tinypic.com/673krya.png)
+  
+  ![image](https://web.archive.org/web/2012/i4.tinypic.com/6gxs382.png) ![image](https://web.archive.org/web/2012/i13.tinypic.com/6asujvo.png) ![image](https://web.archive.org/web/2012/i6.tinypic.com/6gntlkz.png)
+  
+  ![image](https://web.archive.org/web/2012/i18.tinypic.com/68a1sfl.png) ![image](https://web.archive.org/web/2012/i19.tinypic.com/4yjcyeq.png) ![image](https://web.archive.org/web/2012/i13.tinypic.com/6446reg.png)
+  
+  ![image](https://web.archive.org/web/2012/i19.tinypic.com/6d2lxdv.png) ![image](https://web.archive.org/web/2012/i1.tinypic.com/6gcmfbs.png) ![image](https://web.archive.org/web/2012/i8.tinypic.com/5yl9t7l.png)
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i11.tinypic.com/6cy5qtj.png) ![image](https://web.archive.org/web/2012/i7.tinypic.com/2s984l1.png)
+  
+  It appears that these cards were added to help give npcs the edge at higher levels ….
+</details>
+
 # Patch From Konami on 13 Sept 2007
+<details>
+  <summary>Click to expand</summary>
+
+  Looks like two new npcs will be appearing soon, First is $\color{blue}{\textsf{Johan Anderson}}$North School Champion from Anime YU-GI-OH Duel Monster GX , The second is $\color{blue}{\textsf{Johnouchi Katsuya}}$!
+  
+  ![image](https://i0.wp.com/i269.photobucket.com/albums/jj59/theothespirit/4pj7fao.png)
+  
+  ![image](https://i0.wp.com/i269.photobucket.com/albums/jj59/theothespirit/6bvbsl5.png)
+  
+  No changes to the data files yet for profiles (the japanese and korean data were altered but I’m assuming its typos as I dont read that language !)
+  
+  Four new cards were also added It’s next GS and DT Cards, the last one has already been mentioned in the previous post.
+  
+  ![image](https://i0.wp.com/i269.photobucket.com/albums/jj59/theothespirit/63jqqfc.png) ![image](https://i0.wp.com/i269.photobucket.com/albums/jj59/theothespirit/6ayy1eb.png)
+  
+  ![image](https://i0.wp.com/i269.photobucket.com/albums/jj59/theothespirit/4qder6r.png) ![image](https://i0.wp.com/i269.photobucket.com/albums/jj59/theothespirit/4oufi49.png)
+  
+  None of these cards can be selected as TP prizes.
+  
+  $\color{gray}{\textsf{Add new NPC}}$$\color{gray}{\textsf{(available now) Kyoko and}}$$\color{blue}{\textsf{$\color{gray}{\textsf{Miss Shadow and There are more, NPC change spot and some NPC got remove from game}}$}}$maybe they will change every week for more information about old NPC that remove from game now and new NPC you can go to see it on https://duelevolution.wordpress.com/2007/09/12/npc-award/ there is 3 link to check it every week.
+  
+  ![image](https://i0.wp.com/i269.photobucket.com/albums/jj59/theothespirit/6gb5bpt.png)
+  
+  ![image](https://i0.wp.com/i269.photobucket.com/albums/jj59/theothespirit/66kul3k.png)
+  
+  Now Konami update Picture of $\color{blue}{\textsf{Duel Pass Legend Ojamaster}}$
+  
+  ![image](https://i0.wp.com/i269.photobucket.com/albums/jj59/theothespirit/6gv1orc.jpg)
+  
+  Maybe confirming info about this Duel Pass will come with This month V-Jump.
+</details>
+
 # Patch From Konami on 28 September 2007
+<details>
+  <summary>Click to expand</summary>
+
+  **$\color{gray}{\textbf{They add a lot of Uniform/Suit into data (a lot of Character Uniform), Here it is.}}$**
+  
+  **$\color{blue}{\textbf{Male Uniform/Suit}}$**
+  
+  $\color{blue}{\textsf{Osiris Red uniform and Black Uniform}}$ $\color{blue}{\textsf{a same uniform Judai and Manjoume wear.}}$
+  
+  ![image](https://web.archive.org/web/2012/i24.tinypic.com/34nqqrm.png)
+  
+  ![image](https://web.archive.org/web/2012/i20.tinypic.com/erhk3l.png)
+  
+  $\color{blue}{\textsf{Black Cloth}}$ $\color{blue}{\textsf{(Mutoh Yugi’s Cloth)}}$
+  
+  ![image](https://web.archive.org/web/2012/i21.tinypic.com/o8yznt.png)
+  
+  $\color{blue}{\textsf{White Suit}}$
+  
+  ![image](https://web.archive.org/web/2012/i20.tinypic.com/2exnii9.png)
+  
+  **$\color{blue}{\textbf{Female Uniform/Suit}}$**
+  
+  $\color{blue}{\textsf{Osiris Red Uniform New Style}}$
+  
+  ![image](https://web.archive.org/web/2012/i22.tinypic.com/2vi37sz.png)
+  
+  $\color{blue}{\textsf{Ra Yellow Uniform New Style}}$
+  
+  ![image](https://web.archive.org/web/2012/i24.tinypic.com/2nb9d6x.png)
+  
+  $\color{blue}{\textsf{Obelisk Blue Uniform New Style}}$
+  
+  ![image](https://web.archive.org/web/2012/i23.tinypic.com/jszfnn.png)
+  
+  $\color{blue}{\textsf{Yellow Cloth (Anzu’s Cloth)}}$
+  
+  ![image](https://web.archive.org/web/2012/i20.tinypic.com/11b6gpw.png)
+  
+  They also add Sprite/Small SD design of those Uniform/Suit.
+  
+  **$\color{gray}{\textbf{Add New Pack/Booster in Data}}$**
+  
+  **$\color{gray}{\textbf{(the names/descriptions shown below are from Konami)}}$**
+  
+  $\color{red}{\textsf{$\color{blue}{\textsf{**The First Expansion Pack for the novice duelist**}}$}}$
+  
+  ![image](https://web.archive.org/web/2012/i22.tinypic.com/mwrz8i.png)
+  
+  $\color{blue}{\textsf{Basic Set A full set of 20 cards which are sure to expand your array of tactics! Suits all sorts!!}}$
+  
+  $\color{red}{\textsf{**EQUIP TO BEAT DOWN Expansion Pack**}}$
+  
+  ![image](https://web.archive.org/web/2012/i20.tinypic.com/f3f4h3.png)
+  
+  $\color{red}{\textsf{Expansion Pack Buy this pack and you will receive 10 cards designed to enhance your “EQUIP TO BEAT DOWN” Structure Deck.}}$
+  
+  $\color{gray}{\textsf{**CONCEALERS DECK Expansion pack**}}$
+  
+  ![image](https://web.archive.org/web/2012/i20.tinypic.com/140m68l.png)
+  
+  $\color{gray}{\textsf{Expansion Pack Buy this pack and you will receive 10 cards designed to enhance your “CONCEALERS DECK” Structure Deck.}}$
+  
+  $\color{gray}{\textsf{**RESIDENT OF DARKNESS Expansion Pack**}}$
+  
+  ![image](https://web.archive.org/web/2012/i22.tinypic.com/2chnx4i.png)
+  
+  $\color{gray}{\textsf{Expansion Pack Buy this pack and you will receive 10 cards designed to enhance your “RESIDENT OF DARKNESS” Structure Deck.}}$
+  
+  $\color{gray}{\textsf{**E-HERO EVOLUTION DECK Expansion Pack**}}$
+  
+  ![image](https://web.archive.org/web/2012/i24.tinypic.com/6jq8bb.png)
+  
+  $\color{gray}{\textsf{Expansion Pack Buy this pack and you will receive 10 cards designed to enhance your “E-HERO EVOLUTION DECK” Structure Deck.}}$
+  
+  $\color{gray}{\textsf{**SPELLCASTER’S UNITY Expansion Pack**}}$
+  
+  ![image](https://web.archive.org/web/2012/i23.tinypic.com/9ksg41.png)
+  
+  $\color{gray}{\textsf{Expansion Pack Buy this pack and you will receive 10 cards designed to enhance your “SPELLCASTER’S UNITY” Structure Deck.}}$
+  
+  $\color{gray}{\textsf{**THE LOST GUARDIAN Expansion Pack**}}$
+  
+  ![image](https://web.archive.org/web/2012/i21.tinypic.com/2znztok.png)
+  
+  $\color{gray}{\textsf{Expansion Pack Buy this pack and you will receive 10 cards designed to enhance your “THE LOST GUARDIAN” Structure Deck.}}$
+  
+  $\color{gray}{\textsf{**LEGEND OJAMASTER Expansion Pack**}}$
+  
+  ![image](https://web.archive.org/web/2012/i23.tinypic.com/1532vmf.png)
+  
+  $\color{gray}{\textsf{Expansion Pack Buy this pack and you will receive 10 cards designed to enhance your “LEGEND OJAMASTER” Structure Deck.}}$
+  
+  **$\color{red}{\textbf{(Editors note: It also appears that the next structure deck after “LEGEND OJAMASTER” will be called “RAINBOW OVERDRIVE”)}}$**
+  
+  $\color{gray}{\textsf{**DRAGON’S PRIDE**}}$
+  
+  ![image](https://web.archive.org/web/2012/i22.tinypic.com/vpg8kh.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 random cards taken from a Dragon based booster  comprising of 40 cards.}}$
+  
+  **$\color{gray}{\textbf{THE ARMY OF IMMORTALS}}$**
+  
+  ![image](https://web.archive.org/web/2012/i20.tinypic.com/esiyjr.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 random cards taken from a Zombie based booster  comprising of 40 cards.}}$
+  
+  **$\color{gray}{\textbf{THE RULER OF THE UNDERWORLD}}$**
+  
+  ![image](https://web.archive.org/web/2012/i22.tinypic.com/inaanp.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 random cards taken from a Fiend based booster comprising of 40 cards.}}$
+  
+  **$\color{gray}{\textbf{SUPER MECHS}}$**
+  
+  ![image](https://web.archive.org/web/2012/i24.tinypic.com/if5xsg.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 random cards taken from a Machine based booster  comprising of 40 cards.}}$
+  
+  $\color{gray}{\textsf{**WARRIOR’S PRIDE**}}$
+  
+  ![image](https://web.archive.org/web/2012/i23.tinypic.com/2v99e2p.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 random cards taken from a Warrior based booster  comprising of 40 cards.}}$
+  
+  **$\color{gray}{\textbf{DEVINE JUDGMENT}}$**
+  
+  ![image](https://web.archive.org/web/2012/i23.tinypic.com/6qzofb.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 random cards taken from a Fairy based booster  comprising of 40 cards.}}$
+  
+  **$\color{gray}{\textbf{SOUL OF THE MAGICIAN}}$**
+  
+  ![image](https://web.archive.org/web/2012/i24.tinypic.com/2cx7ubq.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 random cards taken from a Spellcaster based booster  comprising of 40 cards.}}$
+  
+  $\color{gray}{\textsf{**THE HAND OF DESTRUCTION**}}$
+  
+  ![image](https://web.archive.org/web/2012/i21.tinypic.com/21bvnlk.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 of 40 cards selected at random with the capability to destroy cards placed on the field.}}$
+  
+  **$\color{gray}{\textbf{THE BRINGER OF LIFE}}$**
+  
+  ![image](https://web.archive.org/web/2012/i21.tinypic.com/slgveu.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 of 40 cards selected at random with the capability to manipulate LP.}}$
+  
+  **$\color{gray}{\textbf{DEFLECT, NEGATE AND NULLIFY!!}}$**
+  
+  ![image](https://web.archive.org/web/2012/i22.tinypic.com/2qxaz5y.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 of 40 cards selected at random with the capability to negate card effects.}}$
+  
+  **$\color{gray}{\textbf{THE BRINGER OF POWER}}$**
+  
+  ![image](https://web.archive.org/web/2012/i22.tinypic.com/i39v7q.png)
+  
+  $\color{gray}{\textsf{Theme Pack This pack contains 5 of 40 cards selected at random with the capability to manipulate ATK and DEF.}}$
+  
+  Look like all these Pack/Boosters will appear in Card Shop, as alot of the descriptions mentions the word ‘BUY’. Maybe the shop will open when They Discontinue old Pack/Booster from YU-GI-OH Online 1 (307 or Booster Pack 30 is the Last Booster from YU-GI-OH Online 1)
+  
+  ![image](https://web.archive.org/web/2012/i20.tinypic.com/10db0js.png)
+  
+  When $\color{blue}{\textsf{Tactical Evolution}}$ release Booster No.30/307 will discontinue maybe all Booster Packs will available at the same time? (No release date of Tactical Evolution yet)
+  
+  ![image](https://web.archive.org/web/2012/i21.tinypic.com/2rr76vq.png)
+  
+  $\color{gray}{\textsf{When YU-GI-OH Online Duel Evolution first release I heard some rumour about All Cards are in Pack/Available it’s true or not we need to wait and see.}}$
+  
+  $\color{gray}{\textsf{Source0  also found the following quote in the code now, (didnt notice it before:)}}$
+  
+  $\color{gray}{\textsf{“Mileage Points MP Item Selection Single Cards Booster Packs Avatar Parts Mileage Points can be exchanged for Single Cards. Mileage Points can be exchanged for Booster Packs. Mileage Points can be exchanged for Avatar Parts. Exchange Cancel Exit Store Page This item is exclusive to female avatars. This item is exclusive to male avatars. To obtain this item, you will need to be of a higher player level. Your purchases have been sent to your room.”}}$
+  
+  $\color{red}{\textsf{Look like it’s confirm now that Card Shop is an upgrade version of old Mileage System you can exchange your Mileage Point for Single Cards,  Booster Packs, Avatar Parts in Card Shop no release date of it yet Just wait and see.}}$
+  
+  Today They also $\color{blue}{\textsf{Add New NPC Reia}}$ at Domino Pier
+  
+  ![image](https://web.archive.org/web/2012/i22.tinypic.com/4l35va.jpg)
+</details>
+
 # Patch From Konami on 05 October 2007
+<details>
+  <summary>Click to expand</summary>
+
+  A large 12 MB update today.
+  Konami announce Card List for Duel Passs Legend Ojamaster on Japanese Main site, Here it is…
+  
+  **$\color{gray}{\textbf{MONSTERS:}}$**
+  Ojama Green (x2), Ojama Yellow (x2), Ojama Black (x2), Divine Dragon Ragnarok (x2), Luster Dragon, Lord of D., King of the Swamp, Armed Dragon LV3 (x2), Armed Dragon LV5 (x2), Armed Dragon LV7, Masked Dragon (x2), Snipe Hunter, The Dark – Hex-Sealed Fusion
+  
+  **$\color{green}{\textbf{SPELLS:}}$**
+  The Flute of Summoning Dragon, Polymerization, Stamping Destruction, Creature Swap, Lightning Vortex, Ojama Delta Hurricane!!, Level Up!, Dragon’s Mirror, Level Modulation, Ojamuscle, Ojamagic (x2), Pot of Avarice, Level Down!?
+  
+  $\color{gray}{\textsf{**TRAPS:**}}$
+  Solemn Judgment, Ceasefire, Widespread Ruin, Waboku, Raigeki Break, Ojama Trio
+  
+  **$\color{gray}{\textbf{FUSIONS:}}$**
+  Ojama King, King Dragun
+  
+  More shop selection buttons, further confirming how the shop will operate:
+  
+  ![image](https://web.archive.org/web/2012/i21.tinypic.com/2mg4ith.png)
+  
+  ![image](https://web.archive.org/web/2012/i20.tinypic.com/14vhfl3.png)
+  
+  ![image](https://web.archive.org/web/2012/i24.tinypic.com/aku89x.png)
+  
+  ![image](https://web.archive.org/web/2012/i22.tinypic.com/2jed4lh.png)
+  
+  ![Click for crude animated version](https://web.archive.org/web/2012/i20.tinypic.com/21nl6oh.png)
+  
+  And a new duel field background: (Thanks for Jay for identifying it)
+  **VENOM SWAMP***Monsters lose 500 ATK for each Venom Counter on them. Destroy a monster if its ATK becomes 0 by this effect. During each player’s End Phase, place 1 Venom Counter on each face-up monster, except “Venom” monsters.*
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i22.tinypic.com/rgxxc8.png)
+  
+  Also, Konami’s official comment for the update:
+  *Maintenance Information 10/04/2007 23:00
+  Changes were made to the NPC line up!! Find and duel against the Yu-Gi-Oh! world’s new residents!*
+  
+  $\color{gray}{\textsf{**Spirit of Sword**: Thanks sourceO for posting while I am busy With Shop Selection button It’s confirm now that Card Shop can do more than single card from Old Mileage System and I update Legend Ojamaster with Card List you can go to see it at}}$ https://duelevolution.wordpress.com/2007/07/28/new-duel-pass-legend-ojamaster/
+  
+  Look Like $\color{blue}{\textsf{2nd Anniversary Trial 50}}$ will start again soon (a Chance to get old GS Cards) this time hope it will better than before.
+  
+  also update Japanese Cards Rate now White dolphin and Alkana Knight enter into a rate you can go to see it at https://duelevolution.wordpress.com/2007/08/16/japanese-cards-rate/ and https://duelevolution.wordpress.com/2007/08/16/losers-card-and-secret-normal/
+</details>
+
+
 # Patch From Konami on 18 October 2007
+<details>
+  <summary>Click to expand</summary>
+
+  Five new cards were introduced, these were probably already expected by some people … It’s cards from Duel Pass Legend Ojamaster
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i23.tinypic.com/1z732qg.png) ![image](https://web.archive.org/web/2012/i21.tinypic.com/2hrh5d4.png)
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i21.tinypic.com/10qcco1.png) ![image](https://web.archive.org/web/2012/i23.tinypic.com/s2r7ro.png)
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i23.tinypic.com/1zbwkz6.png)
+</details>
+
 # Patch From Konami on 07 November 2007
+<details>
+  <summary>Click to expand</summary>
+
+  Here’s some of what I found.
+  
+  Two new duel disk; presumably parts for the upcoming winter championship:
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i14.tinypic.com/6ljyf0m.png)
+  
+  **$\color{gray}{\textbf{Academy Yellow}}$**
+  
+  A Duel Disk which was presented to all CHAMPIONSHIP Participants.
+  Finally, the perfect Duel Disk for the students of Ra Yellow.
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i6.tinypic.com/6l9lzs3.png)
+  
+  **$\color{gray}{\textbf{Battle City Yellow}}$**
+  
+  Comes in a finish fit for any Egyptian God. Certainly makes you look the part!
+  
+  **New Gunslinger cards**
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i17.tinypic.com/85z2mfq.png) ![image](https://web.archive.org/web/2012/i7.tinypic.com/6wpaf81.png)
+  
+  **New Duelist trial cards**
+  
+  ![image](https://web.archive.org/web/2012/i7.tinypic.com/7xkjzue.png)
+  
+  For the full list of next gunslinger/duelist trial cards refer to this link
+  
+  http://www.yugioh-online.net/top/english-oc/event/index.html
+  
+  Also it looks like some animations were added for when Obelisk and Slifer are played (not that they are enabled in game yet). Shame I havent perfected how to convert the text scripts that create the shockwave animations entirely yet …
+</details>
+
 # Patch From Konami on 16 November 2007
+<details>
+  <summary>Click to expand</summary>
+
+  Today Patch They add Cards Effect it seem like they plan to release Tactical Evolution soon.
+  
+  $\color{blue}{\textsf{Venominaga, the Deity of Venomous Serpents Effect}}$
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/ep/spef_venom_bg02.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/ph/spef_venom_light01.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/fw/spef_venom_venom01.png)
+  
+  **$\color{blue}{\textbf{3 Egyptian God Cards Effect}}$**
+  
+  **$\color{gray}{\textbf{Obelisk no Kyo Shin Hei}}$**
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/b8/spef_oberistart_card01.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/9x/spef_oberistart_ef01.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/te/spef_oberistart_ef02.png)
+  
+  **$\color{blue}{\textbf{$\color{red}{\textsf{Osiris no Tenkuu Ryuu}}$}}$**
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/5w/spef_oshistart_card01.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/tl/spef_oshistart_ef01.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/gm/spef_oshistart_ef02.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/3g/spef_oshiri_bg01.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/mo/spef_oshiri_bg02_01.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/p0/spef_oshiri_bg02_02.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/2p/spef_oshiri_kya02.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/ml/spef_oshiri_kya01.png)
+  
+  Nothing about Ra Card Effect, God Card may release soon and look like it’s playable not for just collecting.
+  
+  And Don’t forget about $\color{blue}{\textsf{Online Jump Festa 2008 Event}}$ it will start tomorrow and on Sunday I think we can watching them duel on Special Lobby.
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/p6/jf_2008.png)
+  
+  $\color{blue}{\textsf{Jump Festa Online 2008 start on}}$
+  
+  2007/11/17 Japanese Time
+  10：00～12：00
+  15：00～17：00
+  20：00～22：00
+  2007/11/18 Japanese Time
+  10：00～13：00
+  15：00～18：00
+  20：00～23：00
+  
+  $\color{red}{\textsf{*Jump Festa 2008 already matched for more information look at}}$ http://www.yugioh-online.net/top/japanese/jf_2008/tournament.html
+</details>
+
 # Patch From Konami on 22 November 2007
+<details>
+  <summary>Click to expand</summary>
+
+  Today New Pack release $\color{blue}{\textsf{Tactical Evolution}}$
+  
+  ![image](https://web.archive.org/web/2012/i21.tinypic.com/2rr76vq.png)
+  
+  http://www.yugioh-online.net/top/japanese/news.html#MDSID2352
+  
+  After a long wait it’s come.Only Pack release nothing new but New Pack aren’t avaiable in Shop yet you can’t open Pack 45 with your TP and Today I see a lot of people looking for IL Blud I would like to make it clear YU-GI-OH Online will release pack follow OCG Pack not TCG so it’s mean some cards that available only for TCG will not release in Online Pack, No IL Blud, No Volcanic Rocket, No Grandmaster of The Six Samurai etc…, Those cards aren’t release now.
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/ts/57340.png) ![image](https://web.archive.org/web/2012/img.icez.net/i/pr/v7243.png)
+  
+  ![image](https://web.archive.org/web/2012/img.icez.net/i/fm/q7145.png)
+  
+  $\color{gray}{\textsf{For Online Pack 45 (Tactical Evolution) Card List you can see it at}}$ http://www.geocities.jp/yugiohonlinepart000006/p45.htmlhttp://www.ygo-academy.com/mybbprod/lad_card_list.php?display=pack&pack=146
+</details>
+
 # Patch From Konami on 30 November 2007
+<details>
+  <summary>Click to expand</summary>
+
+  $\color{gray}{\textsf{New cards added/some cards edit :}}$
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i14.tinypic.com/6pfirt0.png) ![image](https://web.archive.org/web/2012/i2.tinypic.com/6o3m106.png)
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i17.tinypic.com/80m5ms5.png) ![image](https://web.archive.org/web/2012/i10.tinypic.com/7ynp4ly.png)
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i3.tinypic.com/72vm7mr.png)
+  
+  $\color{red}{\textsf{Some Cards already in data maybe they edit/Correct their name/text/description Some Cards Konami change their name for example Corpse of Yatagarasu become Legacy of Yata-Garasu.}}$
+  
+  Perhaps some of these cards will be winter championship rewards as mentioned in this article:V-Jump 1/2008
+  My favorite of these cards is mist body, I can think of a few nice combos ….Looking through the code
+  
+  I’ve also noticed a few interesting tidbits, There is more than one type of ban that can be imposed, these are: Trade ban, Chat ban, Duel ban, and Login ban.
+  There is a prompt saying “Please evaluate your opponent. Excellent Good Normal Bad”, there used to be a line for “evaluations” in your profile – its not there anymore.
+  
+  $\color{blue}{\textsf{Finally, a new duel field has been added It’s Colosseum Cage of The Gladiator Beasts from Gladiator Assault}}$
+  
+  ![image](https://web.archive.org/web/2012/i214.photobucket.com/albums/cc254/duelevolutionbackup/Colosseum-CageoftheGladiatorBeastsG.jpg)
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i19.tinypic.com/6u7shhl.png)
+  
+  And Now Konami update picture of $\color{blue}{\textsf{Duel Pass Dinosaur’s Roar}}$ at Konami Style
+  
+  ![image](https://web.archive.org/web/2012/i214.photobucket.com/albums/cc254/duelevolutionbackup/itemWO012-J1p1_1.jpg)
+</details>
+
 # Patch From Konami on 06 December 2007
+<details>
+  <summary>Click to expand</summary>
+
+  $\color{blue}{\textsf{Today Update They add more God Cards Effect}}$
+  
+  EDIT: Here is what the god summoning animations kind of looks like (Im still working on getting this to show properly)
+  
+  ![Image and video hosting by TinyPic](https://i0.wp.com/i18.tinypic.com/6uphxlw.gif)
+  
+  ![Image and video hosting by TinyPic](https://i0.wp.com/i9.tinypic.com/6omb8s1.gif)
+  
+  $\color{gray}{\textsf{More Obelisk and Ra effect}}$
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_ra_light03.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_ra_light05.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/kaminari3.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_ra_line01.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_ra_san01.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_ra_line02.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_ra_san02.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_ra_line03.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_ra_san03.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_rastart_card01.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_rastart_ef01.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_ra_ra01.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/tama1.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/tama3.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/duel_ef_gisiki_a_03.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_oberistart_card01.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_oberistart_ef01.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/spef_oberistart_ef02.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/kata1.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/xrude.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/wobe3.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/8obe2.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/wobe1.png)
+  
+  About God Cards: They can be used in duels for sure, but it may not release for player. I saw 2 Deck Recipe in Data of this game – no doubt it’s Yugi and Kaiba decks. Maybe God Cards will available for play only them not for players.
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/osirisdeck.png)
+  
+  $\color{red}{\textsf{Osiris Effect}}$
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/OsirisEffect.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/obeliskdeck.png)
+  
+  $\color{blue}{\textsf{Obelisk Effect}}$
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/obeliskeffect.png)
+</details>
+
 # Patch From Konami on 13 December 2007
+<details>
+  <summary>Click to expand</summary>
+
+  Only one new card today, Dreadscythe Harvester
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i7.tinypic.com/71oef6b.png)
+  
+  Konami also gave this maintenance fix:
+  The ATK value of “Elemental Hero Shining Flare Wingman”
+  was not correctly displayed at times.
+</details>
+
 # Patch From Konami on 20 December 2007
+<details>
+  <summary>Click to expand</summary>
+
+  $\color{red}{\textsf{**New things are beginning to develop** ….}}$
+  
+  $\color{gray}{\textsf{**Firstly “TEAMS”, here are the hints in the code :**}}$
+  $\color{blue}{\textsf{Team Team List Team Name Form Team Remove from Team Disband Team Leave Team Invite to Team You have a Team Invitation
+  Will you join? Your invitaion was declined. Enter Team Name This name is already taken. %s has joined the team. %s has been removed from your team. %s has left your team. Your team has been disbanded. You are about to remove %s from your team.
+  Are you sure? You are about to disband your team.
+  Are you sure? You are about to leave your team.
+  Are you sure? Inappropriate Team Name.
+  Please select another.}}$
+  
+  $\color{gray}{\textsf{**$\color{gray}{\textbf{Secondly, a new type of dueling “EVOLUTION MATCH” :}}$**
+  $\color{blue}{\textsf{In “EVOLUTION MATCH”, you will be awarded cards according to the number of stars obtained during the event. Each event is 4hours long and held 6 times during the course of the weekend. How to take Part The event will be held in a special EVOLUTION MATCH Lobby which you will find in the Duel Academy server (Red Door). There, you will play a series of Single Duels all on auto-matching.}}$}}$$\color{blue}{\textsf{You can also enter the EVOLUTION MATCH lobby by clicking on the event icon that will be displayed on screen if the event is on.}}$$\color{blue}{\textsf{Once inside, just open your DUEL MENU to join! Collect your stars in order to claim your prize at the end of each event!}}$$\color{blue}{\textsf{$\color{gray}{\textsf{Exactly how you ‘collect stars’ is not evident at this time, it looks like these things are experimental ….}}$}}$
+  
+  Also eight new cards added in this update, all for the next dp:
+  
+  ![image](https://web.archive.org/web/2012/i10.tinypic.com/8e8zuky.png) ![image](https://web.archive.org/web/2012/i6.tinypic.com/8fe63uu.png)
+  
+  The other six new cards are shown in the previous post.
+</details>
+
 # Patch From Konami on 04 January 2008
+<details>
+  <summary>Click to expand</summary>
+
+  $\color{blue}{\textsf{New Cards was add It’s GS and DT cards}}$
+  
+  ![image](https://web.archive.org/web/2012/img152.imageshack.us/img152/4103/6641tp6.png) ![image](https://web.archive.org/web/2012/img152.imageshack.us/img152/9349/6727fy6.png)
+  
+  ![image](https://web.archive.org/web/2012/img227.imageshack.us/img227/579/6642cn7.png) ![image](https://web.archive.org/web/2012/img236.imageshack.us/img236/7586/6640wq5.png)
+  
+  ![image](https://web.archive.org/web/2012/img227.imageshack.us/img227/4232/6533jt1.png)
+  
+  $\color{blue}{\textsf{King of Destruction – Xexex is a Top TP Prize Card for Season 5}}$
+  http://www.yugioh-online.net/top/english/tp-ranking/index.html
+  
+  Nothing special no new cards on the shop but on 19 January (Release Date of Duel Pass Dinosaur’s Roar) maybe they will add more cards into the shop because previous V-Jump show Duel Pass Dinosaur’s Roar Expantion Pack.
+</details>
+
 # Patch From Konami on 11 January 2008
+<details>
+  <summary>Click to expand</summary>
+
+  $\color{gray}{\textsf{A bit of advice, make sure you manually restart after the update; for me there were two updates, first a 20 meg one, followed by a 9 meg one. I’ve played previously when an update didn’t complete with weird text results.}}$
+  
+  $\color{blue}{\textsf{Two new clothing additions}}$, not sure of what they are called yet Not Available yet, It’s Johan and Johnouchi’s Cloth, Maybe in the future NPC will award you their cloth.
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/img143.imageshack.us/img143/1316/johanandersonclothft7.png)
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/img297.imageshack.us/img297/5599/johnoucihkatsuyaclothwb5.png)
+  
+  If you are curious on that t-shirt design here is a better image:
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i8.tinypic.com/8g3yiqf.jpg)
+  
+  The logo on the blue and white t-shirt is some short of reference to the “Konami Code” or like a lot of people knows it as the “Contra Code”. The Konami code is Up, Up, Down, Down, Left, Right, Left, Right, B, A and Start. (Thanks to Kaido for pointing this out).
+  
+  There is also a $\color{blue}{\textsf{New Avatar Pieces}}$ (Scapegoat’s Avatar), which seems to be referred to in the code as ‘Afro Lvl 4’ (Personally I think it looks like a sheep creature, brain hugger) Look like’s all of this are Hat/Avatar’s Part on character head.
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/img90.imageshack.us/img90/440/scapegoatavatar1lr0.png)
+  
+  ![image](https://web.archive.org/web/2012/img87.imageshack.us/img87/8506/scapegoatavatarad2.jpg)
+  
+  ![image](https://web.archive.org/web/2012/img87.imageshack.us/img87/7422/scapegoatavatar2zi9.jpg)
+  
+  ![image](https://web.archive.org/web/2012/img89.imageshack.us/img89/4442/scapegoatavatar3xb7.jpg)
+  
+  ![image](https://web.archive.org/web/2012/img100.imageshack.us/img100/8100/scapegoatavatar4ri5.jpg)
+  
+  ![image](https://web.archive.org/web/2012/img292.imageshack.us/img292/3404/scapegoatavatar5yg4.jpg)
+  
+  $\color{blue}{\textsf{Something interesting}}$, This Avatar’s Part look like It’s Rare Hunter avatar’s or maybe It’s NDS Qualifier’s Robe for NDS World Championship 2008 Qualifiers or new npc.
+  
+  ![image](https://web.archive.org/web/2012/img242.imageshack.us/img242/552/avatarsrarehunteruc9.png)
+  
+  $\color{blue}{\textsf{New chibi}}$ (the pictures used when you are running around) have been added to support the above clothes, as well as extra ones – possibly
+  
+  $\color{blue}{\textsf{Upcoming NPCS From YU-GI-OH and YU-GI-OH GX Series}}$
+  
+  ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i7.tinypic.com/6sjzk7b.png) ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i10.tinypic.com/6tndk52.png) ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i1.tinypic.com/6kymc1w.png) ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i12.tinypic.com/720f5p2.png) ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i10.tinypic.com/7xv1xfa.png) ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i2.tinypic.com/8fchmiv.png)
+  
+  Kaiser’s Ryo, Edo Phoenix, Jim Crocodile Cook, Marik Ishtar, Bakura Ryo, Kujaku Mai (I really hate dub name)
+  
+  There doesn’t seem to be any new cards added, although there is a new reptile/dinosaur recipe – possibly for a tackleberry npc, or a structure deck. I’ll list the cards in additional comments.
+  
+  Now It’s confirm on Konami Style New Duel Pass is Rainbow Explosion
+  http://www.konamistyle.jp/ecitem/item46208.html
+  
+  Now $\color{gray}{\textsf{Duel Log from previous Jump Festa 2008 are available,}}$ This event got sponsored by Korea. The Final got 60 Duel Pass+Nintendo DS Lite+ other thing.
+  
+  **From** : http://yowiki.yugioh-portal.net/
+</details>
+
 # Patch From Konami on 18 January 2008
+<details>
+  <summary>Click to expand</summary>
+
+  $\color{blue}{\textsf{New Card was added}}$
+  
+  ![image](https://web.archive.org/web/2012/img156.imageshack.us/img156/3921/6940nt5.png) ![image](https://web.archive.org/web/2012/img143.imageshack.us/img143/6945/7387lt7.png)
+  
+  ![image](https://web.archive.org/web/2012/img143.imageshack.us/img143/2381/7390pr4.png) ![image](https://web.archive.org/web/2012/img143.imageshack.us/img143/7421/7391gv5.png)
+  
+  $\color{blue}{\textsf{2 Expansion Packs for Duel Pass Legend Ojamaster and Dinosaur’s Roar are now available.}}$
+  
+  **$\color{gray}{\textbf{Legend Ojamaster Expantion Pack}}$**
+  
+  ![image](https://web.archive.org/web/2012/img256.imageshack.us/img256/9980/pst1a07ql2.png)
+  
+  $\color{green}{\textsf{**Spell (4)**}}$
+  Card Trader
+  Stamping Destruction
+  Dragon’s Mirror
+  Fusion Gate
+  
+  **$\color{gray}{\textbf{**Trap (1)**}}$**Dragon’s Rage
+  
+  **$\color{gray}{\textbf{$\color{gray}{\textsf{Dinosaur’s Roar Expantion Pack}}$}}$**
+  
+  ![image](https://web.archive.org/web/2012/img143.imageshack.us/img143/4512/pst1a08tm8.png)
+  
+  $\color{gray}{\textsf{**Monster (4)**}}$
+  Water Dragon
+  Element Saurus
+  Oxygeddon
+  Granadora
+  
+  $\color{green}{\textsf{**Spell (4)**}}$
+  Enemy Controller
+  Ultra Evolution Pill
+  Bonding – H20
+  Fairy Meteor Crush
+  
+  **$\color{gray}{\textbf{**Trap (2)**}}$**Taunt
+  Michizure
+  
+  $\color{blue}{\textsf{New MP Cards on The Shop. Grandmaster of The Six Samurai, Volcanic Rocket and Cards from Duel Pass Dinosaur’s Roar are available.}}$
+  
+  ![image](https://web.archive.org/web/2012/img250.imageshack.us/img250/4856/7145xh8.png) ![image](https://web.archive.org/web/2012/img.icez.net/i/pr/v7243.png)
+  
+  New System introduce$\color{gray}{\textsf{**“Team Sytem”**$\color{gray}{\textsf{you can read about it at http://www.yugioh-online.net/top/english-gb/team/index.html}}$}}$
+  
+  Look like 3 Crystal Cards above will release with Duel Pass Rainbow’s Explosion so it’s same with Duelist Pack 7 in real life, “Team System” for now only good for “Team Chat” you can talk directly to people from your team there maybe in the future they will add more thing. Nothing about Evolution Match but since they introduce it on V-Jump it will release soon.
+</details>
+
 # Patch From Konami on 25 January 2008
+<details>
+  <summary>Click to expand</summary>
+
+  **$\color{blue}{\textbf{Add Evolution Match TV Screen}}$**
+  
+  ![image](https://web.archive.org/web/2012/img141.imageshack.us/img141/9355/tvscreenevolutionmatchtk3.png)
+  
+  ![image](https://web.archive.org/web/2012/img242.imageshack.us/img242/8808/roomtvevol010101eyf0.png)
+  
+  ![image](https://web.archive.org/web/2012/img86.imageshack.us/img86/3592/roomtvevol01bg02hd5.png)
+  
+  ![image](https://web.archive.org/web/2012/img182.imageshack.us/img182/9862/roomtvevol010302tw4.png)
+  
+  ![image](https://web.archive.org/web/2012/img89.imageshack.us/img89/7707/roomtvevol010301ezt4.png)
+  
+  **$\color{blue}{\textbf{Add New NPC and Uniform (Not Release yet)}}$**
+  
+  **$\color{gray}{\textbf{Edo Phoenix}}$**
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-edo-phoenix.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/edo-phoenix-suit.png?w=425&h=502)
+  
+  **$\color{gray}{\textbf{Hell Kaiser}}$**
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-hell-kaiser.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/kaisers-suit.png?w=450)
+  
+  **$\color{gray}{\textbf{Marik}}$**
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-marik.png?w=450)
+  
+  **$\color{gray}{\textbf{Bakura}}$**
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-bakura.png?w=450)
+  
+  **$\color{gray}{\textbf{Rare Hunter’s Suit?}}$**
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/rh-suit.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/rh-suit-girl.png?w=450)
+  
+  $\color{blue}{\textsf{**A Lot of Duel Disk was added**}}$
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd2.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd3.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd1.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd6.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd7.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd4.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd5.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd8.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd9.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd10.png?w=450)
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd11.png?w=450)
+  
+  $\color{red}{\textsf{*NPC Johan and Johnouchi are available now, Friendship Level 3 was added. Now you can get Character Cloth when your Friendship LV reach L.V. 3 and God Card are in game now It’s in Yugi and Kaiba Third Deck Recipe “Osiris Thunder” and “Obelisk descend from the sky”.}}$
+  
+  $\color{red}{\textsf{$\color{gray}{\textsf{You can also check NPC Item given out [Latest Update] at}}$ http://yowiki.yugioh-portal.net/?CPU $\color{gray}{\textsf{and}}$ http://www.ygo-academy.com/mybbprod/showthread.php?tid=854&page=1}}$
+  
+  $\color{gray}{\textsf{For Someone who want to see Online God Card Summon you can see it at}}$
+  
+  $\color{red}{\textsf{Osiris Summon}}$ http://www.youtube.com/watch?v=_LpaP7IhX98&
+  
+  $\color{blue}{\textsf{Obelisk Summon}}$ http://www.youtube.com/watch?v=CLjQud1tSfQ
+  
+  **$\color{gray}{\textbf{Credit : loto11}}$**
+</details>
