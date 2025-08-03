@@ -870,42 +870,70 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
 <details>
   <summary>Click to expand</summary>
 
-  $\color{red}{\textsf{**New things are beginning to develop** ….}}$
+  **New things are beginning to develop** ….
   
-  $\color{gray}{\textsf{**Firstly “TEAMS”, here are the hints in the code :**}}$
-  $\color{blue}{\textsf{Team Team List Team Name Form Team Remove from Team Disband Team Leave Team Invite to Team You have a Team Invitation
+  **Firstly “TEAMS”, here are the hints in the code :**
+  Team Team List Team Name Form Team Remove from Team Disband Team Leave Team Invite to Team You have a Team Invitation
   Will you join? Your invitaion was declined. Enter Team Name This name is already taken. %s has joined the team. %s has been removed from your team. %s has left your team. Your team has been disbanded. You are about to remove %s from your team.
   Are you sure? You are about to disband your team.
   Are you sure? You are about to leave your team.
   Are you sure? Inappropriate Team Name.
-  Please select another.}}$
+  Please select another.
   
-  $\color{gray}{\textsf{**$\color{gray}{\textbf{Secondly, a new type of dueling “EVOLUTION MATCH” :}}$**
-  $\color{blue}{\textsf{In “EVOLUTION MATCH”, you will be awarded cards according to the number of stars obtained during the event. Each event is 4hours long and held 6 times during the course of the weekend. How to take Part The event will be held in a special EVOLUTION MATCH Lobby which you will find in the Duel Academy server (Red Door). There, you will play a series of Single Duels all on auto-matching.}}$}}$$\color{blue}{\textsf{You can also enter the EVOLUTION MATCH lobby by clicking on the event icon that will be displayed on screen if the event is on.}}$$\color{blue}{\textsf{Once inside, just open your DUEL MENU to join! Collect your stars in order to claim your prize at the end of each event!}}$$\color{blue}{\textsf{$\color{gray}{\textsf{Exactly how you ‘collect stars’ is not evident at this time, it looks like these things are experimental ….}}$}}$
+  **Secondly, a new type of dueling “EVOLUTION MATCH” :**
+  In “EVOLUTION MATCH”, you will be awarded cards according to the number of stars obtained during the event. Each event is 4hours long and held 6 times during the course of the weekend. How to take Part The event will be held in a special EVOLUTION MATCH Lobby which you will find in the Duel Academy server (Red Door). There, you will play a series of Single Duels all on auto-matching.You can also enter the EVOLUTION MATCH lobby by clicking on the event icon that will be displayed on screen if the event is on.Once inside, just open your DUEL MENU to join! Collect your stars in order to claim your prize at the end of each event!Exactly how you ‘collect stars’ is not evident at this time, it looks like these things are experimental ….
   
-  Also eight new cards added in this update, all for the next dp:
+  Also eight new cards added in this update, all for the Next DP Dinosaur’s Roar:
   
-  ![image](https://web.archive.org/web/2012/i10.tinypic.com/8e8zuky.png) ![image](https://web.archive.org/web/2012/i6.tinypic.com/8fe63uu.png)
+  ![yo2 tail swipe](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/yo2-tail-swipe.jpg) ![yo2 seismic shockwave](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/yo2-seismic-shockwave.jpg)
   
   The other six new cards are shown in the previous post.
+  
+  ####### Related Posts
+  
+  ![1 Star](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![2 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![3 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![4 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![5 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![Loading ...](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/loading.gif)
 </details>
 
 # Patch From Konami on 04 January 2008
 <details>
   <summary>Click to expand</summary>
 
-  $\color{blue}{\textsf{New Cards was add It’s GS and DT cards}}$
+  New Cards was add It’s GS and DT cards
   
-  ![image](https://web.archive.org/web/2012/img152.imageshack.us/img152/4103/6641tp6.png) ![image](https://web.archive.org/web/2012/img152.imageshack.us/img152/9349/6727fy6.png)
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/06/yo2-great-spirit.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/06/yo2-cyber-dinosaur.jpg)
   
-  ![image](https://web.archive.org/web/2012/img227.imageshack.us/img227/579/6642cn7.png) ![image](https://web.archive.org/web/2012/img236.imageshack.us/img236/7586/6640wq5.png)
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/06/yo2-canyon.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/06/yo2-guardian-exode.jpg)
   
-  ![image](https://web.archive.org/web/2012/img227.imageshack.us/img227/4232/6533jt1.png)
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/06/yo2-king-of-destruction-xexex.jpg)
   
-  $\color{blue}{\textsf{King of Destruction – Xexex is a Top TP Prize Card for Season 5}}$
+  King of Destruction - Xexex is a Top TP Prize Card for Season 5
   http://www.yugioh-online.net/top/english/tp-ranking/index.html
   
   Nothing special no new cards on the shop but on 19 January (Release Date of Duel Pass Dinosaur’s Roar) maybe they will add more cards into the shop because previous V-Jump show Duel Pass Dinosaur’s Roar Expantion Pack.
+  
+  ####### Related Posts
+  
+  ![1 Star](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![2 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![3 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![4 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![5 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![Loading ...](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/loading.gif)
 </details>
 
 # Patch From Konami on 11 January 2008
@@ -962,7 +990,20 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   **NowDuel Log from previous Jump Festa 2008 are available, This event got sponsored by Korea. The Final got 60 Duel Pass+Nintendo DS Lite+ other thing.**
   
   **From** : http://yowiki.yugioh-portal.net/
-
+  
+  ####### Related Posts
+  
+  ![1 Star](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![2 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![3 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![4 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![5 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
+  
+  ![Loading ...](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/loading.gif)
 </details>
 
 # Patch From Konami on 18 January 2008
