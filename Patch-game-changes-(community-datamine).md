@@ -1854,3 +1854,121 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   ![winter 2008 tournament ranking top prize card](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/tp-season-8-prize-card.jpg)
   
 </details>
+
+# Patch on 13 Febuary 2009
+<details>
+  <summary>Click to expand</summary>
+
+  Dragon’s Dominion Expansion Pack now available in the shop for 3 mp.
+  
+  ![3MP Dragon's Dominion Epansion Pack](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/shop-dragons-dominion-expansion-pack.jpg)
+  
+</details>
+
+# Patch on 19 March 2009
+<details>
+  <summary>Click to expand</summary>
+
+  **source0** : This update adds Duelpass Phase 16 - Advent of The Emperors (Release date 18 April 2009), Here a card list from Expansion Pack.
+  
+  **Advent of The Emperors Expansion Pack**
+  
+  ![Advent of The Emperors Expansion Pack](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/advent-of-the-emperors-expansion-pack.jpg)
+  
+  **Monster (4)**
+  Cyber Valley
+  Gren Maju Da Eiza
+  Graverobber’s Retribution
+  With Doctor of Chaos
+  
+  **Spell (2)**
+  Chaos Greed
+  D.D. Designator
+  
+  **Trap (3)**
+  Chain Disappearance
+  D.D. Dynamite
+  D.D. Trap Hole
+  Escape From The Dark Dimension
+  
+  It also adds **Duelpass Phase 17 - Ultimate Selection** (expected release date 18 July 2009)
+  
+  **Structure Deck : Ultimate Selection**
+  
+  **Main Deck Cards - 40**
+  
+  **Monster (20)**
+  Chaos Necromancer
+  D.D. Crow
+  Dark Nephthys
+  Flying Kamakiri #1
+  Flying Kamakiri #1
+  Garuda the Wind Spirit
+  Harpie Lady 1
+  Harpie Lady 2
+  Harpie Lady 3
+  Harpie Lady Sisters
+  Harpie Queen
+  Harpie Queen
+  Hiro’s Shadow Scout
+  Kuriboh
+  Newdoria
+  Sangan
+  Simorgh, Bird of Ancestry
+  Snipe Hunter
+  Stealth Bird
+  Swift Birdman Joe
+  
+  **Spell (13)**
+  A Feather of the Phoenix
+  Back to Square One
+  Cold Wave
+  Elegant Egotist
+  Field Barrier
+  Giant Trunade
+  Harpies’ Hunting Ground
+  Harpies’ Hunting Ground
+  Malevolent Nuzzler
+  Monster Reincarnation
+  Mystical Space Typhoon
+  Reload
+  Triangle Ecstasy Spark
+  
+  **Trap Cards (7)**
+  Hate Buster
+  Icarus Attack
+  Icarus Attack
+  Magic Drain
+  Mirror Force
+  Phoenix Wing Wind Blast
+  Shadow of Eyes
+  
+  **Ultimate Selection Expansion Pack**
+  
+  ![Ultimate Selection Expansion Pack](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/ultimate-selection-expansion-pack.jpg)
+  
+  **Monster (7)**
+  Chthonian Emperor Dragon
+  Cyber Phoenix
+  Dark Horus
+  Golem Sentry
+  Legendary Jujitsu Master
+  Pitch-Black Warwolf
+  The Immortal Bushi
+  
+  **Spell (3)**
+  Archfiend’s Oath
+  The Warrior Returning Alive
+  Unity
+  
+  1 New card was added into data It’s Beast Machine King Barbaros UR
+  
+  ![Beast Machine King Barbaros UR](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/beast-machine-king-barbaros.jpg)
+  
+  And there is 1 New Avatar for male - Black Specs for 10 MP in the shop.
+  
+  ![New Avatar Black Specs](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/new-avatar-black-specs.jpg)
+  
+  **Spirit of Sword** :  For Me **Ultimate Selection Duelpass** look like It’s base on Structure Deck 8   Lord of the Storm that focusing on Wind-Attribute Monsters from In Real Life but why make it to be a next duelpass? when all the cards are release already in the event. They should make a new cards base on next structure deck instead.
+  
+</details>
