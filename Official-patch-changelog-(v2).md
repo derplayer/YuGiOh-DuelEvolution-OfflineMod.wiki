@@ -14,6 +14,7 @@
   
   This Screen use when you got Item such as Duel Disk, New Uniform, Deck Recipe from NPC.
 </details>
+
 # Patch From Konami on 20 July 2007
 # Patch From Konami on 27 July 2007
 # Patch From Konami on 17 August 2007
