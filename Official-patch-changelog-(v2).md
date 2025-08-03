@@ -1286,3 +1286,571 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   **Infinite plains** : A deck designed with the purpose of powering up the “Muka Muka” using support cards such as “Infinite Cards” while also protecting it using “Level Limit – Area B”.
   Gadget cards as well as “Des Lacooda” have been included so that the player can quickly build up the hand. Use the effect of “Spiritual Earth Art – Kurogane” if “Muka Muka” is sent to the graveyard or “Release from Stone” if removed.
 </details>
+
+# Patch From Konami on 25 April 2008
+<details>
+  <summary>Click to expand</summary>
+
+  Phantom Skyblaster and Grave Squirmer was added as MP Cards
+  
+  ![YO2 Phantom Skyblaster](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-phantom-skyblaster.jpg) ![YO2 Grave Squiremer](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-grave-squiremer.jpg)
+  
+  30 MP for each one, Cards from Duelpass that release only with DP Structure Deck will become MP Cards.
+ 
+</details>
+
+# Patch From Konami on 19 May 2008
+<details>
+  <summary>Click to expand</summary>
+
+  Other than fixing a bug they Add a New Duel Field background from Phantom Darkness and Light of Destruction
+  
+  Acid Rain From Phantom Darkness
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/ptdn-acid-rain-field.jpg)
+  
+  Light Boundary From Light of Destruction
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/lodt-light-boundary-field.jpg)
+  
+  Swampy Grasslands From Light of Destruction
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/lodt-swampy-grasslands-field.jpg)
+  
+  Justice World From Light of Destruction
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/lodt-justice-world-field.jpg)
+  
+  Add 2 Cards for Evolution Match
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/e-hero-ocean.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/sonic-shooter.jpg)
+  
+  Add 2 Deck Recipe for upcoming NPC Marik and Edo
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/npc-marik-coming-soon.png)
+  
+  **Marik’s Deck Recipe**
+  
+  **Monsters (20****)**
+  The Winged Dragon of Ra, Bowganian x2, Granadora, Fusilier Dragon, the Dual-Mode Beast, Cyber Dragon, Treeborn Frog, Majestic Mech - Ohka, Viser Des, Zombie Master x2, Pyramid Turtle x2, Goblin Zombie x2, Ryu Kokki x3, Vampire Lord x2
+  
+  **Spell (18)**
+  Monster Reborn, Foolish Burial x2, Heavy Storm, Giant Trunade, Premature Burial, Magical Stone Excavation, Pot of Greed, Brain Control, Creature Swap, Mystical Space Typhoon, Creature Swap, Magical Stone Excavation, Book of Life x2, Call of the Mummy x2, Mystic Plasma Zone
+  
+  **Trap (2)**
+  Call of The Haunted, Solemn Judgement
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/npc-edo-phoenix-coming-soon.png)
+  
+  **Edo Phoenix’s Deck Recipe**
+  
+  **Monsters (18****)**
+  Elemental Hero Clayman, Elemental Hero Avian x2, Elemental Hero Burstinatrix x2, Elemental Hero Sparkman x2, Morphing Jar, King of the Swamp x3, Elemental Hero Bubbleman, Elemental Hero Bladedge, Elemental Hero Wildheart, Destiny Hero - Diamond Dude, Destiny Hero - Doom Lord,
+  Destiny Hero - Captain Tenacious, E-Hero Stratos
+  
+  **Spell (12)**
+  Heavy Storm, Mystical Space Typhoon, Premature Burial, D - Time, Pot of Greed, Polymerization x2, Reinforcement of the Army, The Warrior Returning Alive, Dark Factory of Mass Production, Spark Blaster, Guard Penalty
+  
+  **Trap (10)**
+  Torrential Tribute, Mirror Force, Call of the Haunted, Sakuretsu Armor, Trap Jammer, Draining Shield, Hero Signal, Destiny Signal, Elemental Recharge, Destruction of Destiny
+  
+  **Extra Deck (4)**
+  Elemental Hero Phoenix Enforcer x2, Elemental Hero Shining Phoenix Enforcer x2
+  
+</details>
+
+# Patch From Konami on 22 May 2008
+<details>
+  <summary>Click to expand</summary>
+
+  Firstly Edo (Aster) Phoenix and Marik npcs are now in game, located out the front of the duel academy and at Domino Pier respectively.
+  
+  **Edo Phoenix****(Aster Phoenix)**
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/npc-edo-phoenix-in-game.jpg)
+  
+  **Yami Marik**
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/npc-yami-marik-in-game.jpg)
+  
+  To challenge Marik you will probably have to beat another new NPC, Galum or Elly or Force, also at the Domino Pier and Game Shop “Kame” and Kaiba Corporation (They will gave you a New Avatar Item they added on 25 January 2008).
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/new-npc-galum.jpg)
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/new-npc-elly.jpg)
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/new-npc-force.jpg)
+  
+  When your Friendship LV reach 3 Big Stars with Marik, You will get Male and Female Avatar Part (Marik’s Garm) at the same time.
+  
+  Secondly, 5 new support cards have been added for these npcs:
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/the-sun-of-god-dragon-ra.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/d-hero-bloo-d.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/d-hero-disk-guy.jpg)
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/eternal-dread.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/d-counter.jpg)
+  
+  No Pack Release.
+  
+</details>
+
+# Patch From Konami on 30 May 2008
+<details>
+  <summary>Click to expand</summary>
+
+  ![image](https://web.archive.org/web/2012/http://www.yugioh-online.net/imgs/pack/P07-1-B47.jpg)
+  
+  **Take Dueling to the next level with the power of the awesome “Dark Monsters”!!** **Now is the perfect chance for you to create that Darkness Deck you always wanted!!**
+  
+  **Key Cards for Pack 47**
+  
+  *** Yubel - The Ultimate Nightmare**
+  
+  **“Yubel” the most feared of all Fiend Monsters has now evolved** **into it’s final form!! Have you got what it takes to handle its amazing power!?**
+  
+  *** Rainbow Dark Dragon**
+  
+  **The Ultimate Gem Lord has now fallen into the dark… Now see it** **rise into the skies leaving only despair and destruction in its path.**
+  
+  *** Rainbow Neos**
+  
+  **With the power of friendship, Neos evolves yet again!!** **It’s time to Get your Game on!!**
+  
+  http://www.yugioh-online.net/top/english/news.html#MDSID3067
+  
+  After a long waits, Finally Pack 47 (Phantom Darkness) release today (30/5/2008), 2 Token cards from Light of Destruction and Phantom Darkness TCG Exclusive was added into data, There are Arcana Force XVIII and Metabo Token
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/arcana-force-xviii-moon-token.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/05/metabo-tcg-exclusive-token.jpg)
+  
+  **Please Note TCG Exclusive cards aren’t available in game yet Konami release booster packs and Promo follow OCG. The reason why Grandmaster of The Six Samurai and Volcanic Rocket are avaiable is because They already release it in Japan during Jump Festa 2008. Don’t expect we can get TCG Exclusive cards in a near future.**
+  
+</details>
+
+# Patch From Konami on 04 July 2008
+<details>
+  <summary>Click to expand</summary>
+
+  All Cards from Duel Pass Divine Judgment was added into data and now Konami confirm All of it on Japanese Main Site.
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/dp-divine-judgment-update.jpg)
+  
+  **From** : http://www.yugioh-online.net/top/japanese/duelpass/index.html
+  
+  I’m also update Duel Pass Divine Judgment, If you are YU-GI-Oh Online Player you need to know “Japanese Official Site is fastest on The Update” Event Cards, Duel Pass Cards, Ban/Restricted List always appear first there.
+  
+</details>
+
+# Patch From Konami on 11 July 2008
+<details>
+  <summary>Click to expand</summary>
+
+  **source0** : You may have noticed that recently when you start a duel with an opponent it sometimes shows [GUNSLINGER] underneath their name. It looks like this is something Konami plans on expanding on, as in the latest download more interesting items are appearing.
+  
+  **Here are direct snippets found so far** :
+  
+  Change Title
+  
+  Attach a Card Name to your Title
+  
+  Select Pack Name for your Title
+  
+  Select Title
+  
+  A special title for those whose love of a certain card knows no bounds. It will bear the name of the card for which you have reached the maximum possible number you can fit into your trunk!!
+  
+  (A separate window will open…)
+  
+  A special title where you can name yourself after the packs you have 100% completion rate for!!
+  
+  (A separate window will open…)
+  
+  Your first ever Title. All Duelists start on a level playing field afterall.
+  
+  A Title exclusive to Development Staff = “**KONAMI**”
+  
+  A title exclusive to the guardians of this game. The GAME MASTERS = “**GAME MASTER**”
+  
+  A Title given to Players in the JUMP FESTA events = “**JUMP FESTA**”
+  
+  Earned for your 3 wins in the DUELIST TRIAL. Keep going!! You’ll get there!! = “**DUELIST**”
+  
+  Earned for your 3 win streak in GUNSLINGER.You’re well on your way to becoming an expert!! = “**GUNSLINGER**”
+  
+  A Title reserved for the CHAMPIONSHIP WINNERS only!! Honor and Glory, it’s all yours!! = “**Y.O.C WINNER**”
+  
+  The proof that you made it to the Final of the CHAMPIONSHIP.You may not have won, but a monumental achievement nonetheless = “**Y.O.C. FINALIST**”
+  
+  A title for those that made the last 4 of the CHAMPIONSHIP.A privilege restricted for some of the finest duelists on the world = “**Y.O.C. S-FINALIST**”
+  
+  A title for those that made the last 8 of the CHAMPIONSHIP.If you make it this far, you must be something special = “**Y.O.C. Q-FINALIST**”
+  
+  A title for those who got past the PRELIMINARY TOURNAMENT = “**Y.O.C. QUALIFIER**”
+  
+  A worthy QUALIFIER for the FINAL TOURNAMENT who has come out on top of over 500 duelists = “**THE TP RANKER**”
+  
+  A title for those who has summoned many high level monsters = “**BRONZE SUMMONER**”
+  
+  A title for a great summoner who has summoned an even greater number of high level monsters = “**SILVER SUMMONER**”
+  
+  A title for the master summoner who has summoned an infinite amount of high level monsters = “**GOLDEN SUMMONER**”
+  
+  A title for those who has summoned many fusion monsters = “**BRONZE FUSIONIST**”
+  
+  A title for a great summoner who has summoned an even greater number of fusion monsters = “**SILVER FUSIONIST**”
+  
+  A title for the master summoner who has summoned an infinite amount of fusion monsters = “**GOLDEN FUSIONIST**”
+  
+  A title to show that you have the basic grasp of how to use traps = “**BRONZE TRAP ARTIST**”
+  
+  A title to show that you have acquired the art of trapping = “**SILVER TRAP ARTIST**”
+  
+  A title to show that you are now officially the master of traps = “**GOLDEN TRAP ARTIST**”
+  
+  A title to show that you have the basic grasp of how to use magic cards = “**BRONZE SPELLCASTER**”
+  
+  A title to show that you have acquired the art of magic = “**SILVER SPELLCASTER**”
+  
+  A title to show that you are now officially the master of magic = “**GOLDEN SPELLCASTER**”
+  
+  A title for the never-say-die duelist renowned for comeback wins = “**NEVER SAY DIE WARRIOR**”
+  
+  A title for the indefatigable duelist renowned for many comeback wins = “**NEVER SAY DIE CHAMPION**”
+  
+  A title worthy of a hero. For those who refuse to accept defeat = “**NEVER SAY DIE HERO**”
+  
+  The title to show you are no longer a beginner. Wear it with pride! = “**???**”
+  
+  The title for the seasoned duelist. A sign of your devotion = “**SILVER DUELIST**”
+  
+  The title reserved for those who duel for the love of dueling. You are the pride of all duelists!! = “**???**”
+  
+  The title reserved for the special few whose love of dueling knows no bounds. Where will your path lead to now? = “**???**”
+  
+  The title reserved for those who reach the highest level of dueling. What do you see now that you have reached the top? = “**???**”
+  
+  A title for those who surrendered way too early. It ain’t over until it’s over! Fight to your last card!! = “**MR. 1 TURN SURRENDER**”
+  
+  A title for the true Afro lover. These horns don’t grow overnight you know!! = “**THE AFRO KAISER**”
+  
+  A title for the true lover of the Quiff!! Feel like a king? For sure!! = “**THE KING OF QUIFFS**”
+  
+  A title for the card collector. Will your love of cards allow you to see their hearts? = “**THE CARD ENTHUSIAST**”
+  
+  A title for those with a vast card collection. Card collection is an infinite quest… = “**THE CARD COLLECTOR**”
+  
+  A title for those who live for the sake of having a bigger collection… Yes, you are the true king of card collectors = “**THE CARD HOARDER**”
+  
+  A title for the expert duelist who has claimed the highest prize in all 3 weekend events. It’s the sign of a true expert = “**???**”
+  
+  A title for those with true legendary status. A privilege only open to CHAMPIONSHIP QUALIFIERS = “**THE LEGENDARY HERO**”
+  
+  **There are also extensive mention of friendship tokens - here are some examples :**
+  
+  A sign of friendship with all NPC’s. Never has a duelist been loved so much by the inhabitants of the Yu-Gi-Oh! World as yourself!!
+  
+  A token of friendship with Mai Valentine. “Don’t speak… A guy this good doesn’t need to say anything.”
+  
+  A token of friendship with Jim Crocodile Cook. “Ah yeah!! Congrats ol’ mate!! You did good!!”
+  
+  **Spirit of Sword** : Look like they will improve Title System now we can have more Title.
+  
+  In The Past There is “Novice Duelist” for Duelist who didn’t get any Title
+  “Duelist” for Player who win a Duelist Trial Event
+  “Gunslinger” for Player who earned 4-5 winning streak during Gunslinger Event
+  and … sorry I can’t remember but There is a Title for YOC
+  “Title System” is something I forgotten about it.
+  **“Title System” are under development we will see it in action soon, Some Title may have a condition before you acquire it, For a Full List of Title you can see it in source0 comment.**
+  
+</details>
+
+# Patch From Konami on 25 July 2008
+<details>
+  <summary>Click to expand</summary>
+
+  “**Title System**” are available now, We can get more Title and can easily change it, Today when I login to the game I got a New Title “**Eternal Challenger**” just like when I got Deck Recipe or Avatar Item From NPC (You may got a different Title than mine).
+  
+  ![yo2 received title](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/got-title.jpg)
+  
+  New Menu was added It’s “**Change Title**” You can change you Player  Title here
+  
+  ![yo2 title](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/yo2-title.jpg)
+  
+  When you click on it You will see this screen
+  
+  ![yo2 title system](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/yo2-title-system.jpg)
+  
+  You can change your Title by select 1 from Title Available, You can also see a received Condition here too
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/yo2-title-system-2.jpg)
+  
+  All Title have a condition to obtain it, We know some from Previous Post but still missing some I will complete it as soon as I know.
+  
+  Not only Title 2 New Cards was added into The Shop, **Freya, Spirit of The Victory** and **Meltiel, Sage of the Sky** from Duel Pass Divine Judgment now available in The Shops (30 MP for each one).
+  
+  ![New MP Cards Meltiel and Freya](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/new-mp-meltiel-and-freya.jpg)
+  
+  Divine Judgment Expansion Pack also added by this update
+  
+  ![duelpass divine judgment expansion pack](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/dp-divine-judgment-expansion-pack.jpg)
+  
+  For The List of cards you can see it from YGOOCGDB
+  
+  Konami also confirm Duel Pass Absolute Darkness on Konami Style Now http://www.konamistyle.jp/ecitem/item50470.html
+  
+</details>
+
+# Patch From Konami on 01 August 2008
+<details>
+  <summary>Click to expand</summary>
+
+  All Event Cards was added into data. 1 new cards is Infernal Dragon
+  
+  ![yo2 chimeratech fortress dragon](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/08/yo2-chimeratech-fortress-dragon.jpg) ![yo2 infernal dragon](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/08/yo2-infernal-dragon.jpg)
+  
+  Some of Header Text was change. This is the example, **Left** = Old card **Right** = The New One
+  
+  ![destiny draw](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/08/old-destiny-draw.jpg) ![yo2 destiny draw](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/08/yo-2-destiny-draw.jpg)
+  
+  ![card trooper](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/08/old-card-trooper.jpg) ![yo2 Card Trooper](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/08/yo2-card-trooper.jpg)
+  
+  I think we got it now GS 7 win is Infernal Dragon and 30 Star Evolution Match Card is Card Trooper because All of them are Duelist Pack Cards, They have more chance than other promo cards.
+  
+  **Card Trooper** = **Duelist Pack 3 Judai Edition 2**,
+  
+  **Over Destiny, D-Hero Malicious, D-Counter, Eternal Dread, Destiny Draw** = **Duelist Pack 5 - Edo Phoenix Edition**
+  
+  **Ruthless Denial and Infernal Dragon are from Duelist Pack 4 - Hell Kaiser Edition**)
+  
+  **Next Event Cards are Duelist Pack Cards**
+  
+  Not only New cards was added Some Cards Effect and Animation also added by this update for Example when Your Opponent use Crush Card Virus (All of your cards in hand are move forward in the screen).
+  
+</details>
+
+# Patch From Konami on 28 August 2008
+<details>
+  <summary>Click to expand</summary>
+
+  This update enabled “**Ultimate Match**” As well as added six of the cards that are being used as prizes for Ultimate Match : Winged Rhynos, Brain Crusher, Gemini Imps, Tualatin, Ancient Gear Engineer & Ancient Gear Explosive.
+  
+  Three new npcs are now also being prepared, their images have been released but we wont see them in game yet til their profiles. dialogues and decks are finalised:
+  
+  **Jim “Crocodile” Cook**
+  
+  ![NPC Jim Crocodile Cook](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/npc-jim-crocodile-cook.jpg)
+  
+  **Alternative Jaden** (**Judai from YU-GI-OH GX Season 4**) holding the “**Academy Red 2**” Duel Disk:
+  (info under the link ‘Duel Disk” at the top of this page needs updating.)
+  
+  ![NPC Haou Judai](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/npc-hao-judai.jpg)
+  
+  **Mai Valentine (Kujaku Mai)**
+  
+  ![NPC Mai Valentine](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/npc-kujaku-mai.jpg)
+  
+</details>
+
+# Patch From Konami on 12 September 2008
+<details>
+  <summary>Click to expand</summary>
+
+  Today New Ban/Restrict comes also some cards was added into data Here it is…
+  
+  ![yo2 ulevo](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-ulevo.jpg) ![yo2 mosaic manticore](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-mosaic-manticore.jpg) ![yo2 voltic kong](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-voltic-kong.jpg)
+  
+  ![yo2 botanicle lion](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-botanical-lion.jpg) ![yo2 plague wolf](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-plague-wolf.jpg) ![yo2 e-hero inferno](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-e-hero-inferno.jpg)
+  
+  I’m sure Ulevo is Season 7 (Summer 2008) Top TP Prize Card and at TP Selection Screen I didn’t see Gorz The Emissary of Darkness, Chimeratech Fortress Dragon and Anti-Spell Fragrance
+  
+  ![tp selection screen no gorz](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/tp-selection-screen.jpg)
+  
+  Top Prize card from Anniversary Trial 50 and Ultimate Match aren’t available for selection.
+  
+  **Note**: A Number of card type that you can choose from is 2743
+  
+  Also a New Duel Disk was added into the Shop, It’s Academy Red 2 Duel Disk The same one that Judai wear but This is an Exclusive Duel Disk for Female only. You can get it by going to The Shop as a Female.
+  
+  ![Academy Red 2 Duel Disk for female](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/academy-red-2-duel-disk-in-shop.jpg)
+  
+  You can buy it for 20 MP, Right Now we have only Female Academy Red 2 Duel Disk, For Male version it will release in the future.
+  
+</details>
+
+# Patch From Konami on 26 September 2008
+<details>
+  <summary>Click to expand</summary>
+
+  Today New Pack was added
+  
+  ![yo2 booster pack 48 lodt](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/online-booster-pack-48-lodt.jpg)
+  
+  Online Booster Pack 48 (Light of Destruction) are available now
+  
+  New Duel Disk was added into “**Kame Shop**“, It’s Battle City B Duel Disk Available for both male and female.
+  
+  ![battle city b male dueldisk](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/new-dueldisk-battle-city-b.jpg)
+  
+  ![battle city b female dueldisk](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/new-dueldisk-battle-city-b2.jpg)
+  
+  No new MP card/NPC and Booster Pack 47 (PTDN) was added into the Shops.
+  
+  **Note** : The Latest Booster Pack will never be on The Shops unless they release a new one. It seem like they want player to opening a latest booster pack not just opening by MP.
+  
+</details>
+
+# Patch From Konami on 17 October 2008
+<details>
+  <summary>Click to expand</summary>
+
+  **Spirit of Sword** : Today Patch Many Things was added. First is Expansion Pack, 2 Future Expansion Packs image and data was added. We know what are in it before it release.
+  
+  **Absolute Darkness Expansion Pack**
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/absolute-darkness-expansion.jpg)
+  
+  **Monsters (5)**
+  Aswan Apparition
+  Dark Effigy
+  Despair From The Dark
+  Goblin King
+  Second Goblin
+  
+  **Spell (3)**
+  Fire’s of Doomsday
+  Linear Accelerator Cannon
+  Mass Diver
+  
+  **Trap (2)**
+  Hate Buster
+  Labyrinth of Nightmare
+  
+  **Dragon’s Dominion Expansion Pack**
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/dragons-dominion-expansion.jpg)
+  
+  **Monsters (5)**
+  Divine Dragon - Excelion
+  Hino-Kagu-Tsuchi
+  Mirage Dragon
+  Sacred Phoenix of Nephthys
+  Spirit Ryu
+  
+  **Spell (4)**
+  Ante
+  Double Attack
+  Shield & Sword
+  Soul Exchange
+  
+  **Trap (1)**
+  The Dragon’s Bead
+  
+  Also a lot of new cards was added into data (105 cards), Cards added include all TCG Exclusive cards up to Phantom Darkness
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-test-tiger.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-allure-of-darkness.jpg)
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-prime-material-dragon.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-darklord-zerato.jpg)
+  
+  All Game Promo cards was added (Up to YU-GI-OH GX Tag Force Evolution)
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-dark-bribe.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-dimensional-prison.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-nurse-reficule-the-fallen-one.jpg)
+  
+  All Limited Edition cards was added (Up to Limited Edition 11)
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-arcana-force-ex-the-light-ruler.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-beast-king-barbaros.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-red-eyes-darkness-metal.jpg)
+  
+  Premium Pack cards also added up to Premium Pack 11
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-athena.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-valhalla-hall-of-the-fallen.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-mezuki.jpg)
+  
+  Remain cards from Duelist Pack was added
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-evil-hero-infernal-prod.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-dark-calling.jpg)
+  
+  All Duel Disk Pomo was added
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-e-hero-prisma.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-arms-hole.jpg)
+  
+  All Structure Deck cards up to Structure Deck 14 “Advent of Emperors” was added into data
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-trade-in.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-herald-of-creation.jpg)
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-caius-the-shadow-monarch.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-ddr.jpg)
+  
+  A lot of Book Promo cards was added
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-kuraz-the-light-monarch.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-dark-simorgh.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-emperor-setem.jpg)
+  
+  ![yo2 phantom of chaos](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-phantom-of-chaos.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-vortex-trooper.jpg)
+  
+  World Championship 2007 Promo also added into data
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-chimera-the-master-of-the-beast.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-emperor-of-lightning.jpg)
+  
+  **source0 :** Pretty large update today (26 megs), which added alot of cards to the database, in fact a total of 105 new or alternative art cards. Rather than show all the many pictures, I’ll just give the names
+  
+  Sixth Sense / Exploder Dragon / Voltic Kong / Botanical Lion / Gravity Behemoth / Gemini Summoner / Ocean’s Keeper / Thousand-Eyes Jellyfish / Cranium Fish / Abyssal Kingshark / Mormolith / Fossil Tusker / Phantom Dragonray Bronto / Il Blud / Blazewing Butterfly / Goka, the Pyre of Malice / Cold Enchanter / Ice Master / Angel O7 / Felgrand Dragon / Darkblaze Dragon / Herald of Creation / Decoy Dragon / Trade-In / The Big Saturn / Fiendish Engine omega / Armityle the Chaos Phantom / White Night Dragon / Arcana Force Ex - The Light Ruler / Card Blocker / Beast King Barbaros / Splendid Venus / Mad Reloader / Dark Bribe / Chaos Burst / Phantom of Chaos / Nurse Reficule the Fallen One / Dark Cure / Brutal Potion / Evil Hero Infernal Prodigy / Armor Breaker / Evil Hero Wild Cyclone / Evil Hero Infernal Sniper / Evil Hero Malicious Fiend / Dark Calling / Revoke Fusion / Hero’s Rule 2 / Carrierroid / Armoroid Gaidengo / Elemental Hero Voltic / Belial - Marquis of Darkness / Mezuki / Chimaera, the Master of Beasts / Emperor of Lightning / Exodius the Ultimate Forbidden Lord / Thunder King Rai-Oh / Deep Diver / Burden of the Mighty / Dimensional Prison / Vortex Trooper / Fog King / Fossil Dyna Pachycephalo / Gladiator Beast Octavius / Gladiator Beast Torax / Test Tiger / Defensive Tactics / Dragon Ice / Tongue Twister / Skreech / Royal Firestorm Guards / Veil of Darkness / Security Orb / Elemental Hero Prisma / Card Ejector / Arms Hole / Assault Armor / Evil Blast / Gaap the Divine Soldier / Caius the Shadow Monarch / Dimensional Alchemist / Samsara Kaiser / D.D.R. - Different Dimension Reincarnation / By Order of the Emperor / Evil Dragon Ananta / Red-Eyes Darkness Metal Dragon / Earth Giant Gaia Plate / Saurobeast Brachion / Tethys the Light Divine / Dark Grepher / Darklord Zerato / Darknight Parshath / Deepsea Macrotrema / Metabo Globster / Golden Flying Fish / Prime Material Dragon / Lonefire Blossom / Aztekipede, the Worm Warrior / Allure of Darkness / Athena / Hecatrice / Valhalla, Hall of the Fallen / Emperor Setem / Kuraz the Light Monarch / Dark Simorgh / Beast Machine King Barbaros Ur
+  
+  Keep in mind that although these cards are now fully defined (including within the banlist) it does not tell us they will be available in game soon. It could just means Konami has a wide choice of what they want for next event cards, or it could mean Konami is clearing up the database for the final time before it starts developing ygo online 3 …..
+  
+  **Note** : Added into data doesn’t mean it release in game yet, All of these cards aren’t release now, Also Duelpass Dragon’s Dominion aren’t confirm on Konamistyle yet but it already confirm in data now
+  
+  Also New Duel Disk was added into the shop, It’s Blade Duel Disk For Male (15 MP)
+  
+  ![blade duel disk added into the shop](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/new-duel-disk-blade-for-male.jpg)
+  
+</details>
+
+# Patch From Konami on 24 October 2008
+<details>
+  <summary>Click to expand</summary>
+
+  Only 2 New MP cards in the shops
+  
+  ![new mp plagur wolf and Recurring Nightmare](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/new-mp-dp-phase-14.jpg)
+  
+  Plague Wolf and Recurring Nightmare fromDuelpass Absolute Darkness are available for 30 MP,
+  
+  Konami also confirm Duelpass Dragon’s Dominion on Konamistyle now, sorry for late post I was on vacation
+  
+</details>
+
+# Patch From Konami on 31 October 2008
+<details>
+  <summary>Click to expand</summary>
+
+  2 New MP Cards was added It’s Rivalry of Warlords and Metalsilver Armor [Missing cards from Booster Pack 25 (OCG 302)]
+  
+  ![New MP Rivalry of Warlords and Metal Silver Armor](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/new-mp-31-october-08.jpg)
+  
+  30 MP for each one
+  
+  New Expansion Pack also added Today
+  
+  ![Absolute Darkness Expansion Pack](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/absolute-darkness-expansion.jpg)
+  
+  **Absolute Darkness Expansion Pack** are available now
+  
+</details>
+
+# Patch From Konami on 28 November 2008
+<details>
+  <summary>Click to expand</summary>
+
+  New Avatar Part added into the shop, It’s Skinhead Hairstyle for 25 MP (For Male Only)
+  
+  ![yo2 avatar part skinhead hairstyle](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/avatar-part-skinhead.jpg)
+  
+</details>
+
+# Patch From Konami on 16 January 2009
+<details>
+  <summary>Click to expand</summary>
+
+  New Ban List come (Spring 2009 Ban List) TP Selection Day and 1 Avatar Part was added into the shop, It’s Plaster For 10 MP
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/avatar-plaster.jpg)
+  
+  As For Top Prize Card from The Last Season (Winter 2008) It’s Meteor The Matchless
+  
+  ![winter 2008 tournament ranking top prize card](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/tp-season-8-prize-card.jpg)
+  
+</details>
