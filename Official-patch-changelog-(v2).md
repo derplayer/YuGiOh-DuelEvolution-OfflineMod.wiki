@@ -35,121 +35,82 @@
 
 # Patch From Konami on 27 July 2007
 <details>
-  <summary>Click to expand</summary>
+<summary>Click to expand</summary>
 
-  $\color{blue}{\textsf{Patch}}$in this day add a lot of thing into this game First it is $\color{blue}{\textsf{CPU Opponent. Tenjoin Asuka}}$ and $\color{blue}{\textsf{Kaiba Seto}}$ are in game now.You can see him/her on Card Store at Duel Academy and inside Kaiba Corporation Building but You can’t Duel with $\color{blue}{\textsf{CPU}}$ now.
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4xqprhd.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4u2xhxz.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/63u9n4o.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6fhq51i.png)
-  
-  They add $\color{blue}{\textsf{TV Screen pictures}}$ that will show you CPU Duel is Available (not in game yet)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6giorux.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/68cs7bk.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/66jmf15.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/5xxhcur.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6gxoy35.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4yhvb84.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6g30piw.png)
-  
-  There is $\color{blue}{\textsf{12 CPU Opponents}}$from picture they will show in TV Screen.
-  
-  **$\color{blue}{\textbf{$\color{gray}{\textsf{CPU Domino City}}$}}$**
-  
-  $\color{blue}{\textsf{Mutoh Yugi or Atemu}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/5zeqk55.png)
-  
-  $\color{blue}{\textsf{Mazaki Anzu}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/67ppzx3.png)
-  
-  $\color{blue}{\textsf{Kaiba Seto}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4q7kx2c.png)
-  
-  $\color{blue}{\textsf{???}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/54d645t.png)
-  
-  $\color{blue}{\textsf{???}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/52234ue.png)
-  
-  $\color{blue}{\textsf{???}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6fzxx1y.png)
-  
-  **$\color{blue}{\textbf{$\color{red}{\textsf{CPU Duel Academy}}$}}$**
-  
-  $\color{blue}{\textsf{Yuki Judai}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4uuf0pw.png)
-  
-  $\color{blue}{\textsf{Manjoume Thunder}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4vi49ky.png)
-  
-  $\color{blue}{\textsf{CPU Tenjoin Asuka}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/520ok8w.png)
-  
-  $\color{blue}{\textsf{???}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6b9h8b4.png)
-  
-  $\color{blue}{\textsf{???}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4yzjmt4.png)
-  
-  $\color{blue}{\textsf{???}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/room_tv_cpu_npc_a06.png)
-  
-  They Add $\color{blue}{\textsf{Blue Duel Disk}}$ It seem like this is for anyone who compete in $\color{blue}{\textsf{Championship Summer 2007 $\color{gray}{\textsf{like Red Duel Disk in Previous Championship.}}$}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4q71et5.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6bm48j4.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4ku4shi.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4y6ufkg.png)
-  
-  Change $\color{blue}{\textsf{NDS Qualifiers Uniform from old design to This Design}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4kvhhyw.png)
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6ge9928.png)
-  
-  TV Screen at your room change now to $\color{blue}{\textsf{Championship Summer 2007 Reservation}}$
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/67sp9g1.png)
-  
-  Now it show Description on Structure Deck
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6ag7wg7.png)
-  
-  Show Ban/Restrict Cards in Deck Construction Screen
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4ta8g9z.png)
-  
-  Now It’s show Cards Missing if you load a deck that have forbidden cards or Cards you don’t have it.
-  
-  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6auq5v6.png)
-  
-  $\color{blue}{\textsf{CPU Opponent}}$ will release soon maybe next week or when $\color{blue}{\textsf{Force of The Breaker}}$ come out, I am sure it will come out with New outfit/Uniform.Maybe it will come out before $\color{blue}{\textsf{Mileage}}$ and from What I saw maybe it’s not free dueling with CPU because they may award you some Cards or Bonus cards/Deck/New Outfit/Suit/Uniform.
+$\color{blue}{\textsf{Patch}}$ in this day adds a lot of things into this game! First, it is $\color{blue}{\textsf{CPU Opponent}}$. $\color{blue}{\textsf{Tenjoin Asuka}}$ and $\color{blue}{\textsf{Kaiba Seto}}$ are in game now. You can see him/her on Card Store at Duel Academy and inside Kaiba Corporation Building but You can’t Duel with $\color{blue}{\textsf{CPU}}$ now.
+
+| | | |
+|---|---|---|
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4xqprhd.png) | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4u2xhxz.png) | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/63u9n4o.png) |
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6fhq51i.png) | | |
+
+They've added $\color{blue}{\textsf{TV Screen pictures}}$ that will show you CPU Duel is Available (not in game yet).
+
+| | | |
+|---|---|---|
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6giorux.png) | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/68cs7bk.png) | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/66jmf15.png) |
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/5xxhcur.png) | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6gxoy35.png) | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4yhvb84.png) |
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6g30piw.png) | | |
+
+---
+
+### CPU Opponents
+
+There are $\color{blue}{\textsf{12 CPU Opponents}}$ from the pictures, and they will show on the TV Screen.
+
+| CPU Domino City | Image | CPU Duel Academy | Image |
+| :------------------------------ | :------------------------------------------------------------------------------------------------- | :------------------------------ | :------------------------------------------------------------------------------------------------- |
+| $\color{blue}{\textsf{Mutoh Yugi or Atemu}}$ | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/5zeqk55.png) | $\color{blue}{\textsf{Yuki Judai}}$          | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4uuf0pw.png) |
+| $\color{blue}{\textsf{Mazaki Anzu}}$         | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/67ppzx3.png) | $\color{blue}{\textsf{Manjoume Thunder}}$    | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4vi49ky.png) |
+| $\color{blue}{\textsf{Kaiba Seto}}$          | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4q7kx2c.png) | $\color{blue}{\textsf{CPU Tenjoin Asuka}}$   | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/520ok8w.png) |
+| $\color{blue}{\textsf{???}}$                 | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/54d645t.png) | $\color{blue}{\textsf{???}}$                 | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6b9h8b4.png) |
+| $\color{blue}{\textsf{???}}$                 | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/52234ue.png) | $\color{blue}{\textsf{???}}$                 | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4yzjmt4.png) |
+| $\color{blue}{\textsf{???}}$                 | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6fzxx1y.png) | $\color{blue}{\textsf{???}}$                 | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/room_tv_cpu_npc_a06.png) |
+
+---
+
+### Other Updates
+
+They added a $\color{blue}{\textsf{Blue Duel Disk}}$. It seems like this is for anyone who competed in Championship Summer 2007, similar to the Red Duel Disk in the previous championship.
+
+| | | |
+|---|---|---|
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4q71et5.png) | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6bm48j4.png) | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4ku4shi.png) |
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4y6ufkg.png) | | |
+
+They also changed the $\color{blue}{\textsf{NDS Qualifiers Uniform from old design to This Design}}$.
+
+| | | |
+|---|---|---|
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4kvhhyw.png) | ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6ge9928.png) | |
+
+The TV Screen at your room now shows $\color{blue}{\textsf{Championship Summer 2007 Reservation}}$.
+
+| | | |
+|---|---|---|
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/67sp9g1.png) | | |
+
+Now, it shows a **Description on Structure Deck**.
+
+| | | |
+|---|---|---|
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6ag7wg7.png) | | |
+
+It now shows **Ban/Restrict Cards in the Deck Construction Screen**.
+
+| | | |
+|---|---|---|
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/4ta8g9z.png) | | |
+
+And it now shows **Cards Missing** if you load a deck that has forbidden cards or cards you don’t own.
+
+| | | |
+|---|---|---|
+| ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6auq5v6.png) | | |
+
+---
+
+$\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when $\color{blue}{\textsf{Force of The Breaker}}$ comes out. I'm sure it will come out with a New outfit/Uniform. Maybe it will come out before $\color{blue}{\textsf{Mileage}}$, and from what I saw, it might not be free dueling with CPU, as they may award you some Cards or Bonus cards/Deck/New Outfit/Suit/Uniform.
 </details>
 
 # Patch From Konami on 17 August 2007
@@ -164,7 +125,7 @@
   
   ![image](https://web.archive.org/web/2012/i19.tinypic.com/4mjv7ed.png)
   
-  **$\color{blue}{\textbf{Add a Backgound image,Icon,Button in}}$**$\color{blue}{\textsf{**Card Shop**}}$
+  **$\color{blue}{\textbf{Add a Backgound image,Icon,Button in Card Shop}}$**
   
   ![image](https://web.archive.org/web/2012/i10.tinypic.com/6g8ql2a.png)
   
@@ -186,7 +147,7 @@
   
   ![image](https://web.archive.org/web/2012/i13.tinypic.com/6g1zl1g.png) ![image](https://web.archive.org/web/2012/i19.tinypic.com/4msptn9.png) ![image](https://web.archive.org/web/2012/i13.tinypic.com/4ldadc1.png) ![image](https://web.archive.org/web/2012/i18.tinypic.com/52z2fwi.png) ![image](https://web.archive.org/web/2012/i10.tinypic.com/4ktcu49.png) ![image](https://web.archive.org/web/2012/i16.tinypic.com/4xps8yu.png) ![image](https://web.archive.org/web/2012/i17.tinypic.com/6as2jiu.png) ![image](https://web.archive.org/web/2012/i10.tinypic.com/4qgbwn4.png) ![image](https://web.archive.org/web/2012/i13.tinypic.com/4lq2qtj.png) ![image](https://web.archive.org/web/2012/i13.tinypic.com/4ztbh93.png) ![image](https://web.archive.org/web/2012/i11.tinypic.com/4p1s9l3.png) ![image](https://web.archive.org/web/2012/i13.tinypic.com/5ymlytv.png) ![image](https://web.archive.org/web/2012/i18.tinypic.com/4vg17jq.png) ![image](https://web.archive.org/web/2012/i13.tinypic.com/4xpsf2u.png) ![image](https://web.archive.org/web/2012/i13.tinypic.com/6257kty.png) ![image](https://web.archive.org/web/2012/i19.tinypic.com/4xzevx1.png) ![image](https://web.archive.org/web/2012/i12.tinypic.com/62dc3fm.png) ![image](https://web.archive.org/web/2012/i18.tinypic.com/4mj5xu1.png)
   
-  $\color{blue}{\textsf{**Add NPC profile**}}$
+  $\color{blue}{\textsf{Add NPC profile}}$
   
   $\color{blue}{\textsf{YAMI YUGI}}$
   
