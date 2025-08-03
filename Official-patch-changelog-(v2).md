@@ -1034,53 +1034,53 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
   **$\color{gray}{\textbf{Edo Phoenix}}$**
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-edo-phoenix.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-edo-phoenix.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/edo-phoenix-suit.png?w=425&h=502)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/edo-phoenix-suit.png?w=425&h=502)
   
   **$\color{gray}{\textbf{Hell Kaiser}}$**
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-hell-kaiser.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-hell-kaiser.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/kaisers-suit.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/kaisers-suit.png?w=450)
   
   **$\color{gray}{\textbf{Marik}}$**
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-marik.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-marik.png?w=450)
   
   **$\color{gray}{\textbf{Bakura}}$**
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-bakura.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-bakura.png?w=450)
   
   **$\color{gray}{\textbf{Rare Hunter’s Suit?}}$**
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/rh-suit.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/rh-suit.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/rh-suit-girl.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/rh-suit-girl.png?w=450)
   
   $\color{blue}{\textsf{**A Lot of Duel Disk was added**}}$
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd2.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd2.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd3.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd3.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd1.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd1.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd6.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd6.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd7.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd7.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd4.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd4.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd5.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd5.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd8.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd8.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd9.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd9.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd10.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd10.png?w=450)
   
-  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd11.png?w=450)
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/newdd11.png?w=450)
   
   $\color{red}{\textsf{*NPC Johan and Johnouchi are available now, Friendship Level 3 was added. Now you can get Character Cloth when your Friendship LV reach L.V. 3 and God Card are in game now It’s in Yugi and Kaiba Third Deck Recipe “Osiris Thunder” and “Obelisk descend from the sky”.}}$
   
@@ -1093,4 +1093,152 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   $\color{blue}{\textsf{Obelisk Summon}}$ http://www.youtube.com/watch?v=CLjQud1tSfQ
   
   **$\color{gray}{\textbf{Credit : loto11}}$**
+</details>
+
+# Patch From Konami on 22 February 2008
+<details>
+  <summary>Click to expand</summary>
+
+  Last Week New Pack was added Gladiator’s Assault are available now but It’s not available in Card Shop yet It seem like Konami want player to opening new booster pack when it release.
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/02/p07-1-b46.png?w=450)
+  
+  On 23 Febuary 2008 OCG Light of Destruction release It seem like Online Booster Pack will keep distance from In Real Life 2 Pack? Maybe when OCG The Duelist Genesis release Online Phantom Darkness will release also.
+  
+  Pack 45 Tactical Evolution also available now in Card Shop
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/02/p07-1-b45.png?w=450)
+  
+  New MP Card Machiners Sniper
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/02/6304.png?w=450)
+  
+  Konami Style also update picture from Duel Pass Rainbow Explosion
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/02/itemwo013-j1p1_1.jpg?w=450)
+  
+  http://www.konamistyle.jp/ecitem/item46208.html
+  
+  Its been three weeks now since i saw something new from the konami patch update. maybe this means that konami is trying to hide them from us until they are official released, Maybe  from now on no more future stuff.
+  
+  And  Now I plan to move this blog, Free WordPress Blog is good but I am bored of it I want a full control  of Blog so I can add /edit  everything. Now I already register Domain Name and Host it but I need time to manage and configure it. I will move there when I am ready.
+</details>
+
+# Patch From Konami on 29 February 2008
+<details>
+  <summary>Click to expand</summary>
+
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-bakura.png?w=440&h=414)
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-hell-kaiser.png?w=440&h=432)
+  
+  $\color{gray}{\textsf{2 new cards was added from Hell Kaiser’s Deck Recipe}}$
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/02/6947.png?w=450) ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/02/6948.png?w=450)
+  
+  $\color{gray}{\textsf{You can check NPC Item given out at ygo-academy}}$http://www.ygo-academy.com/mybbprod/showthread.php?tid=854&page=1
+</details>
+
+# Patch From Konami on 13 March 2008
+<details>
+  <summary>Click to expand</summary>
+
+  This update extends the existing 18 duel disksto a new total of 29 disks.
+  ($\color{gray}{\textsf{Note: These image files have existed in the data for some time, but they are only fully defined now.}}$)
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/03/academy-red-2-dd.png?w=450)
+  
+  $\color{red}{\textsf{Academy Red 2}}$$\color{red}{\textsf{$\color{gray}{\textsf{$\color{red}{\textsf{:}}$ A new and customized version of the Duel Academy Model Duel disk.
+  Kitted out in the same colours and specs as Jaden’s.}}$}}$
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/03/academy-yellow-2-dd.png?w=450)
+  
+  $\color{red}{\textsf{$\color{gray}{\textsf{Academy Yellow 2 $\color{gray}{\textsf{:}}$}}$}}$ A new and customized version of the Duel Academy Model Duel disk.$\color{red}{\textsf{$\color{gray}{\textsf{As used by Tyranno Hassleberry}}$}}$
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/03/academy-blue-2-dd.png?w=450)
+  
+  $\color{red}{\textsf{$\color{blue}{\textsf{Academy Blue 2 :}}$}}$ A new and customized version of the Duel Academy Model Duel disk. As used by Chazz Princeton.
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/03/blade-dd.jpg?w=450)
+  
+  $\color{gray}{\textsf{**Blade :**}}$A new type of Duel disk where the name perfectly reflects its design. The Duel disk has a luminous edge which makes it look like a razor sharp blade!! Are your dueling skills as sharp as this Duel disk?
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/03/blade-gold-dd.png?w=450)
+  
+  $\color{gray}{\textsf{Blade Gold :}}$ A prize for the duelist with the honour of being crowned the world’s finest duelist.$\color{gray}{\textsf{To own one is a privilege limited to very few.}}$
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/03/blade-silver-dd.png?w=450)
+  
+  $\color{gray}{\textsf{Blade Silver :}}$A special edition of the Blade Dueldisk. The silver colour adds to its sharpness!! A prize for those who showed great sharpness and tenacity in coming through the tough PRELIMINARY events.
+  
+  ![image](https://duelevolution.wordpress.com/wp-content/uploads/2008/03/blade-black-dd.png?w=450)
+  
+  **Blade Black :**The Blade Duel disk in black!! An exclusive for the top TP rankers, it’s a great item to show just how good a duelist you are!!
+  
+  ![Image and video hosting by TinyPic](https://i0.wp.com/i27.tinypic.com/2cwln5l.png)
+  
+  Battle City ß : The much improved version of the best selling Battle City a model Duel disk. It’s new lightweight frame makes it a very desirable Duel Disk. Especially in long gruelling duels.
+  
+  ![Image and video hosting by TinyPic](https://i0.wp.com/i32.tinypic.com/15dtp3d.png)
+  
+  $\color{gray}{\textsf{Battle City ß Gold :}}$ The all new winner’s prize for the CHAMPIONSHIP!! A Duel disk fit for the world’s greatest duelist!! Wear it with pride and honour!!
+  
+  ![Image and video hosting by TinyPic](https://i0.wp.com/i28.tinypic.com/28ktwzt.png)
+  
+  $\color{gray}{\textsf{Battle City ß Silver : This Silver model is a prize for all winners of PRELIMINARY TOURNAMENTS in the CHAMPIONSHIP. Now that you have qualified, all you need to do now is to win the FINAL TOURNAMENT!!}}$
+  
+  ![Image and video hosting by TinyPic](https://i0.wp.com/i28.tinypic.com/2mhahhv.png)
+  
+  **Battle City ß Black** : A special version of the Battle City ß model. Exclusive to those who make the grade in the TP Rankings. It’s a must have item for accomplished duelists!!
+</details>
+
+# Patch From Konami on 05 April 2008
+<details>
+  <summary>Click to expand</summary>
+
+  **Three new cards added today** :
+  
+  ![image](https://web.archive.org/web/2012/i26.tinypic.com/k37xfq.png) ![image](https://web.archive.org/web/2012/i28.tinypic.com/1230api.jpg)
+  
+  ![image](https://web.archive.org/web/2012/i26.tinypic.com/2r3v9zo.png)
+  
+  Also new profiles have been created for upcoming npcs.
+  
+  **Yami Marik**
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-marik.png?w=440&h=470)
+  
+  Yami Marik is the dark persona of Marik Ishtar who is usually sealed by the powers of Odion Ishtar. He is the owner of the “Millenium Rod” and as head of the “Ghouls” organization, involved in organized crime. Nothing will give Yami Marik more pleasure than inflicting pain and suffering on others as he is unlike his true persona, a ruthless and sadistic thug.
+  His deck is known as the “Immortality Deck” including the Egyptian God Card “The Winged Dragon of Ra”
+  
+  **Aster Phoenix [Edo Phoenix in JPN]**
+  
+  ![image](https://web.archive.org/web/2012/https://duelevolution.wordpress.com/wp-content/uploads/2008/01/npc-edo-phoenix.png?w=440&h=525)
+  
+  A child protégé that seeks to find the one who kidnapped his father.
+  He was a professional duelist of the highest calibre, but in accordance with the predictions of Sartorius enrolled himself at the Duel Academy.
+  He was in many ways seen as an anti-hero to Jaden as due to his unorthodox and vigilante like attitude, but later changes his ways as he starts to see the way Jaden genuinely enjoys duels.
+  His deck is a hero deck with many “Destiny-Hero” cards which were a legacy of his missing father.
+  
+  Also some new deck recipes are coming, there looks like at least three each for the incoming npcs:
+  
+  **Marik ?:**
+  
+  **The coming of darkness** : A Darkness deck with potent Field Magic cards such as “Mystic Plasma Zone” designed to bring the best out of the many Darkness Monsters included in the deck.
+  The key to this deck is the monster card “Legendary Fiend”. Make use of cards such as “Soul Exchange” and “Metal Reflect Slime” to summon it! Once on the field, it’s time to activate “Mystic Plasma Zone” and raise its attack!! “Nightmare’s Wheel” is a great defensive card too.
+  **An offering to the shadows** : Much like Marik’s “The coming of darkness” deck, this deck contains defensive cards such as the “Metal Reflect Slime” and “Nightmare’s Steelcage” which are both perfect for repelling monster attacks. Once they are on the field, use “Malice Doll of Demise”, “Lava Golem” and “Ectoplasmer” to eat away at the opponent’s life points and then… feed him/her to the shadows.
+  **The Lord of all Winged Dragons** : ??
+  
+  **Aster:**
+  **Elemental Heroes Not?!** : This deck contains many Hero Monsters.
+  The key card is the “Elemental Hero Shining Phoenix Enforcer” which powers up in accordance to the number of Elemental Heroes in the graveyard as well as being indestructable in battle.
+  **The Destiny of Time** : A deck built around the Destiny Heroes set. The key strategy with this deck would be to draw Destiny Heroes using the effects of cards such as “Destiny Draw” and “Destiny Hero – Disk Commander”. Once they have been sent to the graveyard, it is time to summon the powerful “Destiny Hero – Dreadmaster” using the effect of “Clock Tower Prison”.
+  **Ultimate Destiny Hero** : Use the effects of cards such as “Destiny Hero – Dasher” which can’t be destroyed in battle as well as “Scapegoat” to make up the necessary numbers to special summon “Destiny Hero Plasma”. Once on the field, use its powerful effects to take control of the duel!!
+  
+  **??? :**
+  **The Forbidden Summon** : The aim of this deck is to special summon high level monsters using the effect of “Reasoning” and “Monster Gate” to quickly cease control of the field. These key cards can then be reclaimed when summoning the “Dark magician of Chaos” so that the player can then do the same thing all over again.
+  **Lumis and Umbra** : A deck full of Masked monsters with ritual cards such as “Manju of the Ten Thousand Hands” included for the purpose of summoning “The Masked Beast”. It’s high ATK makes it a potent threat to any opponent!
+  Masked monsters that get sent to the graveyard can also be used to tribute summon Sky Scourge monsters.
+  **Infinite plains** : A deck designed with the purpose of powering up the “Muka Muka” using support cards such as “Infinite Cards” while also protecting it using “Level Limit – Area B”.
+  Gadget cards as well as “Des Lacooda” have been included so that the player can quickly build up the hand. Use the effect of “Spiritual Earth Art – Kurogane” if “Muka Muka” is sent to the graveyard or “Release from Stone” if removed.
 </details>
