@@ -1,4 +1,4 @@
-# Patch From Konami on 06 July 2007
+# Patch on 06 July 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -15,7 +15,7 @@
   This Screen use when you got Item such as Duel Disk, New Uniform, Deck Recipe from NPC.
 </details>
 
-# Patch From Konami on 20 July 2007
+# Patch on 20 July 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -33,7 +33,7 @@
 </details>
 
 
-# Patch From Konami on 27 July 2007
+# Patch on 27 July 2007
 <details>
 <summary>Click to expand</summary>
 
@@ -113,7 +113,7 @@ And it now shows **Cards Missing** if you load a deck that has forbidden cards o
 $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when $\color{blue}{\textsf{Force of The Breaker}}$ comes out. I'm sure it will come out with a New outfit/Uniform. Maybe it will come out before $\color{blue}{\textsf{Mileage}}$, and from what I saw, it might not be free dueling with CPU, as they may award you some Cards or Bonus cards/Deck/New Outfit/Suit/Uniform.
 </details>
 
-# Patch From Konami on 17 August 2007
+# Patch on 17 August 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -235,7 +235,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   **$\color{gray}{\textbf{NPC may come out after this YOC finish because it seem like you will get some cards from NPC and if it’s come here at this time a lot of player will busy finding cards to use at YOC.}}$**
 </details>
 
-# Patch From Konami on 23 August 2007
+# Patch on 23 August 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -277,7 +277,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   $\color{blue}{\textsf{“Oh Yeah! Do you have this tracksuit? I asked Miss Dorothy at the store and she told me that they are always sold out… Do you wan’t it? I’m sorry, but it’s my spare. I hope you don’t mind. No don’t worry about it. It’s only for girls though!”}}$
 </details>
 
-# Patch From Konami on 31 August 2007
+# Patch on 31 August 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -324,7 +324,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   The double up in quotes is because there will be two shops.
 </details>
 
-# Patch From Konami on 07 September 2007
+# Patch on 07 September 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -353,7 +353,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   It appears that these cards were added to help give npcs the edge at higher levels ….
 </details>
 
-# Patch From Konami on 13 Sept 2007
+# Patch on 13 Sept 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -386,7 +386,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   Maybe confirming info about this Duel Pass will come with This month V-Jump.
 </details>
 
-# Patch From Konami on 28 September 2007
+# Patch on 28 September 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -569,7 +569,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   ![image](https://web.archive.org/web/2012/i22.tinypic.com/4l35va.jpg)
 </details>
 
-# Patch From Konami on 05 October 2007
+# Patch on 05 October 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -617,7 +617,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
 </details>
 
 
-# Patch From Konami on 18 October 2007
+# Patch on 18 October 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -630,7 +630,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   ![Image and video hosting by TinyPic](https://web.archive.org/web/2012/i23.tinypic.com/1zbwkz6.png)
 </details>
 
-# Patch From Konami on 07 November 2007
+# Patch on 07 November 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -666,7 +666,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   Also it looks like some animations were added for when Obelisk and Slifer are played (not that they are enabled in game yet). Shame I havent perfected how to convert the text scripts that create the shockwave animations entirely yet …
 </details>
 
-# Patch From Konami on 16 November 2007
+# Patch on 16 November 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -728,7 +728,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   $\color{red}{\textsf{*Jump Festa 2008 already matched for more information look at}}$ http://www.yugioh-online.net/top/japanese/jf_2008/tournament.html
 </details>
 
-# Patch From Konami on 22 November 2007
+# Patch on 22 November 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -747,7 +747,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   $\color{gray}{\textsf{For Online Pack 45 (Tactical Evolution) Card List you can see it at}}$ http://www.geocities.jp/yugiohonlinepart000006/p45.htmlhttp://www.ygo-academy.com/mybbprod/lad_card_list.php?display=pack&pack=146
 </details>
 
-# Patch From Konami on 30 November 2007
+# Patch on 30 November 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -778,7 +778,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   ![image](https://web.archive.org/web/2012/i214.photobucket.com/albums/cc254/duelevolutionbackup/itemWO012-J1p1_1.jpg)
 </details>
 
-# Patch From Konami on 06 December 2007
+# Patch on 06 December 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -853,7 +853,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/obeliskeffect.png)
 </details>
 
-# Patch From Konami on 13 December 2007
+# Patch on 13 December 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -866,7 +866,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   was not correctly displayed at times.
 </details>
 
-# Patch From Konami on 20 December 2007
+# Patch on 20 December 2007
 <details>
   <summary>Click to expand</summary>
 
@@ -904,7 +904,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   ![Loading ...](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/loading.gif)
 </details>
 
-# Patch From Konami on 04 January 2008
+# Patch on 04 January 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -936,7 +936,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   ![Loading ...](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/loading.gif)
 </details>
 
-# Patch From Konami on 11 January 2008
+# Patch on 11 January 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1006,7 +1006,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   ![Loading ...](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/loading.gif)
 </details>
 
-# Patch From Konami on 18 January 2008
+# Patch on 18 January 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1058,7 +1058,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   Look like 3 Crystal Cards above will release with Duel Pass Rainbow’s Explosion so it’s same with Duelist Pack 7 in real life, “Team System” for now only good for “Team Chat” you can talk directly to people from your team there maybe in the future they will add more thing. Nothing about Evolution Match but since they introduce it on V-Jump it will release soon.
 </details>
 
-# Patch From Konami on 25 January 2008
+# Patch on 25 January 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1139,7 +1139,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   **$\color{gray}{\textbf{Credit : loto11}}$**
 </details>
 
-# Patch From Konami on 22 February 2008
+# Patch on 22 February 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1168,7 +1168,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   And  Now I plan to move this blog, Free WordPress Blog is good but I am bored of it I want a full control  of Blog so I can add /edit  everything. Now I already register Domain Name and Host it but I need time to manage and configure it. I will move there when I am ready.
 </details>
 
-# Patch From Konami on 29 February 2008
+# Patch on 29 February 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1183,7 +1183,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   $\color{gray}{\textsf{You can check NPC Item given out at ygo-academy}}$http://www.ygo-academy.com/mybbprod/showthread.php?tid=854&page=1
 </details>
 
-# Patch From Konami on 13 March 2008
+# Patch on 13 March 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1236,7 +1236,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   **Battle City ß Black** : A special version of the Battle City ß model. Exclusive to those who make the grade in the TP Rankings. It’s a must have item for accomplished duelists!!
 </details>
 
-# Patch From Konami on 05 April 2008
+# Patch on 05 April 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1287,7 +1287,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   Gadget cards as well as “Des Lacooda” have been included so that the player can quickly build up the hand. Use the effect of “Spiritual Earth Art – Kurogane” if “Muka Muka” is sent to the graveyard or “Release from Stone” if removed.
 </details>
 
-# Patch From Konami on 25 April 2008
+# Patch on 25 April 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1299,7 +1299,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
  
 </details>
 
-# Patch From Konami on 19 May 2008
+# Patch on 19 May 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1359,7 +1359,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 22 May 2008
+# Patch on 22 May 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1393,7 +1393,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 30 May 2008
+# Patch on 30 May 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1425,7 +1425,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 04 July 2008
+# Patch on 04 July 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1439,7 +1439,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 11 July 2008
+# Patch on 11 July 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1562,7 +1562,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 25 July 2008
+# Patch on 25 July 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1598,7 +1598,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 01 August 2008
+# Patch on 01 August 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1626,7 +1626,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 28 August 2008
+# Patch on 28 August 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1649,7 +1649,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 12 September 2008
+# Patch on 12 September 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1675,7 +1675,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 26 September 2008
+# Patch on 26 September 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1697,7 +1697,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 17 October 2008
+# Patch on 17 October 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1799,7 +1799,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 24 October 2008
+# Patch on 24 October 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1813,7 +1813,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 31 October 2008
+# Patch on 31 October 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1831,7 +1831,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 28 November 2008
+# Patch on 28 November 2008
 <details>
   <summary>Click to expand</summary>
 
@@ -1841,7 +1841,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
-# Patch From Konami on 16 January 2009
+# Patch on 16 January 2009
 <details>
   <summary>Click to expand</summary>
 
