@@ -1,15 +1,19 @@
 # Patch From Konami on 06 July 2007
-**Patch 21 mb** today other than fixing a bug.They add something in Data of this game
+<details>
+  <summary>Click to expand</summary>
 
-![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6as2edf.png)
-
-![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6geclqp.png)
-
-![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/5ymbgah.png)
-
-![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6ewp5sg.png)
-
-This Screen use when you got Item such as Duel Disk, New Uniform, Deck Recipe from NPC.
+  **Patch 21 mb** today other than fixing a bug.They add something in Data of this game
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6as2edf.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6geclqp.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/5ymbgah.png)
+  
+  ![image](https://i0.wp.com/i214.photobucket.com/albums/cc254/duelevolutionbackup/6ewp5sg.png)
+  
+  This Screen use when you got Item such as Duel Disk, New Uniform, Deck Recipe from NPC.
+</details>
 # Patch From Konami on 20 July 2007
 # Patch From Konami on 27 July 2007
 # Patch From Konami on 17 August 2007
