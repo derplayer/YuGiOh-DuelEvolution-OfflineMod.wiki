@@ -10,6 +10,8 @@
 </details>
 
 # Anniversary Trial 50
+<img width="440" height="71" alt="image" src="https://github.com/user-attachments/assets/275fb110-eeff-49d0-a163-1694c5d9bb7e" />
+
 01. Win = Soultaker
 02. Win = Staunch Defender
 03. Win = Cloning
