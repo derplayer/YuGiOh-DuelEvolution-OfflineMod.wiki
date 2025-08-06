@@ -18,3 +18,5 @@ Useful in game restoration!
 [https://ygo4u.de.tl](https://ygo4u.de.tl)
 
 [https://ghosteam.forumpro.fr/c1-yu-gi-oh-online](https://ghosteam.forumpro.fr/c1-yu-gi-oh-online)
+
+[https://blog.goo.ne.jp/tokugawa1600_001/images](https://blog.goo.ne.jp/tokugawa1600_001/images)
