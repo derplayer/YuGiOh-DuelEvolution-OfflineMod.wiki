@@ -93,7 +93,16 @@
   NPC using a cards from Old Ban/Restricted List and they never update their decks following New Ban/Restrict List.
   
   **Why don’t I see a location for Non Character NPC? It’s because every friday after Maintenence they will change a spot some NPC may disappear also some NPC that disappeared before may appear again, It’s random every Friday and I don’t have much time to walk around every friday to see where they are.**
-  
+
+# Deck recept
+A “Deck Recipe” you got from NPC is a “Structured Deck” entry that tells you what cards are needed to build a certain themed deck.
+
+When you are given a “Deck Recipe” you will not automatically get the cards that make it up.
+
+If you don’t have the cards that are needed to recreate the deck, they will be listed under “Cards Missing”. Some recipes may also included certain cards that may be forbidden or restricted by the rules, so it is up to you to adapt the recipe to suit.
+
+<img width="440" height="283" alt="4m35xfp" src="https://github.com/user-attachments/assets/bcfdeefb-8936-4bbd-b860-bfe5c19886f0" />
+
 
 # Level Point System
 <pre>
