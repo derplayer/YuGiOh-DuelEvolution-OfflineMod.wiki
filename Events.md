@@ -4,10 +4,10 @@
 [https://duelevolution.wordpress.com](https://duelevolution.wordpress.com)
 [http://www.yugioh-online.net/top/english/event/*](https://web.archive.org/web/*/http://www.yugioh-online.net/top/english/event/*)
 
-# ULTIMATE MATC
+# ULTIMATE MATCH
+![ultimate-match](https://github.com/user-attachments/assets/466880c7-6e8d-4e9b-aa9f-e24d3721705d)
 <details>
 <summary>Click to expand</summary>
-![ultimate-match](https://github.com/user-attachments/assets/466880c7-6e8d-4e9b-aa9f-e24d3721705d)
 [https://web.archive.org/web/20080902034338/http://www.yugioh-online.net/top/english/event/ultimate/index.html](https://web.archive.org/web/20080902034338/http://www.yugioh-online.net/top/english/event/ultimate/index.html)
 08/27/2008 23:00 PDT and 09/11/2008 18:00 PDT.
 ![preiskarten-ultimate-match](https://github.com/user-attachments/assets/1f9909f8-1cff-4a64-aee4-c1cdf4cb9aef)
