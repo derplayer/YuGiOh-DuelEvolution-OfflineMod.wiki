@@ -9,7 +9,7 @@ Useful in game restoration!
 
 [https://duelevolution.wordpress.com](https://duelevolution.wordpress.com)
 
-[http://www.duelevolution.info/](https://web.archive.org/web/20100412180112/http://www.duelevolution.info/)
+[http://www.duelevolution.info/](https://web.archive.org/web/20090202125927/http://duelevolution.info/)
 
 [http://www.yugioh-online.net/top/english/event/*](https://web.archive.org/web/*/http://www.yugioh-online.net/top/english/event/*)
 
