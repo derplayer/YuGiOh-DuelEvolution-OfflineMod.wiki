@@ -1428,6 +1428,22 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
 </details>
 
+# Patch on 20 June 2008
+<details>
+  <summary>Click to expand</summary>
+
+  1 cards from booster pack 34 (Rise of Destiny) was added to MP card, It is Tactical Espionage Expert (4 MP)
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/06/tactical-espionage-expert-mp.jpg)
+  
+  All Cards from next DT, GS, Evo Match was added into data only 1 new card It is Prometheus, King of The Shadow from Duel Pass Absolute Darkness.
+  
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/06/yo2-prometheus.jpg)
+  
+</details>
+
+</details>
+
 # Patch on 04 July 2008
 <details>
   <summary>Click to expand</summary>
