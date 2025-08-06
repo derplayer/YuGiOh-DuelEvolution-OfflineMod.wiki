@@ -1681,15 +1681,17 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
 
   Today New Pack was added
   
-  ![yo2 booster pack 48 lodt](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/online-booster-pack-48-lodt.jpg)
+  ![yo2 booster pack 48 lodt](https://static.wikia.nocookie.net/yugioh/images/e/ea/Pack48-Booster-YGOO.jpg)
   
   Online Booster Pack 48 (Light of Destruction) are available now
   
   New Duel Disk was added into “**Kame Shop**“, It’s Battle City B Duel Disk Available for both male and female.
   
-  ![battle city b male dueldisk](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/new-dueldisk-battle-city-b.jpg)
+  ![battle city b shop dueldisk](https://ojamas.wordpress.com/wp-content/uploads/2008/09/neue-dueldisk.jpg)
+
+  ![battle city b male dueldisk](https://ojamas.wordpress.com/wp-content/uploads/2008/09/neue-dueldisk-03.jpg)
   
-  ![battle city b female dueldisk](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/new-dueldisk-battle-city-b2.jpg)
+  ![battle city b female dueldisk](https://ojamas.wordpress.com/wp-content/uploads/2008/09/neue-dueldisk-02.jpg)
   
   No new MP card/NPC and Booster Pack 47 (PTDN) was added into the Shops.
   
