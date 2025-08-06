@@ -1,3 +1,8 @@
+# Important links
+[http://gmsophia.23.dtiblog.com/](https://web.archive.org/web/20080511192811/http://gmsophia.23.dtiblog.com/)
+[https://ojamas.wordpress.com/](https://ojamas.wordpress.com/)
+[https://duelevolution.wordpress.com](https://duelevolution.wordpress.com)
+
 # Anniversary Trial 50
 01. Win = Soultaker
 02. Win = Staunch Defender
