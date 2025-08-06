@@ -1,13 +1,15 @@
 # NPC Data
   ![yo2 npc navi ban](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/npc-navi-ban.png)
   
-  Before reading this you can read about NPC at [http://www.duelevolution.info/2007/09/07/npc-duels/,http://www.yugioh-online.net/top/english/cpu/index.html](www.yugioh-online.net/top/english/cpu/index.html)
+  Before reading this you can read about NPC at [https://web.archive.org/web/2012/http://www.duelevolution.info/2007/09/07/npc-duels](http://www.duelevolution.info/2007/09/07/npc-duels/) & [http://www.yugioh-online.net/top/english/cpu/index.html](www.yugioh-online.net/top/english/cpu/index.html)
   
   There are 2 Type of NPC First Type are Characters NPC from YU-GI-OH and YU-GI-OH Duel Monster GX. All of Characters NPC will stay at the same spot they don’t move between area and don’t remove from the game.
   
   Second Type of NPC is Standard NPC (Non Characters NPC), They will change a spot almost everyweek and some of them got remove from the game and return to the game also.
   
   **NPC will award you some An Avatar Item such as Cloth and Uniform, Cards, Deck Recipe, Title (For Deck Recipe only Deck Recipe not a Cards to make it Just a List of Cards NPC use)**
+
+<img width="540" height="90" alt="66lrsjr" src="https://github.com/user-attachments/assets/332a0482-870f-4c2e-8f2e-fc88c277f242" />
 
 ## Domino City
 |     |     |     |     |     |     |
@@ -63,6 +65,35 @@
 | [  <br>![NPC raMon](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/npc-ramon-thumb.jpg)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/npc-ramon.jpg)  <br>raMon | Draw! Draw! Exodia! | [![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png) = Emissary of The Afterlife | \-  | \-  | \-  |
 | [  <br>![npc sabasaba](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-sabasaba-thumb.jpg)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-sabasaba1.jpg)  <br>sabasaba | What Good is Defence | [![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png) = Wave Motion Cannon | \-  | \-  | \-  |
 | [![npc zuno](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/npc-zuno-thumb.jpg)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/npc-zuno.jpg)  <br>Zuno | The Dreaded Draw | [![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png) = Heavy Slump | [![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png)[![guns_star08_01](https://web.archive.org/web/20090122065334im_/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01-thumb.png)](https://web.archive.org/web/20090122065334/http://www.duelevolution.info/wp-content/uploads/2008/05/guns-star08-01.png) = Blue Tracksuit (For Male) | \-  | \-  |
+
+# Friendship level
+**“Friendship Level” is shown by the number of starts above an NPC avatar’s head, It’s have small star and Large star. This NPC List divide by Friendship Level you may look confuse if you don’t understand How It’s Work.**
+
+<img width="459" height="477" alt="4xlrk3o" src="https://github.com/user-attachments/assets/b727d95f-3507-4709-9031-43fec53827da" />
+
+
+  **By Default** You will get 1 Small Star every 2 win, 1 Draw and 1 Win = Losing 3 times
+    
+  **If you think It’s hard to to looking the list using Friendship LV, You can also look by number of duel.**
+  
+  **5 Wins** = 1 Single Card from (Some NPC)+A Chance to Duel Kaiba or Asuka or Yami Marik (Some NPC will gave you a chance to duel, you don’t need to beat all just 1 of them)
+  
+  **9 Wins** = 1st Deck Recipe From NPC (Note : You just got only a list from his/her Deck, You don’t get a cards from it.)
+  
+  **14 Wins** = 2nd Single Card from Character NPC
+  
+  **18 Wins** = 2nd Deck Recipe From Character NPC
+  
+  **23 Wins** = 3rd Single Card From Character NPC
+  
+  **27 Wins** = 3rd Deck Recipe From Character
+  
+  **For Character NPC**
+    
+  NPC using a cards from Old Ban/Restricted List and they never update their decks following New Ban/Restrict List.
+  
+  **Why don’t I see a location for Non Character NPC? It’s because every friday after Maintenence they will change a spot some NPC may disappear also some NPC that disappeared before may appear again, It’s random every Friday and I don’t have much time to walk around every friday to see where they are.**
+  
 
 # Level Point System
 <pre>
