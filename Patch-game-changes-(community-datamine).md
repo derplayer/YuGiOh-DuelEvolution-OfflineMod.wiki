@@ -1793,7 +1793,7 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
   Remain cards from Duelist Pack was added
   
-  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-evil-hero-infernal-prod.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-dark-calling.jpg)
+  ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/evil-hero-infernal-prodigy.jpg) ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/dark-calling.jpg)
   
   All Duel Disk Pomo was added
   
