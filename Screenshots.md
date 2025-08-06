@@ -1,3 +1,9 @@
+# November 17, 2007
+<img width="1028" height="791" alt="image" src="https://github.com/user-attachments/assets/75744318-7c80-43c5-ae4b-843919dacd38" />
+
+# January 8, 2008
+<img width="1028" height="794" alt="image" src="https://github.com/user-attachments/assets/0c470301-e7aa-45ef-b684-447a9bcf21b0" />
+
 # January 25, 2008
 ![gs-win](https://github.com/user-attachments/assets/7f84b27b-1faa-4551-9b41-d88a1964d305)
 
