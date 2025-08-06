@@ -1835,7 +1835,8 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
 
   Only 2 New MP cards in the shops
   
-  ![new mp plagur wolf and Recurring Nightmare](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/new-mp-dp-phase-14.jpg)
+  ![new mp plagur wolf and Recurring Nightmare](https://static.wikia.nocookie.net/yugioh/images/d/d7/PlagueWolf-SR06-EN-C-1E.png)
+  ![new mp plagur wolf and Recurring Nightmare](https://static.wikia.nocookie.net/yugioh/images/e/e1/RecurringNightmare-SR06-EN-C-1E.png)
   
   Plague Wolf and Recurring Nightmare fromDuelpass Absolute Darkness are available for 30 MP,
   
