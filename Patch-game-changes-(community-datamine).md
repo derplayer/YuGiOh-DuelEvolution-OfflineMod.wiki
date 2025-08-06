@@ -924,19 +924,6 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
   Nothing special no new cards on the shop but on 19 January (Release Date of Duel Pass Dinosaur’s Roar) maybe they will add more cards into the shop because previous V-Jump show Duel Pass Dinosaur’s Roar Expantion Pack.
   
-  ####### Related Posts
-  
-  ![1 Star](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
-  
-  ![2 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
-  
-  ![3 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
-  
-  ![4 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
-  
-  ![5 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
-  
-  ![Loading ...](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/loading.gif)
 </details>
 
 # Patch on 11 January 2008
@@ -947,8 +934,8 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
   Two new clothing additions, not sure of what they are called yet Not Available yet, It’s Johan and Johnouchi’s Cloth, Maybe in the future NPC will award you their cloth.
   
-  ![Jesse’s Garms](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/avatar-part-johan-suit.jpg)
-  
+  ![Jesse’s Garms](https://github.com/user-attachments/assets/5fb03f11-8735-4216-8c90-67af083a6af0)
+
   ![Joey’s Garms](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/avatar-part-katsuya-suit.jpg)
   
   If you are curious on that t-shirt design here is a better image:
@@ -979,9 +966,14 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
   Upcoming NPCS From YU-GI-OH and YU-GI-OH GX Series
   
-  ![npc chibi kaiser ryo](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-kaiser.jpg) ![npc chibi edo phoenix](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-edo-phoenix.jpg) ![npc chibi jim crocodile](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-jim.jpg)
-  
-  ![npc chibi marik](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-marik.jpg) ![npc chibi bakura](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-bakura.jpg) ![npc chibi mai](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-mai.jpg)
+![npc chibi kaiser ryo](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-kaiser.jpg) 
+![npc chibi edo phoenix](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-edo-phoenix.jpg) 
+
+![npc chibi jim crocodile](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-jim.jpg)
+![npc chibi marik](https://github.com/user-attachments/assets/8dcda1af-cceb-4a98-a2d9-a4c094a281af)
+
+![npc chibi bakura](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-bakura.jpg)
+![npc chibi mai](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/2008/07/npc-chibi-mai.jpg)
   
   Kaiser’s Ryo, Edo Phoenix, Jim Crocodile Cook, Marik Ishtar, Bakura Ryo, Kujaku Mai (I really hate dub name)
   
@@ -994,19 +986,6 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
   **From** : http://yowiki.yugioh-portal.net/
   
-  ####### Related Posts
-  
-  ![1 Star](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
-  
-  ![2 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
-  
-  ![3 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
-  
-  ![4 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
-  
-  ![5 Stars](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/stars/rating_off.gif)
-  
-  ![Loading ...](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/plugins/wp-postratings/images/loading.gif)
 </details>
 
 # Patch on 18 January 2008
