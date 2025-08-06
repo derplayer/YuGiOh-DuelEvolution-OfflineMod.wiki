@@ -2,6 +2,7 @@
 [http://gmsophia.23.dtiblog.com/](https://web.archive.org/web/20080511192811/http://gmsophia.23.dtiblog.com/)
 [https://ojamas.wordpress.com/](https://ojamas.wordpress.com/)
 [https://duelevolution.wordpress.com](https://duelevolution.wordpress.com)
+[http://www.yugioh-online.net/top/english/event/*](https://web.archive.org/web/*/http://www.yugioh-online.net/top/english/event/*)
 
 # Anniversary Trial 50
 01. Win = Soultaker
