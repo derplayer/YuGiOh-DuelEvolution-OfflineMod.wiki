@@ -1,9 +1,3 @@
-# Important links
-[http://gmsophia.23.dtiblog.com/](https://web.archive.org/web/20080511192811/http://gmsophia.23.dtiblog.com/)
-[https://ojamas.wordpress.com/](https://ojamas.wordpress.com/)
-[https://duelevolution.wordpress.com](https://duelevolution.wordpress.com)
-[http://www.yugioh-online.net/top/english/event/*](https://web.archive.org/web/*/http://www.yugioh-online.net/top/english/event/*)
-
 # ULTIMATE MATCH
 <pre>
 08/27/2008 23:00 PDT and 09/11/2008 18:00 PDT.
