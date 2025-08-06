@@ -1,3 +1,6 @@
+# Booster pack list
+[https://yugioh.fandom.com/wiki/Category:Yu-Gi-Oh!_Online_sets](https://yugioh.fandom.com/wiki/Category:Yu-Gi-Oh!_Online_sets)
+
 # Patch on 06 July 2007
 <details>
   <summary>Click to expand</summary>
