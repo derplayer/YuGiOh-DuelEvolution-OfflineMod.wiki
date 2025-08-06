@@ -1674,10 +1674,19 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
 
   Today New Ban/Restrict comes also some cards was added into data Here it is…
   
-  ![yo2 ulevo](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-ulevo.jpg) ![yo2 mosaic manticore](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-mosaic-manticore.jpg) ![yo2 voltic kong](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-voltic-kong.jpg)
+  ![yo2 ulevo](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-ulevo.jpg)
+  ![yo2 mosaic manticore](https://ojamas.wordpress.com/wp-content/uploads/2008/09/mosaic-manticore.jpg)
+  ![yo2 mosaic voltic kong](https://ojamas.wordpress.com/wp-content/uploads/2008/09/voltic-kong.jpg)
   
-  ![yo2 botanicle lion](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-botanical-lion.jpg) ![yo2 plague wolf](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-plague-wolf.jpg) ![yo2 e-hero inferno](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-e-hero-inferno.jpg)
+  ![yo2 botanicle lion](https://ojamas.wordpress.com/wp-content/uploads/2008/09/botanical-lion.jpg)
+  ![yo2 plague wolf](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-plague-wolf.jpg)
+  ![yo2 e-hero inferno](https://ojamas.wordpress.com/wp-content/uploads/2008/09/eheld-inferno1.jpg)
   
+  ![heros-bond](https://github.com/user-attachments/assets/c01dbfc8-c172-47ee-9244-39bec8d24a3a)
+  ![ehero-poison-rose](https://github.com/user-attachments/assets/dfb28dce-2893-42d8-8e8c-091c98f1d26b)
+  ![rose-bud](https://github.com/user-attachments/assets/f90680a9-3468-44bd-8105-d3a7f3961421)
+  ![elemental-hero-knospe](https://github.com/user-attachments/assets/d28e52c0-6710-4ba1-8f44-bd4d8b5bb168)
+
   I’m sure Ulevo is Season 7 (Summer 2008) Top TP Prize Card and at TP Selection Screen I didn’t see Gorz The Emissary of Darkness, Chimeratech Fortress Dragon and Anti-Spell Fragrance
   
   ![tp selection screen no gorz](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/tp-selection-screen.jpg)
@@ -1772,11 +1781,11 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
   All Game Promo cards was added (Up to YU-GI-OH GX Tag Force Evolution)
   
-  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-dark-bribe.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-dimensional-prison.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-nurse-reficule-the-fallen-one.jpg)
+  ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/dark-bribe.jpg) ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/dimensional-prison.jpg) ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/nurse.jpg)
   
   All Limited Edition cards was added (Up to Limited Edition 11)
   
-  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-arcana-force-ex-the-light-ruler.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-beast-king-barbaros.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-red-eyes-darkness-metal.jpg)
+  ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/arcana-force-ex-the-light-ruler.jpg) ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/beast-king-barbaros.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-red-eyes-darkness-metal.jpg)
   
   Premium Pack cards also added up to Premium Pack 11
   
@@ -1798,13 +1807,13 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
   
   A lot of Book Promo cards was added
   
-  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-kuraz-the-light-monarch.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-dark-simorgh.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-emperor-setem.jpg)
+  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-kuraz-the-light-monarch.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-dark-simorgh.jpg) ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/emperor-setem.jpg)
   
-  ![yo2 phantom of chaos](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-phantom-of-chaos.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-vortex-trooper.jpg)
+  ![yo2 phantom of chaos](https://ojamas.wordpress.com/wp-content/uploads/2008/10/poc.jpg) ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/vortex-trooper.jpg)
   
   World Championship 2007 Promo also added into data
   
-  ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-chimera-the-master-of-the-beast.jpg) ![image](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-emperor-of-lightning.jpg)
+  ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/chimera-master.jpg) ![image](https://ojamas.wordpress.com/wp-content/uploads/2008/10/emperor-of-lightning.jpg)
   
   **source0 :** Pretty large update today (26 megs), which added alot of cards to the database, in fact a total of 105 new or alternative art cards. Rather than show all the many pictures, I’ll just give the names
   
