@@ -21,6 +21,8 @@ Useful in game restoration!
 
 [https://blog.goo.ne.jp/tokugawa1600_001/images](https://blog.goo.ne.jp/tokugawa1600_001/images)
 
+[https://bbs.ruliweb.com/game/2027](https://bbs.ruliweb.com/game/2027)
+
 # Spellings
 游戏王ONLINE 2
 
