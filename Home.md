@@ -29,3 +29,5 @@ Useful in game restoration!
 游戏王OL2
 
 유희왕 온라인 2
+
+유희왕 온라인 2: 듀얼 에볼루션
