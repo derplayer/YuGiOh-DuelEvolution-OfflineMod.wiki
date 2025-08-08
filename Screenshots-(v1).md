@@ -40,73 +40,72 @@
 <pre>
 GLOBAL RANKING LIST - 01/10/2006 07:00 Uhr
 
-RANG TP NAME LOCATION
-1. 15444 WIZ EN
-2. 15064 NASA EN
-3. 14682 Nyeko JP
-4. 13656 Setoone EN
-5. 13118 Front EN
-6. 13056 HEKUTON EN
-7. 13028 ShinoAburame DE
-8. 12518 RYON113 EN
-9. 11916 papiyon EN
-10. 11692 Lebenspunkt0 USA
-
-11. 11642 Tsukuyomi777 USA
-12. 11486 RINARI EN
-13. 11446 Meandor DE
-14. 10870 METALGELAS EN
-15. 10668 PegasusSigma CH
-16. 10508 shinji116 JP
-17. 10202 SEEDjustice EN
-18. 10062 GMDEEPIMPACT EN
-19. 9914 donpacchi EN
-20. 9872 xxlolxx USA
-21. 9598 Maiccing EN
-22. 9590 desusaizu EN
-23. 9540 GEYMALK JP
-24. 9386 IMOHORRYHOOK JP
-25. 9248 FOXFARM EN
-26. 9156 Syootingstar JP
-27. 9140 ootukasinnichi EN
-28. 9072 Hanmabaki JP
-29. 9068 likudio GR
-30. 9062 Drmonroe EN
-31. 9050 Kaijin100 JP
-32. 9044 sena16 EN
-33. 9034 Hyäne KR
-34. 9026 ecokun EN
-35. 9008 himmlische EN
-36. 9006 GMKevin16007 DE
-37. 8990 Maxctran GB
-38. 8918 Aburi JP
-39. 8916 yasuto777 EN
-40. 8902 MEGUMIDESU EN
-41. 8872 Klage EN
-42. 8806 suzune543 EN
-43. 8766 TaichiYagami JP
-44. 8728 PPPSP EN
-45. 8716 Tigercafe EN
-46. 8662 susesemaus111 DE
-47. 8588 Akiharu JP
-48. 8588 STRIDER EN
-49. 8482 iyahann JP
-50. 8464 Schattensoldat AT
-51. 8454 KATOUKENZI JP
-
-68. 7360 masataka24 EN
-
-184. 5194 redsigu EN
-
-998. 2644 kadukeusu EN
-999. 2640 Sputnik1 GB
-1000. 2636 nesu EN
+RANG    TP    NAME LOCATION
+RANG 1. 15444 WIZ EN
+RANG 2. 15064 NASA EN
+RANG 3. 14682 Nyeko JP
+RANG 4. 13656 Setoone EN
+RANG 5. 13118 Front EN
+RANG 6. 13056 HEKUTON EN
+RANG 7. 13028 ShinoAburame DE
+RANG 8. 12518 RYON113 EN
+RANG 9. 11916 papiyon EN
+RANG 10. 11692 Lebenspunkt0 USA
+RANG 11. 11642 Tsukuyomi777 USA
+RANG 12. 11486 RINARI EN
+RANG 13. 11446 Meandor DE
+RANG 14. 10870 METALGELAS EN
+RANG 15. 10668 PegasusSigma CH
+RANG 16. 10508 shinji116 JP
+RANG 17. 10202 SEEDjustice EN
+RANG 18. 10062 GMDEEPIMPACT EN
+RANG 19. 9914 donpacchi EN
+RANG 20. 9872 xxlolxx USA
+RANG 21. 9598 Maiccing EN
+RANG 22. 9590 desusaizu EN
+RANG 23. 9540 GEYMALK JP
+RANG 24. 9386 IMOHORRYHOOK JP
+RANG 25. 9248 FOXFARM EN
+RANG 26. 9156 Syootingstar JP
+RANG 27. 9140 ootukasinnichi EN
+RANG 28. 9072 Hanmabaki JP
+RANG 29. 9068 likudio GR
+RANG 30. 9062 Drmonroe EN
+RANG 31. 9050 Kaijin100 JP
+RANG 32. 9044 sena16 EN
+RANG 33. 9034 Hyäne KR
+RANG 34. 9026 ecokun EN
+RANG 35. 9008 himmlische EN
+RANG 36. 9006 GMKevin16007 DE
+RANG 37. 8990 Maxctran GB
+RANG 38. 8918 Aburi JP
+RANG 39. 8916 yasuto777 EN
+RANG 40. 8902 MEGUMIDESU EN
+RANG 41. 8872 Klage EN
+RANG 42. 8806 suzune543 EN
+RANG 43. 8766 TaichiYagami JP
+RANG 44. 8728 PPPSP EN
+RANG 45. 8716 Tigercafe EN
+RANG 46. 8662 susesemaus111 DE
+RANG 47. 8588 Akiharu JP
+RANG 48. 8588 STRIDER EN
+RANG 49. 8482 iyahann JP
+RANG 50. 8464 Schattensoldat AT
+RANG 51. 8454 KATOUKENZI JP
+RANG ...
+RANG 68. 7360 masataka24 EN
+RANG ...
+RANG 184. 5194 redsigu EN
+RANG ...
+RANG 998. 2644 kadukeusu EN
+RANG 999. 2640 Sputnik1 GB
+RANG 1000. 2636 nesu EN
 </pre>
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/26f521eb-f6f6-4bf7-accf-d6e3f3722593" />
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/b38819cf-ca8b-4659-bb34-29fcb681e330" />
 <img width="624" height="480" alt="image" src="https://github.com/user-attachments/assets/1f3496d5-9c54-4e66-b4d7-f1dc3ca306b5" />
 <img width="618" height="480" alt="image" src="https://github.com/user-attachments/assets/02f5c1c1-2410-4b08-9f62-a548ad1fb95f" />
-
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/fa01269f-e00e-4260-bc24-8d045649fa43" />
 <img width="612" height="480" alt="image" src="https://github.com/user-attachments/assets/9fff1be4-86b6-4611-af19-9fb7f3a6e5a5" />
 <img width="615" height="480" alt="image" src="https://github.com/user-attachments/assets/7ae5fd3c-e9aa-4357-8276-1dbb1ed4c352" />
 </details>
@@ -147,14 +146,11 @@ RANG TP NAME LOCATION
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/3d45e148-7b20-4afc-add4-38fd2b0a6077" />
 </details>
 
-# December 01, 2006
+# December 01-04, 2006
 <details>
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/56dd58b9-f2af-4482-8f61-9a837f1d6a08" />
 <img alt="image" src="https://github.com/user-attachments/assets/17393741-e979-4aeb-919c-803e6fcb0849" />
-</details>
 
-# December 04, 2006
-<details>
 <img width="433" height="336" alt="image" src="https://github.com/user-attachments/assets/28dfbaa8-4871-4d9d-8462-961aa75efca2" />
 <img width="433" height="336" alt="image" src="https://github.com/user-attachments/assets/9650ba6b-d6e9-40ef-baa8-7695006b5da7" />
 <img width="436" height="336" alt="image" src="https://github.com/user-attachments/assets/40214008-88cc-46ed-9acc-955428f4c0ee" />
