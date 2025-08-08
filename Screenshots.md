@@ -39,5 +39,5 @@
 
 # December 02, 2008
 <details>
-<img width="1028" height="795" alt="image" src="https://github.com/user-attachments/assets/3b2cf783-80f9-4935-be83-ac58824ee456" />
+<img src="https://github.com/user-attachments/assets/3b2cf783-80f9-4935-be83-ac58824ee456" />
 </details>
