@@ -241,8 +241,7 @@ Best 8 sugio
 </details>
 
 # YOC Winter 2006
-<img width="190" height="40" alt="image" src="https://github.com/user-attachments/assets/52b1cdbb-7901-4e6a-9ca6-81dd096c3a85" />
-<br>`Start: November 11, 2006 | End: December 03, 2006`
+<img width="190" height="40" alt="image" src="https://github.com/user-attachments/assets/52b1cdbb-7901-4e6a-9ca6-81dd096c3a85" /><br>`Start: November 11, 2006 | End: December 03, 2006`
 <details>
 <pre>
 Preliminary schedule
@@ -276,8 +275,7 @@ Final
 </details>
 
 # YOC SPRING 2007
-<img width="190" height="44" alt="image" src="https://github.com/user-attachments/assets/190d22e5-1a74-4894-a1ba-2af47937ace8" />
-<br>`Start: March 21, 2006 | End: April 22, 2007`
+<img width="190" height="44" alt="image" src="https://github.com/user-attachments/assets/190d22e5-1a74-4894-a1ba-2af47937ace8" /><br>`Start: March 21, 2006 | End: April 22, 2007`
 <details>
 <img src="https://github.com/user-attachments/assets/80119c56-5c02-486d-94d2-2406e5c9e314" />
 <img src="https://github.com/user-attachments/assets/4f5296b6-40c8-4ec4-b859-4bd85d81640c" />
