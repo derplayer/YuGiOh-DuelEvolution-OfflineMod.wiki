@@ -293,3 +293,15 @@ Final
 <img src="https://github.com/user-attachments/assets/cd821ef3-543d-47a2-b710-0e461a2c101e" />
 <img src="https://github.com/user-attachments/assets/f6553f91-1033-42fa-9c2b-963e14b17216" />
 </details>
+
+# YOC SUMMER 2007
+<img width="359" height="28" alt="2025-08-08_21-14-00" src="https://github.com/user-attachments/assets/e84efb30-9e20-4ae6-b417-c9088a9fbd6e" />
+<details>
+<img width="264" height="201" alt="image" src="https://github.com/user-attachments/assets/41aebb92-5a75-4e7a-8481-6966b6c25a5b" />
+<img width="440" height="322" alt="image" src="https://github.com/user-attachments/assets/f597885a-ec68-4531-a51d-5ee0dc645798" />
+<img width="440" height="303" alt="image" src="https://github.com/user-attachments/assets/4382f37f-1b06-4304-b653-7130e72ce0d8" />
+<img width="440" height="304" alt="image" src="https://github.com/user-attachments/assets/66ed2ba0-ec6d-4d28-83da-2ddbf6639f3e" />
+<img width="440" height="303" alt="image" src="https://github.com/user-attachments/assets/4679d65d-6a38-45f8-b61f-59c537b9cfda" />
+<img width="567" height="440" alt="image" src="https://github.com/user-attachments/assets/ca9bc360-5a16-445e-ba73-045405db08f5" />
+<img width="574" height="43" alt="image" src="https://github.com/user-attachments/assets/06fac17d-c248-4e4a-a474-b5b912cbc8e1" />
+</details>
