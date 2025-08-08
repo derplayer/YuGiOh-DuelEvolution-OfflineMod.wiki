@@ -35,6 +35,37 @@
 
 </details>
 
+# September 06-18, 2006
+<details>
+<img width="620" height="480" alt="image" src="https://github.com/user-attachments/assets/7ea95a92-7721-499b-a4d2-b9fc7d91d268" />
+<img width="617" height="480" alt="image" src="https://github.com/user-attachments/assets/03cde835-e767-4a11-9a2a-498af58f6251" />
+<img width="614" height="480" alt="image" src="https://github.com/user-attachments/assets/5a986ddb-3544-451f-b674-3d7f1a10e1b4" />
+<img width="611" height="480" alt="image" src="https://github.com/user-attachments/assets/3f77515c-1187-43b0-aff3-3e60ac7ae945" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/408df7e2-6686-4766-8a32-45f03dffee23" />
+<img width="555" height="173" alt="image" src="https://github.com/user-attachments/assets/827ec649-b22a-4b0c-94f4-4a3a64688b60" />
+<img width="433" height="336" alt="image" src="https://github.com/user-attachments/assets/0c8d126a-d2e1-46ac-82d2-e908b9d8c389" />
+<img width="613" height="480" alt="image" src="https://github.com/user-attachments/assets/2f47fc45-d59b-4913-9d64-b483434bec7e" />
+<img width="429" height="336" alt="image" src="https://github.com/user-attachments/assets/07a19791-8636-4cf1-891f-b52081326697" />
+<img width="429" height="336" alt="image" src="https://github.com/user-attachments/assets/26fd5332-86ed-462b-bd95-1d447414628b" />
+<img width="618" height="480" alt="image" src="https://github.com/user-attachments/assets/9f3b6546-b592-4058-92bd-2923826ad5f7" />
+<img width="638" height="480" alt="image" src="https://github.com/user-attachments/assets/2ddb3c53-2be6-494c-beb4-55bce5a3d1e3" />
+</details>
+
+# September 21-30, 2006
+<details>
+<img width="620" height="480" alt="image" src="https://github.com/user-attachments/assets/c481f7b6-c76d-4f2a-9680-9da7d0171d8e" />
+<img width="619" height="480" alt="image" src="https://github.com/user-attachments/assets/b22930b7-efc4-42c1-9965-0c8235d4e64b" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d8139d53-2137-4d30-ad7c-beddaef5de00" />
+<img width="429" height="336" alt="image" src="https://github.com/user-attachments/assets/fc8e17a0-772e-457d-8d84-d05622e9aa85" />
+<img width="618" height="480" alt="image" src="https://github.com/user-attachments/assets/398fde54-ae52-43df-9ec9-a3e7441f9391" />
+<img width="429" height="336" alt="image" src="https://github.com/user-attachments/assets/50376277-9795-4f75-8a6d-e36e7b51e86c" />
+<img width="612" height="480" alt="image" src="https://github.com/user-attachments/assets/1b8e95ea-7103-4765-98ad-72d48b197826" />
+<img width="612" height="480" alt="image" src="https://github.com/user-attachments/assets/d04611fc-0894-4baf-851d-796322880e76" />
+<img width="612" height="480" alt="image" src="https://github.com/user-attachments/assets/47e776f5-7ddb-44de-a8e7-ccab6df8e49b" />
+<img width="612" height="480" alt="image" src="https://github.com/user-attachments/assets/afcf969a-6107-4503-a9d4-66e81c9a00ce" />
+
+</details>
+
 # October 01-12, 2006
 <details>
 <pre>
