@@ -1,16 +1,16 @@
 # November 17, 2007
 <details>
-<img width="1028" height="791" alt="image" src="https://github.com/user-attachments/assets/75744318-7c80-43c5-ae4b-843919dacd38" />
+<img alt="image" src="https://github.com/user-attachments/assets/75744318-7c80-43c5-ae4b-843919dacd38" />
 </details>
 
 # January 8, 2008
 <details>
-<img width="1028" height="794" alt="image" src="https://github.com/user-attachments/assets/0c470301-e7aa-45ef-b684-447a9bcf21b0" />
+<img src="https://github.com/user-attachments/assets/0c470301-e7aa-45ef-b684-447a9bcf21b0" />
 </details>
 
 # January 25, 2008
 <details>
-![gs-win](https://github.com/user-attachments/assets/7f84b27b-1faa-4551-9b41-d88a1964d305)
+<img src="https://github.com/user-attachments/assets/7f84b27b-1faa-4551-9b41-d88a1964d305" />
 </details>
 
 # March 25, 2008
@@ -33,8 +33,8 @@
 
 # April 14, 2008
 <details>
-![grinder](https://github.com/user-attachments/assets/874e84ee-7463-4a88-af8e-da100bd2f30e)
-![grind-them](https://github.com/user-attachments/assets/91747f6d-2ace-4937-8d61-e1b27fb4621b)
+<img src="https://github.com/user-attachments/assets/874e84ee-7463-4a88-af8e-da100bd2f30e" />
+<img src="https://github.com/user-attachments/assets/7f84b27b-1faa-4551-9b41-d88a1964d305" />
 </details>
 
 # December 02, 2008
