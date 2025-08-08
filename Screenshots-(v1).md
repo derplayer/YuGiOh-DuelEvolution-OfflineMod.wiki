@@ -35,15 +35,122 @@
 
 </details>
 
-# November 25, 2006
+# October 01-12, 2006
 <details>
+<pre>
+GLOBAL RANKING LIST - 01/10/2006 07:00 Uhr
+
+RANG TP NAME LOCATION
+1. 15444 WIZ EN
+2. 15064 NASA EN
+3. 14682 Nyeko JP
+4. 13656 Setoone EN
+5. 13118 Front EN
+6. 13056 HEKUTON EN
+7. 13028 ShinoAburame DE
+8. 12518 RYON113 EN
+9. 11916 papiyon EN
+10. 11692 Lebenspunkt0 USA
+
+11. 11642 Tsukuyomi777 USA
+12. 11486 RINARI EN
+13. 11446 Meandor DE
+14. 10870 METALGELAS EN
+15. 10668 PegasusSigma CH
+16. 10508 shinji116 JP
+17. 10202 SEEDjustice EN
+18. 10062 GMDEEPIMPACT EN
+19. 9914 donpacchi EN
+20. 9872 xxlolxx USA
+21. 9598 Maiccing EN
+22. 9590 desusaizu EN
+23. 9540 GEYMALK JP
+24. 9386 IMOHORRYHOOK JP
+25. 9248 FOXFARM EN
+26. 9156 Syootingstar JP
+27. 9140 ootukasinnichi EN
+28. 9072 Hanmabaki JP
+29. 9068 likudio GR
+30. 9062 Drmonroe EN
+31. 9050 Kaijin100 JP
+32. 9044 sena16 EN
+33. 9034 Hyäne KR
+34. 9026 ecokun EN
+35. 9008 himmlische EN
+36. 9006 GMKevin16007 DE
+37. 8990 Maxctran GB
+38. 8918 Aburi JP
+39. 8916 yasuto777 EN
+40. 8902 MEGUMIDESU EN
+41. 8872 Klage EN
+42. 8806 suzune543 EN
+43. 8766 TaichiYagami JP
+44. 8728 PPPSP EN
+45. 8716 Tigercafe EN
+46. 8662 susesemaus111 DE
+47. 8588 Akiharu JP
+48. 8588 STRIDER EN
+49. 8482 iyahann JP
+50. 8464 Schattensoldat AT
+51. 8454 KATOUKENZI JP
+
+68. 7360 masataka24 EN
+
+184. 5194 redsigu EN
+
+998. 2644 kadukeusu EN
+999. 2640 Sputnik1 GB
+1000. 2636 nesu EN
+</pre>
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/26f521eb-f6f6-4bf7-accf-d6e3f3722593" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/b38819cf-ca8b-4659-bb34-29fcb681e330" />
+<img width="624" height="480" alt="image" src="https://github.com/user-attachments/assets/1f3496d5-9c54-4e66-b4d7-f1dc3ca306b5" />
+<img width="618" height="480" alt="image" src="https://github.com/user-attachments/assets/02f5c1c1-2410-4b08-9f62-a548ad1fb95f" />
+
+<img width="612" height="480" alt="image" src="https://github.com/user-attachments/assets/9fff1be4-86b6-4611-af19-9fb7f3a6e5a5" />
+<img width="615" height="480" alt="image" src="https://github.com/user-attachments/assets/7ae5fd3c-e9aa-4357-8276-1dbb1ed4c352" />
+</details>
+
+# October 23-30, 2006
+<details>
+<img width="619" height="480" alt="image" src="https://github.com/user-attachments/assets/4d71c530-64c8-457e-9d19-3a3b70014044" />
+<img width="618" height="480" alt="image" src="https://github.com/user-attachments/assets/bd2e6a46-9299-4f54-b1bf-ecb4a47f6a44" />
+<img width="619" height="480" alt="image" src="https://github.com/user-attachments/assets/ff9e8df4-9482-4444-9f60-911e8a15bd24" />
+<img width="618" height="480" alt="image" src="https://github.com/user-attachments/assets/f69566e7-105c-453f-9032-de132244d285" />
+<img width="638" height="480" alt="image" src="https://github.com/user-attachments/assets/cc1fa7d1-3ae3-4f56-8972-c12d4bbc73ec" />
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/2a101869-e3e5-4f33-93fe-f340bac7ed6f" />
 <img width="640" height="479" alt="image" src="https://github.com/user-attachments/assets/d2ad304f-092d-4e47-8259-332fe590c3a1" />
 </details>
 
+# November 07-10, 2006
+<details>
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/b1621b9f-03af-4385-b48c-90bbecd717fc" />
+<img width="637" height="480" alt="image" src="https://github.com/user-attachments/assets/94fec910-d532-4991-beca-192b89069684" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/8fe6d91e-0742-4d85-8577-e21f804b131b" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/0b620d82-cace-4131-bd83-6ad78ca6ea96" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/275123cd-e7d6-4f98-91cc-3b7dd8880aa6" />
+</details>
+
+# November 25, 2006
+<details>
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/86e500c9-eebe-4b5b-9c3d-75400de7c15a" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a075f1f1-3c08-4174-8f0c-df5372424937" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/8de7bbb5-71f7-479d-87aa-1e590b9736cd" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/28930807-c24b-4637-8aa5-8ef740e7d4e7" />
+</details>
+
+# November 28, 2006
+<details>
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/754d13df-c16d-43b8-ba02-683a8e74edf3" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/df75f3d4-5c2f-4e5a-92e2-6c45c0bdde15" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/54941fea-ef49-4c06-8e43-be9590715866" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/3d45e148-7b20-4afc-add4-38fd2b0a6077" />
+</details>
+
 # December 01, 2006
 <details>
-<img width="658" height="345" alt="image" src="https://github.com/user-attachments/assets/17393741-e979-4aeb-919c-803e6fcb0849" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/56dd58b9-f2af-4482-8f61-9a837f1d6a08" />
+<img alt="image" src="https://github.com/user-attachments/assets/17393741-e979-4aeb-919c-803e6fcb0849" />
 </details>
 
 # December 04, 2006
