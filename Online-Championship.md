@@ -296,6 +296,8 @@ Final
 
 # YOC SUMMER 2007
 <img width="359" height="28" alt="2025-08-08_21-14-00" src="https://github.com/user-attachments/assets/e84efb30-9e20-4ae6-b417-c9088a9fbd6e" />
+
+[![Watch the video](https://img.youtube.com/vi/vu8NQOkJr84/0.jpg)](https://www.youtube.com/watch?v=vu8NQOkJr84) Video
 <details>
 <img width="264" height="201" alt="image" src="https://github.com/user-attachments/assets/41aebb92-5a75-4e7a-8481-6966b6c25a5b" />
 <img width="440" height="322" alt="image" src="https://github.com/user-attachments/assets/f597885a-ec68-4531-a51d-5ee0dc645798" />
