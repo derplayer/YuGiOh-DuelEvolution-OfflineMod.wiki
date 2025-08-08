@@ -20,3 +20,8 @@ Useful in game restoration!
 [https://ghosteam.forumpro.fr/c1-yu-gi-oh-online](https://ghosteam.forumpro.fr/c1-yu-gi-oh-online)
 
 [https://blog.goo.ne.jp/tokugawa1600_001/images](https://blog.goo.ne.jp/tokugawa1600_001/images)
+
+# Spellings
+游戏王ONLINE 2
+游戏王OL2
+유희왕 온라인 2
