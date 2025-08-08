@@ -23,5 +23,7 @@ Useful in game restoration!
 
 # Spellings
 游戏王ONLINE 2
+
 游戏王OL2
+
 유희왕 온라인 2
