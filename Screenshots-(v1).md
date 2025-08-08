@@ -1,0 +1,6 @@
+# December 24, 2004
+<details>
+<pre>https://web.archive.org/web/*/http://blues4city.51.net:80/online/*</pre>
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/0d82fbab-6dd9-4303-84b9-d5caed67db0a" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/84f88841-c8eb-4a22-88d2-9dff71649a21" />
+</details>
