@@ -15,8 +15,10 @@
 
 # March 25, 2008
 <details>
-![ring-trade](https://github.com/user-attachments/assets/8a98dff2-9b63-4880-9aad-93aed644f19b)
-## mario34 (shop screenshots)
+<img src="https://github.com/user-attachments/assets/8a98dff2-9b63-4880-9aad-93aed644f19b" />
+
+`Shop screenshots`
+
 <img width="520" height="374" alt="image" src="https://github.com/user-attachments/assets/8769111b-3067-453e-8782-f897a480f3c5" />
 <img width="520" height="374" alt="image" src="https://github.com/user-attachments/assets/d091e7ec-ae0f-4f03-b0e9-83a1c11a609f" />
 <img width="520" height="374" alt="image" src="https://github.com/user-attachments/assets/580ca1ce-d015-4c34-8904-5e806ceab9c1" />
