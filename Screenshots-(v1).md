@@ -29,10 +29,36 @@
 
 # July 05, 2005
 <details>
-
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/4f80517f-43b4-436f-9542-c89afccc59ef" />
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/4f8805bf-b16e-4dce-8a43-428ddf708a97" />
+</details>
 
+# January 06, 2006 (HQ lossless KR screenshots)
+<details>
+<img width="800" height="600" alt="screen002-tmdrnjsz" src="https://github.com/user-attachments/assets/02587b07-ba07-4e65-9c89-d7c6e9e1935e" />
+<img width="800" height="600" alt="screen003-tmdrnjsz" src="https://github.com/user-attachments/assets/04d8f17a-2f16-41ba-a24f-7298e6d1de6f" />
+<img width="800" height="600" alt="screen004-tmdrnjsz" src="https://github.com/user-attachments/assets/ce0c90b2-6751-4c77-b276-d3f1c392ea54" />
+<img width="800" height="600" alt="screen005-tmdrnjsz" src="https://github.com/user-attachments/assets/61397f0a-e79c-485b-9d65-386992c0ca1d" />
+<img width="800" height="600" alt="screen006-tmdrnjsz" src="https://github.com/user-attachments/assets/a4c92425-b045-4624-a8b8-d89680cdc960" />
+<img width="800" height="600" alt="screen007-tmdrnjsz" src="https://github.com/user-attachments/assets/662b7703-266b-4fa6-8578-ee77d0b8b5af" />
+<img width="800" height="600" alt="screen008-tmdrnjsz" src="https://github.com/user-attachments/assets/7d3bf98a-0c2b-4647-82e6-9b0113d888ed" />
+<img width="800" height="600" alt="screen009-tmdrnjsz" src="https://github.com/user-attachments/assets/e048aad1-b14a-48df-b58e-7647258b611e" />
+<img width="800" height="600" alt="screen010-tmdrnjsz" src="https://github.com/user-attachments/assets/552ce270-6451-4b04-912a-f55d564f070a" />
+<img width="800" height="600" alt="screen011-tmdrnjsz" src="https://github.com/user-attachments/assets/5103016f-88f4-46d8-a369-f8def42403c4" />
+<img width="800" height="600" alt="screen012-tmdrnjsz" src="https://github.com/user-attachments/assets/4644880c-08f4-40e6-885b-b0a7e19d471f" />
+<img width="800" height="600" alt="screen013-tmdrnjsz" src="https://github.com/user-attachments/assets/427aaa6e-20d8-493a-954c-ae7202143d21" />
+<img width="800" height="600" alt="screen014-tmdrnjsz" src="https://github.com/user-attachments/assets/1df6fff1-3757-4889-a2c7-8868edaaa42f" />
+<img width="800" height="600" alt="screen015-tmdrnjsz" src="https://github.com/user-attachments/assets/374aff53-41cf-4b86-92e7-74a86118dc76" />
+<img width="800" height="600" alt="screen016-tmdrnjsz" src="https://github.com/user-attachments/assets/5c4548dc-de95-4084-b22b-6c224de5a7a5" />
+<img width="800" height="600" alt="screen017-tmdrnjsz" src="https://github.com/user-attachments/assets/cb362c15-3b89-4382-a90c-9369a4d3436d" />
+<img width="800" height="600" alt="screen018-tmdrnjsz" src="https://github.com/user-attachments/assets/4b5a618d-cb7a-4884-96ee-2f38e70e8506" />
+<img width="800" height="600" alt="screen019-tmdrnjsz" src="https://github.com/user-attachments/assets/63f8f542-1091-42f9-90cc-ac6b8a47c875" />
+<img width="800" height="600" alt="screen020-tmdrnjsz" src="https://github.com/user-attachments/assets/444444d2-a940-49b6-a1ff-8026a2c74211" />
+<img width="800" height="600" alt="screen021-tmdrnjsz" src="https://github.com/user-attachments/assets/2c02a2b8-fdd0-4542-8ba2-dd92bc5e6043" />
+<img width="800" height="600" alt="screen022-tmdrnjsz" src="https://github.com/user-attachments/assets/6aec0763-93f6-436c-b35c-7acf9bdbf429" />
+<img width="800" height="600" alt="screen023-tmdrnjsz" src="https://github.com/user-attachments/assets/904b6bcb-8bdd-4141-a4f0-0d88689ecb36" />
+<img width="800" height="600" alt="screen024-tmdrnjsz" src="https://github.com/user-attachments/assets/a57fd366-04f9-48aa-977c-84579b43910d" />
+<img width="800" height="600" alt="screen025-tmdrnjsz" src="https://github.com/user-attachments/assets/0de3270c-1394-4063-a6dd-728ae8eac05b" />
 </details>
 
 # August 01-08, 2006
