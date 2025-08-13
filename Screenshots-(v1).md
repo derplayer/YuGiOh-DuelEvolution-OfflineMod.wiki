@@ -62,6 +62,7 @@
 
 # January 06, 2006 (HQ lossless KR screenshots)
 <details>
+<pre>Interesting, the screenshot show, that the KR clients were region locked!</pre>
 <img width="800" height="600" alt="screen002-tmdrnjsz" src="https://github.com/user-attachments/assets/02587b07-ba07-4e65-9c89-d7c6e9e1935e" />
 <img width="800" height="600" alt="screen003-tmdrnjsz" src="https://github.com/user-attachments/assets/04d8f17a-2f16-41ba-a24f-7298e6d1de6f" />
 <img width="800" height="600" alt="screen004-tmdrnjsz" src="https://github.com/user-attachments/assets/ce0c90b2-6751-4c77-b276-d3f1c392ea54" />
