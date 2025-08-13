@@ -84,7 +84,13 @@
 <img width="612" height="480" alt="image" src="https://github.com/user-attachments/assets/d04611fc-0894-4baf-851d-796322880e76" />
 <img width="612" height="480" alt="image" src="https://github.com/user-attachments/assets/47e776f5-7ddb-44de-a8e7-ccab6df8e49b" />
 <img width="612" height="480" alt="image" src="https://github.com/user-attachments/assets/afcf969a-6107-4503-a9d4-66e81c9a00ce" />
+</details>
 
+# September 29, 2006
+<details>
+<img width="600" height="480" alt="image" src="https://github.com/user-attachments/assets/a893205f-dbca-40a5-bfc5-a1e3a866918f" />
+<img width="600" height="480" alt="image" src="https://github.com/user-attachments/assets/0099ca4e-160c-4f0b-9f95-501b74c0ffee" />
+<img width="600" height="480" alt="image" src="https://github.com/user-attachments/assets/6254d6ec-a816-4578-a81d-def38fe7eae7" />
 </details>
 
 # October 01-12, 2006
