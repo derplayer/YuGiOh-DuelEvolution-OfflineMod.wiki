@@ -1,3 +1,30 @@
+# Press Kit (ENG, 2004/2005)
+<details>
+<pre>The screenshots are randomly taken. Somewhere between late 2004 (or earlier) and early 2005.</pre>
+<img src="https://github.com/user-attachments/assets/e4425f44-dde6-4c4a-aad3-2f7191d2934d" />
+<img src="https://github.com/user-attachments/assets/50a42d0d-7694-4d7c-8cdd-4e460caf41ca" />
+<img src="https://github.com/user-attachments/assets/68d5fe2c-28aa-46f0-b40b-09aea4f0baae" />
+<img src="https://github.com/user-attachments/assets/2f8f10b3-2918-4678-9bdd-95d41b2c4f02" />
+<img src="https://github.com/user-attachments/assets/cf6cb5d0-cba6-4206-a2d1-463066193e86" />
+<img src="https://github.com/user-attachments/assets/a4cd5fe6-dda5-4819-8ebd-352a00f049ec" />
+<img src="https://github.com/user-attachments/assets/8ef9f41e-814a-4b01-88dc-2f418fe29f4f" />
+<img src="https://github.com/user-attachments/assets/0228c01a-8bd0-4ebc-b4ec-a9744ffcd630" />
+<img src="https://github.com/user-attachments/assets/774a605e-45ab-47ed-a4f8-e4c2ca528bfe" />
+</details>
+
+# Press Kit (GER, 2004/2005)
+
+<details>
+<pre>The screenshots are randomly taken. Somewhere between late 2004 (or earlier) and early 2005.</pre>
+<img src="https://github.com/user-attachments/assets/146846da-a45b-4202-9c93-19842bbf2fbe" />
+<img src="https://github.com/user-attachments/assets/ce81f96f-1558-423a-b10f-7658351e6521" />
+<img src="https://github.com/user-attachments/assets/ba9c1273-de13-4812-b472-771322a6d3f6" />
+<img src="https://github.com/user-attachments/assets/47c3cdcf-bd8e-46ef-af75-1252d17f6719" />
+<img src="https://github.com/user-attachments/assets/cfed492a-8d1e-4970-a10e-e6014c84d5bf" />
+<img src="https://github.com/user-attachments/assets/6aac15b1-908c-4f85-9c91-1c306ba2bea2" />
+<img src="https://github.com/user-attachments/assets/7b583ac7-e478-4073-931b-8d2504fc0ac9" />
+</details>
+
 # December 24, 2004
 <details>
 <pre>https://web.archive.org/web/*/http://blues4city.51.net:80/online/*</pre>
