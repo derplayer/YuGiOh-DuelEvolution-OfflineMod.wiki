@@ -15,7 +15,7 @@ Useful in game restoration!
 
 [https://sunnygx.wordpress.com](https://sunnygx.wordpress.com)
 
-[https://ygo4u.de.tl](https://ygo4u.de.tl)
+[https://ygo4u.de.tl](https://ygo4u.de.tl) / [https://armyofdestruction.de.tl/YuGiOh-Online.htm](https://armyofdestruction.de.tl/YuGiOh-Online.htm)
 
 [https://ghosteam.forumpro.fr/c1-yu-gi-oh-online](https://ghosteam.forumpro.fr/c1-yu-gi-oh-online)
 
