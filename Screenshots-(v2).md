@@ -62,7 +62,6 @@
 <img src="https://github.com/user-attachments/assets/fdd69186-c44a-4359-9b25-995de31e4696" />
 <img src="https://github.com/user-attachments/assets/d147c6da-5ab1-4592-af61-30213ab12f6b" />
 <img src="https://github.com/user-attachments/assets/07f952c3-5dc2-4f54-ae40-5a5f9435f35b" />
-<img src="https://github.com/user-attachments/assets/ab46d474-edd0-46f9-9e24-61b0edbe5c50" />
 <img src="https://github.com/user-attachments/assets/76fe55dd-00bb-440e-9a8c-e298eb4b9a17" />
 <img src="https://github.com/user-attachments/assets/87c62436-9079-43d8-92cc-a5b754407336" />
 
