@@ -1,6 +1,16 @@
 # Booster pack list
 [https://yugioh.fandom.com/wiki/Category:Yu-Gi-Oh!_Online_sets](https://yugioh.fandom.com/wiki/Category:Yu-Gi-Oh!_Online_sets)
 
+# Patch on 13 December 2006 (BETA)
+<details>
+<summary>Click to expand</summary>
+The first launch patch was ~150MB and downloaded via in-game patcher. It's lost to time.
+yo2setup_061213_e.exe is just a renamed "yo2setup_061027_j.exe" preload.
+
+Source for this:
+https://web.archive.org/web/20070715114026/http://www.kristallorden.de:80/forum/viewtopic.php?t=284&sid=b67e975044418ebeca3cef82275f47b8
+</details>
+
 # Patch on 06 July 2007
 <details>
   <summary>Click to expand</summary>
