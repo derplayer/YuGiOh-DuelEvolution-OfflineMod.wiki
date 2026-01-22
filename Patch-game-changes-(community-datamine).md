@@ -1661,6 +1661,9 @@ $\color{blue}{\textsf{CPU Opponent}}$ will release soon, maybe next week or when
 <details>
   <summary>Click to expand</summary>
 
+<img src="https://github.com/user-attachments/assets/136ef0c1-455b-4505-85a4-cec154c156b1" />
+<img src="https://github.com/user-attachments/assets/272c5e06-d951-4794-9ded-89994f5b8d45" />
+
   Today New Ban/Restrict comes also some cards was added into data Here it is…
   
   ![yo2 ulevo](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/yo2-ulevo.jpg)
