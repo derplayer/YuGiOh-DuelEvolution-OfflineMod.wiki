@@ -1,7 +1,7 @@
 # NPC Data
   ![yo2 npc navi ban](https://web.archive.org/web/2012/http://www.duelevolution.info/wp-content/uploads/npc-navi-ban.png)
   
-  Before reading this you can read about NPC at [https://web.archive.org/web/2012/http://www.duelevolution.info/2007/09/07/npc-duels](http://www.duelevolution.info/2007/09/07/npc-duels/) & [http://www.yugioh-online.net/top/english/cpu/index.html](www.yugioh-online.net/top/english/cpu/index.html)
+  Before reading this you can read about NPC at [http://www.duelevolution.info/2007/09/07/npc-duels/](https://web.archive.org/web/2012/http://www.duelevolution.info/2007/09/07/npc-duels) & [http://www.yugioh-online.net/top/english/cpu/index.html](www.yugioh-online.net/top/english/cpu/index.html)
 
 Good sources about NPC data: [https://shinji116.blog.shinobi.jp](https://shinji116.blog.shinobi.jp/%EF%BD%83%EF%BD%90%EF%BD%95/)
 &
