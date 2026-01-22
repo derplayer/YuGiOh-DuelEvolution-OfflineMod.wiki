@@ -1,3 +1,5 @@
+All YGO2 championships are in detail tracked at: [https://shinji116.blog.shinobi.jp/championship/?pageNo=29](https://shinji116.blog.shinobi.jp/championship/?pageNo=29)
+
 # YOC Summer 2006
 <img src="https://github.com/user-attachments/assets/33c06c1b-7ae3-4de5-9aa2-81c91236f928" /><br>`Start: August 10, 2006 | End: September 03, 2006` 
 <details>
