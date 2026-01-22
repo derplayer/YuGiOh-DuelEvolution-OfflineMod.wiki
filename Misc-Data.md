@@ -107,3 +107,8 @@ Total # of cards exchanged with Side Deck: 1148
 # of come-from-behind win: 472
 # of come-from-behind lost: 163
 </pre>
+
+# Game Master (GM)
+Has a KC title
+<img src="https://github.com/user-attachments/assets/ed0bf610-da84-42dc-abfb-bcaa25f9b8ed" />
+<img src="https://github.com/user-attachments/assets/ca92cd63-2a83-44d6-b056-59fae44d52c1" />
