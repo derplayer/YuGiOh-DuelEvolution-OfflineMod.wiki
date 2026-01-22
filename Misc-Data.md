@@ -108,8 +108,11 @@ Total # of cards exchanged with Side Deck: 1148
 # of come-from-behind lost: 163
 </pre>
 
-<img width="602" height="400" alt="image" src="https://github.com/user-attachments/assets/dcd9e614-65f4-4d01-9ced-b5d8518c7b72" />
-
+## YO2 March 02, 2010 (shutdown day) - profiledata
+<img width="602" height="400" alt="image" src="https://github.com/user-attachments/assets/4c00e808-4b8c-40e3-ba44-0d363446dd5f" />
+<img width="597" height="391" alt="image" src="https://github.com/user-attachments/assets/79eb1b63-87a9-46c0-bb36-913496ce8861" />
+<img width="597" height="389" alt="image" src="https://github.com/user-attachments/assets/9afb6998-7ff2-4d54-8765-616860daa9cf" />
+<img width="593" height="392" alt="image" src="https://github.com/user-attachments/assets/ba210532-c343-4b4c-b7ef-441f6d133891" />
 
 # Game Master (GM)
 Has a KC title
