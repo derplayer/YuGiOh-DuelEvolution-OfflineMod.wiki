@@ -5,7 +5,7 @@
 
 Good sources about NPC data: [https://shinji116.blog.shinobi.jp](https://shinji116.blog.shinobi.jp/%EF%BD%83%EF%BD%90%EF%BD%95/)
 &
-[www.duelcity.com/index.php?categoryid=1&p2000_articleid=39](https://web.archive.org/web/20071011032109/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
+[www.duelcity.com/index.php?categoryid=1&p2000_articleid=39](https://web.archive.org/web/20071011032109/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39) (lists also removed from game npcs)
 
   There are 2 Type of NPC First Type are Characters NPC from YU-GI-OH and YU-GI-OH Duel Monster GX. All of Characters NPC will stay at the same spot they don’t move between area and don’t remove from the game.
   
