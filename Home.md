@@ -21,6 +21,8 @@ Useful in game restoration!
 
 [https://shinji116.blog.shinobi.jp/Date/200703/3/](https://shinji116.blog.shinobi.jp/Date/200703/3/) has all event data and more. prob. the only site where one can tack the whole YGO2 championship process with qualify rounds. from 2007-03+
 
+[wiki.duelaccelerator.com/wiki/Main_Page](https://web.archive.org/web/20110523000649/http://wiki.duelaccelerator.com/wiki/Main_Page) - properly archived YGO2/3 wiki
+
 # Lower priority source links for infos
 
 [http://gmsophia.23.dtiblog.com/](https://web.archive.org/web/20080511192811/http://gmsophia.23.dtiblog.com/)
@@ -28,8 +30,6 @@ Useful in game restoration!
 [https://sunnygx.wordpress.com](https://sunnygx.wordpress.com) - infos about updates, cards and so on
 
 [https://blog.goo.ne.jp/tokugawa1600_001/images](https://blog.goo.ne.jp/tokugawa1600_001/images) - all YGO1 images are backuped
-
-[wiki.duelaccelerator.com/wiki/Main_Page](https://web.archive.org/web/20110523000649/http://wiki.duelaccelerator.com/wiki/Main_Page) - properly archived YGO2/3 wiki
 
 # Spellings
 游戏王ONLINE 2
