@@ -17,8 +17,6 @@ Useful in game restoration!
 
 [https://ghosteam.forumpro.fr/c1-yu-gi-oh-online](https://ghosteam.forumpro.fr/c1-yu-gi-oh-online) - old YGO2 forum with videos and screens
 
-[https://bbs.ruliweb.com/game/2027](https://bbs.ruliweb.com/game/2027) - korean forum about YGO
-
 [https://shinji116.blog.shinobi.jp/Date/200703/3/](https://shinji116.blog.shinobi.jp/Date/200703/3/) has all event data and more. prob. the only site where one can tack the whole YGO2 championship process with qualify rounds. from 2007-03+
 
 [wiki.duelaccelerator.com/wiki/Main_Page](https://web.archive.org/web/20110523000649/http://wiki.duelaccelerator.com/wiki/Main_Page) - properly archived YGO2/3 wiki
@@ -39,6 +37,8 @@ VOL 2: https://www.gaforum.org/showthread.php?t=106478
 VOL 3: https://www.gaforum.org/showthread.php?t=107061
 VOL 4: https://www.gaforum.org/showthread.php?t=109011
 VOL 5: https://www.gaforum.org/showthread.php?t=110511
+
+[https://bbs.ruliweb.com/game/2027](https://bbs.ruliweb.com/game/2027) - korean forum about YGO
 
 # Spellings
 游戏王ONLINE 2
