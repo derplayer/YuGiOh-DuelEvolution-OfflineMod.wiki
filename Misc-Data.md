@@ -118,3 +118,27 @@ Total # of cards exchanged with Side Deck: 1148
 Has a KC title
 <img src="https://github.com/user-attachments/assets/ed0bf610-da84-42dc-abfb-bcaa25f9b8ed" />
 <img src="https://github.com/user-attachments/assets/ca92cd63-2a83-44d6-b056-59fae44d52c1" />
+
+# Hash snippet for YGO1 files from forum post
+<pre>
+https://www.gaforum.org/showpost.php?p=3496040&postcount=470
+January 28, 2005
+DATA.dat 02E62F60
+online_pc.dat 16EB18DB
+p04110500.dat D2B8DB23
+p04121700.dat E5C808B4
+p04122200.dat 7CC58673
+p05010500.dat 44F56C7A
+p05011400.dat 9D322D87
+p05012700.dat B81A97EB
+system.dat AD96513C
+ygo.dat A6B5CBC4
+ygo.exe A6B5CBC4
+ygo_e.dat A0C3EC27
+ygo_f.dat A18F5FF9
+ygo_g.dat 4FC5F30F
+ygo_i.dat C3F63F42
+ygo_j.dat 2D32D0BF
+ygo_s.dat FFFDA074
+yugi_usr.dat EA7846DB
+</pre>
