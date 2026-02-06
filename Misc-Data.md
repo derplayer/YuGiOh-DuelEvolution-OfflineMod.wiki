@@ -141,4 +141,25 @@ ygo_i.dat C3F63F42
 ygo_j.dat 2D32D0BF
 ygo_s.dat FFFDA074
 yugi_usr.dat EA7846DB
+
+# POST B
+DATA.dat
+online_pc.dat
+p04110500.dat
+p04111600.dat
+p04121700.dat
+p04122200.dat
+p05010500.dat
+p05011400.dat
+p05012701.dat
+system.dat
+ygo.dat
+ygo.exe
+ygo_e.dat
+ygo_f.dat
+ygo_g.dat
+ygo_i.dat
+ygo_j.dat
+ygo_s.dat
+
 </pre>
