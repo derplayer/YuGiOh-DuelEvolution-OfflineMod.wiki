@@ -1,4 +1,5 @@
 Welcome to the Yu-Gi-Oh! Online: Duel Evolution wiki!
+This wiki focuses more on content than code/data stuff.
 
 # Source links for infos
 Useful in game restoration!
