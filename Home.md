@@ -29,6 +29,8 @@ Useful in game restoration!
 
 [https://blog.goo.ne.jp/tokugawa1600_001/images](https://blog.goo.ne.jp/tokugawa1600_001/images) - all YGO1 images are backuped
 
+[wiki.duelaccelerator.com/wiki/Main_Page](https://web.archive.org/web/20110523000649/http://wiki.duelaccelerator.com/wiki/Main_Page) - properly archived YGO2/3 wiki
+
 # Spellings
 游戏王ONLINE 2
 
