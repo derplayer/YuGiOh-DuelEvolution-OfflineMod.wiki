@@ -29,6 +29,8 @@ chinese YGO1 2005 forum thread - large - many infos -
 VOL 1: https://www.gaforum.org/showthread.php?t=105437
 VOL 2: https://www.gaforum.org/showthread.php?t=106478
 VOL 3: https://www.gaforum.org/showthread.php?t=107061
+VOL 4: https://www.gaforum.org/showthread.php?t=109011
+VOL 5: https://www.gaforum.org/showthread.php?t=110511
 
 # Lower priority source links for infos
 
