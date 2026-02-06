@@ -23,7 +23,7 @@ Useful in game restoration!
 
 [wiki.duelaccelerator.com/wiki/Main_Page](https://web.archive.org/web/20110523000649/http://wiki.duelaccelerator.com/wiki/Main_Page) - properly archived YGO2/3 wiki
 
-[[text](https://yugioh-online.forumfree.it/?f=3453819&st=90)](https://yugioh-online.forumfree.it/?f=3453819&st=90) - big forum still up, has interesting stuff like update changelogs and so on
+[yugioh-online.forumfree.it](https://yugioh-online.forumfree.it/?f=3453819&st=90) - big forum still up, has interesting stuff like update changelogs and so on
 
 # Lower priority source links for infos
 
