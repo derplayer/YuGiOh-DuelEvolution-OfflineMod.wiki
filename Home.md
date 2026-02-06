@@ -25,6 +25,8 @@ Useful in game restoration!
 
 [yugioh-online.forumfree.it](https://yugioh-online.forumfree.it/?f=3453819&st=90) - big forum still up, has interesting stuff like update changelogs and so on
 
+[https://www.gaforum.org/showthread.php?t=107061](https://www.gaforum.org/showthread.php?t=107061) - chinese YGO1 2005 forum thread - large - many infos
+
 # Lower priority source links for infos
 
 [http://gmsophia.23.dtiblog.com/](https://web.archive.org/web/20080511192811/http://gmsophia.23.dtiblog.com/)
