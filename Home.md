@@ -25,13 +25,6 @@ Useful in game restoration!
 
 [yugioh-online.forumfree.it](https://yugioh-online.forumfree.it/?f=3453819&st=90) - big forum still up, has interesting stuff like update changelogs and so on
 
-chinese YGO1 2005 forum thread - large - many infos - 
-VOL 1: https://www.gaforum.org/showthread.php?t=105437
-VOL 2: https://www.gaforum.org/showthread.php?t=106478
-VOL 3: https://www.gaforum.org/showthread.php?t=107061
-VOL 4: https://www.gaforum.org/showthread.php?t=109011
-VOL 5: https://www.gaforum.org/showthread.php?t=110511
-
 # Lower priority source links for infos
 
 [http://gmsophia.23.dtiblog.com/](https://web.archive.org/web/20080511192811/http://gmsophia.23.dtiblog.com/)
@@ -39,6 +32,13 @@ VOL 5: https://www.gaforum.org/showthread.php?t=110511
 [https://sunnygx.wordpress.com](https://sunnygx.wordpress.com) - infos about updates, cards and so on
 
 [https://blog.goo.ne.jp/tokugawa1600_001/images](https://blog.goo.ne.jp/tokugawa1600_001/images) - all YGO1 images are backuped
+
+chinese YGO1 2005 forum thread - large - many infos - 
+VOL 1: https://www.gaforum.org/showthread.php?t=105437
+VOL 2: https://www.gaforum.org/showthread.php?t=106478
+VOL 3: https://www.gaforum.org/showthread.php?t=107061
+VOL 4: https://www.gaforum.org/showthread.php?t=109011
+VOL 5: https://www.gaforum.org/showthread.php?t=110511
 
 # Spellings
 游戏王ONLINE 2
