@@ -61,6 +61,12 @@
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/4f8805bf-b16e-4dce-8a43-428ddf708a97" />
 </details>
 
+# August 28, 2005
+<details>
+<pre>Source: https://w.atwiki.jp/kimosu_online2/upload/4.html</pre>
+<img src="https://github.com/user-attachments/assets/c984b6be-9f27-4d64-9cbc-8774a82436ad" />
+</details>
+
 # January 06, 2006 (HQ lossless KR screenshots)
 <details>
 <pre>Interesting, the screenshot show, that the KR clients were region locked!</pre>
