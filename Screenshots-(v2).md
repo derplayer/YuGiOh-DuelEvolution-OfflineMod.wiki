@@ -238,6 +238,9 @@
 <img src="https://github.com/user-attachments/assets/e60875d6-8387-4c4b-b619-59831c79e961" />
 </details>
 
+January 28, 2010 (official message about YGO2 to YGO3 switch)
+<img src="https://github.com/user-attachments/assets/88a25524-be70-4f5f-ad77-6f7f41b6d5e4" />
+
 # January 31, 2010
 <details>
 <img src="https://github.com/user-attachments/assets/14da233e-6717-40bc-8c60-9a2b231593e2" />
