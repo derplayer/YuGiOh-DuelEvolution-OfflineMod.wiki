@@ -173,7 +173,105 @@
 </details>
 
 # December 03, 2009
+<details>
 <img src="https://github.com/user-attachments/assets/09c8209d-dbbd-410c-bbce-61e42897b6e2" />
+</details>
+
+# December 07, 2009
+<details>
+<img src="https://github.com/user-attachments/assets/05a299a8-670e-49e4-8c1f-1f2652d2c267" />
+</details>
+
+# December 10, 2009
+<details>
+<img src="https://github.com/user-attachments/assets/cdcf2659-401c-4c57-99cd-ed71e8229d27" />
+<img src="https://github.com/user-attachments/assets/4f924f46-1224-48a2-99e0-cb11f07f38a2" />
+</details>
+
+# December 19, 2009
+<details>
+<img src="https://github.com/user-attachments/assets/c5e5c9a3-ff82-481e-8479-fe896adb9476" />
+</details>
+
+# December 23-27, 2009
+<details>
+<img src="https://github.com/user-attachments/assets/8a7a4fa5-d44d-4458-9126-99593e8d8598" />
+<img src="https://github.com/user-attachments/assets/8b64c45c-4ff4-4ba5-b97f-fd2817012434" />
+<img src="https://github.com/user-attachments/assets/00c88f08-6e5f-4bfc-90a1-471ca4898ac0" />
+<img src="https://github.com/user-attachments/assets/e9a5bad7-dfc7-4394-a34b-6e7c31ebe619" />
+<img src="https://github.com/user-attachments/assets/fc6ba669-372b-4ea7-b2d2-c1688f470e6e" />
+</details>
+
+# January 04/05, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/1196acc9-de7d-4114-8f59-a29a7402d95c" />
+<img src="https://github.com/user-attachments/assets/662910ba-c510-4904-b5b4-5d0204659571" />
+</details>
+
+January 10, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/5fde1341-6ef3-4d93-b67f-414bba1a9328" />
+</details>
+
+January 16, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/d2f10b06-a0b1-4811-93d4-6233bbcb753f" />
+<img src="https://github.com/user-attachments/assets/062eda5c-eb31-4b32-88e7-44a0e5e5ed8a" />
+<img src="https://github.com/user-attachments/assets/90820446-4b98-413a-bf12-d939d6f18e53" />
+</details>
+
+January 20/21/22, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/54351a4c-b8b1-4747-8e08-58cffc69ba3f" />
+<img src="https://github.com/user-attachments/assets/eb683d67-4cbc-4578-8639-5429d1ff2335" />
+<img src="https://github.com/user-attachments/assets/270397b1-fa35-4de1-a6fb-d57be58a4700" />
+<img src="https://github.com/user-attachments/assets/6205291a-8dea-4fa4-b136-bde5f250d38c" />
+<img src="https://github.com/user-attachments/assets/cd04e5d7-e003-4738-8e1e-260d1867f1f4" />
+<img src="https://github.com/user-attachments/assets/633a35ff-a48b-4f9e-8914-7a6b35fa6a62" />
+<img src="https://github.com/user-attachments/assets/a576f0a4-c7bb-47fc-9dff-c206038815ed" />
+<img src="https://github.com/user-attachments/assets/b659431c-b421-44c7-b958-38686803aa38" />
+</details>
+
+January 27, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/53206b10-2869-42ef-825b-8e5f4adf9528" />
+<img src="https://github.com/user-attachments/assets/e60875d6-8387-4c4b-b619-59831c79e961" />
+</details>
+
+January 31, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/14da233e-6717-40bc-8c60-9a2b231593e2" />
+</details>
+
+Febuary 04, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/d2c7be8d-338d-471d-9424-3c98ef594c9c" />
+</details>
+
+Febuary 08, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/0400da3a-b503-4f8d-bf0c-6e563a1d7d31" />
+</details>
+
+Febuary 15, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/703c7e63-484f-474b-97be-6021ad156677" />
+</details>
+
+Febuary 20, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/02eb2ed8-a7b7-4f27-977a-9e9c6b07af02" />
+</details>
+
+March 02, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/1e7b0677-69a7-4dd2-ae8c-5e3bb99f92a5" />
+</details>
+
+March 13, 2010
+<details>
+<img src="https://github.com/user-attachments/assets/3fdf3ce2-adcf-4e59-9aa7-b15db82a44ce" />
+</details>
 
 # Unsorted/Not datable
 <details>
@@ -187,4 +285,5 @@
 <img src="https://github.com/user-attachments/assets/87c62436-9079-43d8-92cc-a5b754407336" />
 <img src="https://github.com/user-attachments/assets/201428af-e702-4976-817d-19a974a7f646" />
 <img src="https://github.com/user-attachments/assets/8054f2c3-bf8e-4e7a-a4df-c7f3ca108cd6" />
+<img src="https://github.com/user-attachments/assets/a927b279-a1a1-4eba-bd93-e3adc7691efb" />
 </details>
