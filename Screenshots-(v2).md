@@ -49,6 +49,24 @@
 <img src="https://github.com/user-attachments/assets/7f84b27b-1faa-4551-9b41-d88a1964d305" />
 </details>
 
+# August 28, 2008
+<details>
+<pre>http://pokeaogtytnsy.blog70.fc2.com/blog-entry-1710.html</pre>
+<img src="https://github.com/user-attachments/assets/b7279bbd-239d-4b16-b724-73974a736945" />
+<img src="https://github.com/user-attachments/assets/c95f742d-46d6-42ed-b29c-f73f4b024710" />
+<img src="https://github.com/user-attachments/assets/9327416a-7f4f-4255-b234-7ea52f4b8b0a" />
+<img src="https://github.com/user-attachments/assets/ad0f8b60-3e86-4158-a809-9854dc0f289c" />
+<img src="https://github.com/user-attachments/assets/4a97ce9f-0033-48ae-b598-6f5ab1289a79" />
+<img src="https://github.com/user-attachments/assets/d698d68a-e798-46ad-a305-888ad88aca45" />
+<img src="https://github.com/user-attachments/assets/ce337beb-a51f-49f4-881c-220913cc3662" />
+<img src="https://github.com/user-attachments/assets/dec769da-bdd8-42d9-b733-137e889c5370" />
+<img src="https://github.com/user-attachments/assets/bb9e4f2a-29d9-44a2-8c7e-d96c0b4216bf" />
+<img src="https://github.com/user-attachments/assets/429580fe-630d-4678-9fe3-460a36608060" />
+<img src="https://github.com/user-attachments/assets/9bf9fe0c-2696-4b12-8e0b-287c9205e4d4" />
+<img src="https://github.com/user-attachments/assets/ae58a108-6bca-4d07-9883-d8f45298c5fa" />
+<img src="https://github.com/user-attachments/assets/249f8ace-e799-4480-88fa-c9139f62bb86" />
+</details>
+
 # December 02, 2008
 <details>
 <img src="https://github.com/user-attachments/assets/3b2cf783-80f9-4935-be83-ac58824ee456" />
@@ -66,5 +84,4 @@
 <img src="https://github.com/user-attachments/assets/87c62436-9079-43d8-92cc-a5b754407336" />
 <img src="https://github.com/user-attachments/assets/201428af-e702-4976-817d-19a974a7f646" />
 <img src="https://github.com/user-attachments/assets/8054f2c3-bf8e-4e7a-a4df-c7f3ca108cd6" />
-
 </details>
