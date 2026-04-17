@@ -1,3 +1,11 @@
+# Press Kit (JAP, before December 19, 2004)
+<details>
+<pre>The screenshots are randomly taken. Somewhere between late 2004 (or earlier) and early 2005. Only low res copys were found.</pre>
+<img src="https://github.com/user-attachments/assets/2d14a670-5c5f-452f-abb0-68268e5f2dcf" />
+<img src="https://github.com/user-attachments/assets/6c76dc91-1e8d-4061-9a00-195bae175fa6" />
+<img src="https://github.com/user-attachments/assets/29d458fc-7dae-4263-85b0-9cb7be5794a2" />
+</details>
+
 # Press Kit (ENG, 2004/2005)
 <details>
 <pre>The screenshots are randomly taken. Somewhere between late 2004 (or earlier) and early 2005.</pre>
