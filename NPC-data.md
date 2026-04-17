@@ -3,11 +3,12 @@
   
   Before reading this you can read about NPC at [http://www.duelevolution.info/2007/09/07/npc-duels/](https://web.archive.org/web/2012/http://www.duelevolution.info/2007/09/07/npc-duels) & [http://www.yugioh-online.net/top/english/cpu/index.html](www.yugioh-online.net/top/english/cpu/index.html)
 
-Good sources about NPC data: [https://shinji116.blog.shinobi.jp](https://shinji116.blog.shinobi.jp/%EF%BD%83%EF%BD%90%EF%BD%95/)
-&
-[www.duelcity.com/index.php?categoryid=1&p2000_articleid=39](https://web.archive.org/web/20071011032109/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39) (lists also removed from game npcs)
+Good sources about NPC data:
+[https://shinji116.blog.shinobi.jp](https://shinji116.blog.shinobi.jp/%EF%BD%83%EF%BD%90%EF%BD%95/) /
+[www.duelcity.com/index.php?categoryid=1&p2000_articleid=39](https://web.archive.org/web/20071011032109/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39) (lists also removed from game npcs) /
+[https://ghosteam.forumpro.fr/t103-detail-des-npc)](https://ghosteam.forumpro.fr/t103-detail-des-npc)
 
-  There are 2 Type of NPC First Type are Characters NPC from YU-GI-OH and YU-GI-OH Duel Monster GX. All of Characters NPC will stay at the same spot they don’t move between area and don’t remove from the game.
+There are 2 Type of NPC First Type are Characters NPC from YU-GI-OH and YU-GI-OH Duel Monster GX. All of Characters NPC will stay at the same spot they don’t move between area and don’t remove from the game.
   
   Second Type of NPC is Standard NPC (Non Characters NPC), They will change a spot almost everyweek and some of them got remove from the game and return to the game also.
   
