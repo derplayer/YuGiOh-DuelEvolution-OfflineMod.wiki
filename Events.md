@@ -1,3 +1,6 @@
+# Links
+[baio-revolution.blogspot.com](https://baio-revolution.blogspot.com) has basicly every event documented that happend ingame from mid 2008 onward. 
+
 # ULTIMATE MATCH
 <pre>
 08/27/2008 23:00 PDT and 09/11/2008 18:00 PDT.
