@@ -24,6 +24,8 @@ Useful in game restoration!
 
 [yugioh-online.forumfree.it](https://yugioh-online.forumfree.it/?f=3453819&st=90) - big forum still up, has interesting stuff like update changelogs and so on
 
+[https://acg.gamer.com.tw/commentList.php?page=5&acg_sn=39544](https://acg.gamer.com.tw/commentList.php?page=5&acg_sn=39544) - YO3 update changelogs and events list
+
 # Lower priority source links for infos
 
 [http://gmsophia.23.dtiblog.com/](https://web.archive.org/web/20080511192811/http://gmsophia.23.dtiblog.com/)
