@@ -22,7 +22,7 @@
 
 ---
 
-# Duel Pass Phase 1 (April 11, 2005)
+## Duel Pass Phase 1 (April 11, 2005)
 
 > Promotional cards included with physical purchase of Phase 1 Duel Pass packs (Konami Style).
 
@@ -97,7 +97,7 @@ Source:          dp1.html
 
 ---
 
-# Duel Pass Special & Magazine Promotions (April 28, 2005 – September 21, 2005)
+## Duel Pass Special & Magazine Promotions (April 28, 2005 – September 21, 2005)
 
 > Promotional cards distributed via special book and magazine tie-ins (Beginner's Pack 2005, Shonen Jump, V-Jump).
 
@@ -145,7 +145,7 @@ Source:          dps.html
 
 ---
 
-# Duel Pass Phase 2 (October 13, 2005)
+## Duel Pass Phase 2 (October 13, 2005)
 
 > Promotional cards included with physical purchase of Phase 2 Duel Pass packs (Konami Style).
 
@@ -231,7 +231,7 @@ Source:          dp1.html
 
 ---
 
-# Duel Pass Phase 3 (December 17, 2005)
+## Duel Pass Phase 3 (December 17, 2005)
 
 > Promotional cards included with physical purchase of Phase 3 Duel Pass packs (Konami Style).
 
@@ -306,7 +306,7 @@ Source:          dp1.html
 
 ---
 
-# Duel Pass Phase 4 (April 20, 2006)
+## Duel Pass Phase 4 (April 20, 2006)
 
 > Promotional cards included with physical purchase of Phase 4 Duel Pass packs (Konami Style).
 
@@ -381,7 +381,7 @@ Source:          dp1.html
 
 ---
 
-# Duel Pass Phase 5 (July 27, 2006)
+## Duel Pass Phase 5 (July 27, 2006)
 
 > Promotional cards included with physical purchase of Phase 5 Duel Pass packs (Konami Style).
 
@@ -478,7 +478,7 @@ Source:          dp1.html
 
 ---
 
-# Duel Pass Phase 6 (October 26, 2006)
+## Duel Pass Phase 6 (October 26, 2006)
 
 > Promotional cards included with physical purchase of Phase 6 Duel Pass packs (Konami Style).
 
@@ -553,7 +553,7 @@ Source:          dp1.html
 
 ---
 
-# Duel Pass 150 Points Bonus (November 17, 2006)
+## Duel Pass 150 Points Bonus (November 17, 2006)
 
 > Special promotion awarding 5 random promotional cards upon activating a 150-point Duel Pass.
 
@@ -635,7 +635,7 @@ Source:          dp150.html
 
 ---
 
-# 1st Gunsling Tournament (June 17, 2005 – June 18, 2005)
+## 1st Gunsling Tournament (June 17, 2005 – June 18, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -757,7 +757,7 @@ Source:          gs101.html
 
 ---
 
-# 2nd Gunsling Tournament (July 01, 2005 – July 02, 2005)
+## 2nd Gunsling Tournament (July 01, 2005 – July 02, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -879,7 +879,7 @@ Source:          gs101.html
 
 ---
 
-# 3rd Gunsling Tournament (July 16, 2005 – July 17, 2005)
+## 3rd Gunsling Tournament (July 16, 2005 – July 17, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -1001,7 +1001,7 @@ Source:          gs101.html
 
 ---
 
-# 4th Gunsling Tournament (July 29, 2005 – July 30, 2005)
+## 4th Gunsling Tournament (July 29, 2005 – July 30, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -1123,7 +1123,7 @@ Source:          gs101.html
 
 ---
 
-# 5th Gunsling Tournament (August 12, 2005 – August 13, 2005)
+## 5th Gunsling Tournament (August 12, 2005 – August 13, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -1245,7 +1245,7 @@ Source:          gs101.html
 
 ---
 
-# 6th Gunsling Tournament (August 26, 2005 – August 27, 2005)
+## 6th Gunsling Tournament (August 26, 2005 – August 27, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -1367,7 +1367,7 @@ Source:          gs101.html
 
 ---
 
-# 7th Gunsling Tournament (September 09, 2005 – September 10, 2005)
+## 7th Gunsling Tournament (September 09, 2005 – September 10, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -1489,7 +1489,7 @@ Source:          gs101.html
 
 ---
 
-# 8th Gunsling Tournament (September 23, 2005 – September 24, 2005)
+## 8th Gunsling Tournament (September 23, 2005 – September 24, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -1611,7 +1611,7 @@ Source:          gs101.html
 
 ---
 
-# 9th Gunsling Tournament (October 07, 2005 – October 08, 2005)
+## 9th Gunsling Tournament (October 07, 2005 – October 08, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -1733,7 +1733,7 @@ Source:          gs101.html
 
 ---
 
-# 10th Gunsling Tournament (October 21, 2005 – October 22, 2005)
+## 10th Gunsling Tournament (October 21, 2005 – October 22, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -1855,7 +1855,7 @@ Source:          gs101.html
 
 ---
 
-# 11th Gunsling Tournament (November 04, 2005 – November 05, 2005)
+## 11th Gunsling Tournament (November 04, 2005 – November 05, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -1977,7 +1977,7 @@ Source:          gs101.html
 
 ---
 
-# 12th Gunsling Tournament (November 18, 2005 – November 19, 2005)
+## 12th Gunsling Tournament (November 18, 2005 – November 19, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -2099,7 +2099,7 @@ Source:          gs101.html
 
 ---
 
-# 13th Gunsling Tournament (December 02, 2005 – December 03, 2005)
+## 13th Gunsling Tournament (December 02, 2005 – December 03, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -2221,7 +2221,7 @@ Source:          gs101.html
 
 ---
 
-# 14th Gunsling Tournament (December 16, 2005 – December 17, 2005)
+## 14th Gunsling Tournament (December 16, 2005 – December 17, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -2343,7 +2343,7 @@ Source:          gs101.html
 
 ---
 
-# 15th Gunsling Tournament (December 29, 2005 – December 30, 2005)
+## 15th Gunsling Tournament (December 29, 2005 – December 30, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -2465,7 +2465,7 @@ Source:          gs101.html
 
 ---
 
-# 16th Gunsling Tournament (January 13, 2006 – January 14, 2006)
+## 16th Gunsling Tournament (January 13, 2006 – January 14, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -2587,7 +2587,7 @@ Source:          gs101.html
 
 ---
 
-# 17th Gunsling Tournament (January 27, 2006 – January 28, 2006)
+## 17th Gunsling Tournament (January 27, 2006 – January 28, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -2709,7 +2709,7 @@ Source:          gs101.html
 
 ---
 
-# 18th Gunsling Tournament (February 10, 2006 – February 11, 2006)
+## 18th Gunsling Tournament (February 10, 2006 – February 11, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -2831,7 +2831,7 @@ Source:          gs101.html
 
 ---
 
-# 19th Gunsling Tournament (February 24, 2006 – February 25, 2006)
+## 19th Gunsling Tournament (February 24, 2006 – February 25, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -2953,7 +2953,7 @@ Source:          gs101.html
 
 ---
 
-# 20th Gunsling Tournament (March 10, 2006 – March 11, 2006)
+## 20th Gunsling Tournament (March 10, 2006 – March 11, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -3075,7 +3075,7 @@ Source:          gs101.html
 
 ---
 
-# 21st Gunsling Tournament (March 31, 2006 – April 01, 2006)
+## 21st Gunsling Tournament (March 31, 2006 – April 01, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -3197,7 +3197,7 @@ Source:          gs101.html
 
 ---
 
-# 22nd Gunsling Tournament (April 14, 2006 – April 15, 2006)
+## 22nd Gunsling Tournament (April 14, 2006 – April 15, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -3319,7 +3319,7 @@ Source:          gs101.html
 
 ---
 
-# 23rd Gunsling Tournament (May 05, 2006 – May 06, 2006)
+## 23rd Gunsling Tournament (May 05, 2006 – May 06, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -3441,7 +3441,7 @@ Source:          gs101.html
 
 ---
 
-# 24th Gunsling Tournament (May 19, 2006 – May 20, 2006)
+## 24th Gunsling Tournament (May 19, 2006 – May 20, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -3563,7 +3563,7 @@ Source:          gs101.html
 
 ---
 
-# 25th Gunsling Tournament (June 09, 2006 – June 10, 2006)
+## 25th Gunsling Tournament (June 09, 2006 – June 10, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -3685,7 +3685,7 @@ Source:          gs101.html
 
 ---
 
-# 26th Gunsling Tournament (June 23, 2006 – June 24, 2006)
+## 26th Gunsling Tournament (June 23, 2006 – June 24, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -3807,7 +3807,7 @@ Source:          gs101.html
 
 ---
 
-# 27th Gunsling Tournament (July 14, 2006 – July 15, 2006)
+## 27th Gunsling Tournament (July 14, 2006 – July 15, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -3929,7 +3929,7 @@ Source:          gs101.html
 
 ---
 
-# 28th Gunsling Tournament (July 28, 2006 – July 29, 2006)
+## 28th Gunsling Tournament (July 28, 2006 – July 29, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -4051,7 +4051,7 @@ Source:          gs101.html
 
 ---
 
-# 29th Gunsling Tournament (August 18, 2006 – August 19, 2006)
+## 29th Gunsling Tournament (August 18, 2006 – August 19, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -4173,7 +4173,7 @@ Source:          gs101.html
 
 ---
 
-# 30th Gunsling Tournament (September 01, 2006 – September 02, 2006)
+## 30th Gunsling Tournament (September 01, 2006 – September 02, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -4295,7 +4295,7 @@ Source:          gs101.html
 
 ---
 
-# 31st Gunsling Tournament (September 22, 2006 – September 23, 2006)
+## 31st Gunsling Tournament (September 22, 2006 – September 23, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -4417,7 +4417,7 @@ Source:          gs101.html
 
 ---
 
-# 32nd Gunsling Tournament (October 06, 2006 – October 07, 2006)
+## 32nd Gunsling Tournament (October 06, 2006 – October 07, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -4539,7 +4539,7 @@ Source:          gs101.html
 
 ---
 
-# 33rd Gunsling Tournament (October 27, 2006 – October 28, 2006)
+## 33rd Gunsling Tournament (October 27, 2006 – October 28, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -4661,7 +4661,7 @@ Source:          gs101.html
 
 ---
 
-# 34th Gunsling Tournament (November 10, 2006 – November 11, 2006)
+## 34th Gunsling Tournament (November 10, 2006 – November 11, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -4783,7 +4783,7 @@ Source:          gs101.html
 
 ---
 
-# 35th Gunsling Tournament (December 01, 2006 – December 02, 2006)
+## 35th Gunsling Tournament (December 01, 2006 – December 02, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -4912,7 +4912,7 @@ Source:          gs101.html
 
 ---
 
-# Championship SUMMER 2005 (September 10, 2005)
+## Championship SUMMER 2005 (September 10, 2005)
 
 <details>
 <summary><b>View 6 Cards</b></summary>
@@ -5007,7 +5007,7 @@ Source:          cs.html
 
 ---
 
-# Championship WINTER 2005 (January 14, 2006)
+## Championship WINTER 2005 (January 14, 2006)
 
 <details>
 <summary><b>View 4 Cards</b></summary>
@@ -5080,7 +5080,7 @@ Source:          cs.html
 
 ---
 
-# Korea Championship 2005 (February 25, 2006)
+## Korea Championship 2005 (February 25, 2006)
 
 <details>
 <summary><b>View 4 Cards</b></summary>
@@ -5153,7 +5153,7 @@ Source:          kr.html
 
 ---
 
-# Championship SPRING 2006 (June 04, 2006)
+## Championship SPRING 2006 (June 04, 2006)
 
 <details>
 <summary><b>View 5 Cards</b></summary>
@@ -5237,7 +5237,7 @@ Source:          cs.html
 
 ---
 
-# Championship SUMMER 2006 (September 03, 2006)
+## Championship SUMMER 2006 (September 03, 2006)
 
 <details>
 <summary><b>View 5 Cards</b></summary>
@@ -5321,7 +5321,7 @@ Source:          cs.html
 
 ---
 
-# Championship WINTER 2006 (December 03, 2006)
+## Championship WINTER 2006 (December 03, 2006)
 
 <details>
 <summary><b>View 5 Cards</b></summary>
@@ -5412,7 +5412,7 @@ Source:          cs.html
 
 ---
 
-# Mileage Rewards Phase 1 (July 29, 2005 – December 01, 2005)
+## Mileage Rewards Phase 1 (July 29, 2005 – December 01, 2005)
 
 > In-game card rewards exchangeable for accumulated Mileage points from Duel Pass activations.
 
@@ -5965,7 +5965,7 @@ Source:          mil101.html
 
 ---
 
-# Mileage Rewards Phase 2 (December 01, 2005 – August 01, 2006)
+## Mileage Rewards Phase 2 (December 01, 2005 – August 01, 2006)
 
 > In-game card rewards exchangeable for accumulated Mileage points from Duel Pass activations.
 
@@ -6366,7 +6366,7 @@ Source:          mil101.html
 
 ---
 
-# Mileage Rewards Phase 3 (August 01, 2006)
+## Mileage Rewards Phase 3 (August 01, 2006)
 
 > In-game card rewards exchangeable for accumulated Mileage points from Duel Pass activations.
 
@@ -6660,7 +6660,7 @@ Source:          mil101.html
 
 ---
 
-# 1st Duelist Trial (December 22, 2005)
+## 1st Duelist Trial (December 22, 2005)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -6782,7 +6782,7 @@ Source:          tr101.html
 
 ---
 
-# 2nd Duelist Trial (January 06, 2006)
+## 2nd Duelist Trial (January 06, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -6904,7 +6904,7 @@ Source:          tr101.html
 
 ---
 
-# 3rd Duelist Trial (January 20, 2006)
+## 3rd Duelist Trial (January 20, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -7026,7 +7026,7 @@ Source:          tr101.html
 
 ---
 
-# 4th Duelist Trial (February 03, 2006 – February 04, 2006)
+## 4th Duelist Trial (February 03, 2006 – February 04, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -7148,7 +7148,7 @@ Source:          tr101.html
 
 ---
 
-# 5th Duelist Trial (February 17, 2006 – February 18, 2006)
+## 5th Duelist Trial (February 17, 2006 – February 18, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -7270,7 +7270,7 @@ Source:          tr101.html
 
 ---
 
-# 6th Duelist Trial (March 03, 2006 – March 04, 2006)
+## 6th Duelist Trial (March 03, 2006 – March 04, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -7392,7 +7392,7 @@ Source:          tr101.html
 
 ---
 
-# 7th Duelist Trial (March 24, 2006 – March 25, 2006)
+## 7th Duelist Trial (March 24, 2006 – March 25, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -7514,7 +7514,7 @@ Source:          tr101.html
 
 ---
 
-# 8th Duelist Trial (April 07, 2006 – April 08, 2006)
+## 8th Duelist Trial (April 07, 2006 – April 08, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -7636,7 +7636,7 @@ Source:          tr101.html
 
 ---
 
-# 9th Duelist Trial (April 21, 2006 – April 22, 2006)
+## 9th Duelist Trial (April 21, 2006 – April 22, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -7758,7 +7758,7 @@ Source:          tr101.html
 
 ---
 
-# 10th Duelist Trial (May 12, 2006 – May 13, 2006)
+## 10th Duelist Trial (May 12, 2006 – May 13, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -7880,7 +7880,7 @@ Source:          tr101.html
 
 ---
 
-# 11th Duelist Trial (June 02, 2006 – June 03, 2006)
+## 11th Duelist Trial (June 02, 2006 – June 03, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -8002,7 +8002,7 @@ Source:          tr101.html
 
 ---
 
-# 12th Duelist Trial (June 16, 2006 – June 17, 2006)
+## 12th Duelist Trial (June 16, 2006 – June 17, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -8124,7 +8124,7 @@ Source:          tr101.html
 
 ---
 
-# 13th Duelist Trial (July 07, 2006 – July 08, 2006)
+## 13th Duelist Trial (July 07, 2006 – July 08, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -8246,7 +8246,7 @@ Source:          tr101.html
 
 ---
 
-# 14th Duelist Trial (July 21, 2006 – July 22, 2006)
+## 14th Duelist Trial (July 21, 2006 – July 22, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -8368,7 +8368,7 @@ Source:          tr101.html
 
 ---
 
-# 15th Duelist Trial (August 11, 2006 – August 12, 2006)
+## 15th Duelist Trial (August 11, 2006 – August 12, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -8490,7 +8490,7 @@ Source:          tr101.html
 
 ---
 
-# 16th Duelist Trial (August 25, 2006 – August 26, 2006)
+## 16th Duelist Trial (August 25, 2006 – August 26, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -8612,7 +8612,7 @@ Source:          tr101.html
 
 ---
 
-# 17th Duelist Trial (September 15, 2006 – September 16, 2006)
+## 17th Duelist Trial (September 15, 2006 – September 16, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -8734,7 +8734,7 @@ Source:          tr101.html
 
 ---
 
-# 18th Duelist Trial (September 29, 2006 – September 30, 2006)
+## 18th Duelist Trial (September 29, 2006 – September 30, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -8856,7 +8856,7 @@ Source:          tr101.html
 
 ---
 
-# 19th Duelist Trial (October 20, 2006 – October 21, 2006)
+## 19th Duelist Trial (October 20, 2006 – October 21, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -8978,7 +8978,7 @@ Source:          tr101.html
 
 ---
 
-# 20th Duelist Trial (November 03, 2006 – November 04, 2006)
+## 20th Duelist Trial (November 03, 2006 – November 04, 2006)
 
 <details>
 <summary><b>View 7 Cards</b></summary>
@@ -9089,7 +9089,7 @@ Source:          tr101.html
 
 ---
 
-# 21st Duelist Trial (November 24, 2006 – November 25, 2006)
+## 21st Duelist Trial (November 24, 2006 – November 25, 2006)
 
 <details>
 <summary><b>View 8 Cards</b></summary>
@@ -9218,7 +9218,7 @@ Source:          tr101.html
 
 ---
 
-# Anniversary Trial 50 (April 24, 2006 – May 01, 2006)
+## Anniversary Trial 50 (April 24, 2006 – May 01, 2006)
 
 > Special 1st Anniversary event awarding exclusive promotional cards for achieving milestone victory counts up to 50 wins.
 
@@ -9870,7 +9870,7 @@ Source:          an.html
 
 ---
 
-# USB Duel Pass Key (Series 1) (2006 (North American Exclusive))
+## USB Duel Pass Key (Series 1) (2006 (North American Exclusive))
 
 > North American exclusive USB flash drive preloaded with 90 Duel Pass points and 3 random virtual cards out of 9 promotional cards.
 
