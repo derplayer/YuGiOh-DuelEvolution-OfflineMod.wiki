@@ -8,7 +8,7 @@
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p24.jpg" />
+<img src="https://github.com/user-attachments/assets/ce5754cf-b406-4ffd-a8e9-673027c7eea3" />
 
 <details>
 <summary><b>View 58 Cards</b></summary>
@@ -763,7 +763,7 @@ Source:          p24.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p25.jpg" />
+<img src="https://github.com/user-attachments/assets/5c982e5e-a368-486a-896b-6b48c35ace46" />
 
 <details>
 <summary><b>View 55 Cards</b></summary>
@@ -1488,7 +1488,7 @@ Source:          p25.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p26.jpg" />
+<img src="https://github.com/user-attachments/assets/e5a8b44b-deac-44d4-9794-1d7be8df9c8b" />
 
 <details>
 <summary><b>View 56 Cards</b></summary>
@@ -2188,7 +2188,7 @@ Source:          p26.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p27.jpg" />
+<img src="https://github.com/user-attachments/assets/da3420b2-a03d-4b35-ab9a-057b9b22c90b" />
 
 <details>
 <summary><b>View 58 Cards</b></summary>
@@ -2948,7 +2948,7 @@ Source:          p27.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p28.jpg" />
+<img src="https://github.com/user-attachments/assets/0aa07375-0b6c-43c8-9f1b-1d6dfafb324e" />
 
 <details>
 <summary><b>View 50 Cards</b></summary>
@@ -3588,7 +3588,7 @@ Source:          p28.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p29.jpg" />
+<img src="https://github.com/user-attachments/assets/aef696e1-4e79-4888-8a36-28cc7edc1393" />
 
 <details>
 <summary><b>View 51 Cards</b></summary>
@@ -4248,7 +4248,7 @@ Source:          p29.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p30.jpg" />
+<img src="https://github.com/user-attachments/assets/bdeb8f9c-50cd-4fa1-908f-1b1838380065" />
 
 <details>
 <summary><b>View 53 Cards</b></summary>
