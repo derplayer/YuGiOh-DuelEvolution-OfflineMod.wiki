@@ -1,6 +1,6 @@
 # Yu-Gi-Oh! Online - Season 3 (第３期)
 
-> Booster Packs 24 to 30 (October 2006 – March 2007).
+> Booster Packs 24 to 30 (April 2006 – November 2006). Note: Season 3 did not finish inside Yu-Gi-Oh! Online 1, but continued to run in Yu-Gi-Oh! Online 2. This page cuts off at Pack 30 as the last card pack released in Yu-Gi-Oh! Online 1.
 
 ---
 
