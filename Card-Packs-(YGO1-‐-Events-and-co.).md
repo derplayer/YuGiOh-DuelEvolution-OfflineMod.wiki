@@ -5,17 +5,16 @@
 ---
 
 ### Events Navigation
-- [**Duel Pass Promotions**](#category-1) — Physical Duel Pass Pack Releases, Magazine Promos & DP 150 (April 2005 – November 2006) (8 events, 33 cards)
-- [**Gunsling Tournaments**](#category-2) — Gunsling Consecutive Win-Streak Tournaments (1st to 35th) (June 2005 – December 2006) (35 events, 280 cards)
-- [**Championships**](#category-3) — Official Championship Tournaments & Regional Finals (September 2005 – December 2006) (6 events, 29 cards)
-- [**Mileage Rewards**](#category-4) — In-Game Mileage Point Reward Seasons (Phase 1 to 3) (November 2005 – December 2006) (3 events, 93 cards)
-- [**Duelist Trials**](#category-5) — Duelist Trial Victory-Milestone Tournaments (1st to 21st) (December 2005 – November 2006) (21 events, 167 cards)
-- [**Anniversary Trial 50**](#category-6) — 1st Anniversary Celebration Trial 50-Win Ladder (April 2006 – May 2006) (1 events, 49 cards)
-- [**USB Duel Pass Key**](#category-7) — North American USB Flash Memory Promotion (Series 1) (2006) (1 events, 9 cards)
+- [**Duel Pass Promotions**](#duel-pass-promotions) — Physical Duel Pass Pack Releases, Magazine Promos & DP 150 (April 2005 – November 2006) (8 events, 33 cards)
+- [**Gunsling Tournaments**](#gunsling-tournaments) — Gunsling Consecutive Win-Streak Tournaments (1st to 35th) (June 2005 – December 2006) (35 events, 280 cards)
+- [**Championships**](#championships) — Official Championship Tournaments & Regional Finals (September 2005 – December 2006) (6 events, 29 cards)
+- [**Mileage Rewards**](#mileage-rewards) — In-Game Mileage Point Reward Seasons (Phase 1 to 3) (November 2005 – December 2006) (3 events, 93 cards)
+- [**Duelist Trials**](#duelist-trials) — Duelist Trial Victory-Milestone Tournaments (1st to 21st) (December 2005 – November 2006) (21 events, 167 cards)
+- [**Anniversary Trial 50**](#anniversary-trial-50) — 1st Anniversary Celebration Trial 50-Win Ladder (April 2006 – May 2006) (1 events, 49 cards)
+- [**USB Duel Pass Key**](#usb-duel-pass-key) — North American USB Flash Memory Promotion (Series 1) (2006) (1 events, 9 cards)
 
 ---
 
-<span id="category-1"></span>
 # Duel Pass Promotions
 
 > Physical Duel Pass Pack Releases, Magazine Promos & DP 150 (April 2005 – November 2006)
@@ -628,7 +627,6 @@ Source:          dp150.html
 
 ---
 
-<span id="category-2"></span>
 # Gunsling Tournaments
 
 > Gunsling Consecutive Win-Streak Tournaments (1st to 35th) (June 2005 – December 2006)
@@ -4905,7 +4903,6 @@ Source:          gs101.html
 
 ---
 
-<span id="category-3"></span>
 # Championships
 
 > Official Championship Tournaments & Regional Finals (September 2005 – December 2006)
@@ -5405,7 +5402,6 @@ Source:          cs.html
 
 ---
 
-<span id="category-4"></span>
 # Mileage Rewards
 
 > In-Game Mileage Point Reward Seasons (Phase 1 to 3) (November 2005 – December 2006)
@@ -6653,7 +6649,6 @@ Source:          mil101.html
 
 ---
 
-<span id="category-5"></span>
 # Duelist Trials
 
 > Duelist Trial Victory-Milestone Tournaments (1st to 21st) (December 2005 – November 2006)
@@ -9211,7 +9206,6 @@ Source:          tr101.html
 
 ---
 
-<span id="category-6"></span>
 # Anniversary Trial 50
 
 > 1st Anniversary Celebration Trial 50-Win Ladder (April 2006 – May 2006)
@@ -9863,7 +9857,6 @@ Source:          an.html
 
 ---
 
-<span id="category-7"></span>
 # USB Duel Pass Key
 
 > North American USB Flash Memory Promotion (Series 1) (2006)
