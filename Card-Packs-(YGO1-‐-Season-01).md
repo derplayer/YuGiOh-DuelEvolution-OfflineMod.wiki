@@ -1,6 +1,305 @@
 # Yu-Gi-Oh! Online - Season 1 (第１期)
 
-> Starter Deck, Beta Test Participation Pack, and Booster Packs 1 to 14 (April 2005 – October 2005).
+> Starter Deck, Beta Test Participation Pack, and Booster Packs 1 to 14 (February 2005 – September 2005).
+
+---
+
+# Beta Tester Participation Pack
+
+> Special promotional reward cards distributed to participants of the Yu-Gi-Oh! Online Beta Test.
+
+<details>
+<summary><b>View 21 Cards</b></summary>
+<pre>
+Booster Pack:    Beta Tester Participation Pack
+Japanese Name:   βテスト参加プレゼント 全２１種類
+Total Cards:     21
+Source:          beta.html
+</pre>
+
+<img src="https://github.com/user-attachments/assets/4fa50ea1-ce44-43e9-8401-66e971ac7b59" />
+
+
+### Normal Monster (10)
+<hr />
+<table>
+  <tr>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gaiathefierceknight.jpg" width="160" /><br />
+      <b>GAIA THE FIERCE KNIGHT</b><br />
+      <code>Normal Monster</code><br />
+      <small>
+        <code>YGO1 File: SDY007.bmp</code><br />
+        <code>YGO1 ID:   0031:[0037]</code><br />
+        <code>YGO2 File: 4044.png</code><br />
+        <code>YGO2 ID:   0031:[4044]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/celticguardian.jpg" width="160" /><br />
+      <b>CELTIC GUARDIAN</b><br />
+      <code>Normal Monster</code><br />
+      <small>
+        <code>YGO1 File: SDY009.bmp</code><br />
+        <code>YGO1 ID:   0097:[0040]</code><br />
+        <code>YGO2 File: 4047.png</code><br />
+        <code>YGO2 ID:   0097:[4047]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/judgeman.jpg" width="160" /><br />
+      <b>JUDGE MAN</b><br />
+      <code>Normal Monster</code><br />
+      <small>
+        <code>YGO1 File: SDK007.bmp</code><br />
+        <code>YGO1 ID:   0394:[0032]</code><br />
+        <code>YGO2 File: 4039.png</code><br />
+        <code>YGO2 ID:   0394:[4039]</code>
+      </small>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/summonedskull.jpg" width="160" /><br />
+      <b>SUMMONED SKULL</b><br />
+      <code>Normal Monster</code><br />
+      <small>
+        <code>YGO1 File: SDY004.bmp</code><br />
+        <code>YGO1 ID:   0582:[0021]</code><br />
+        <code>YGO2 File: 4028.png</code><br />
+        <code>YGO2 ID:   0582:[4028]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/harpielady.jpg" width="160" /><br />
+      <b>HARPIE LADY</b><br />
+      <code>Normal Monster</code><br />
+      <small>
+        <code>YGO1 File: MRD008.bmp</code><br />
+        <code>YGO1 ID:   0696:[0061]</code><br />
+        <code>YGO2 File: 4068.png</code><br />
+        <code>YGO2 ID:   0696:[4068]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/petitmoth.jpg" width="160" /><br />
+      <b>PETIT MOTH</b><br />
+      <code>Normal Monster</code><br />
+      <small>
+        <code>YGO1 File: MRD023.bmp</code><br />
+        <code>YGO1 ID:   0791:[0277]</code><br />
+        <code>YGO2 File: 4284.png</code><br />
+        <code>YGO2 ID:   0791:[4284]</code>
+      </small>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/babydragon.jpg" width="160" /><br />
+      <b>BABY DRAGON</b><br />
+      <code>Normal Monster</code><br />
+      <small>
+        <code>YGO1 File: MRD061.bmp</code><br />
+        <code>YGO1 ID:   0834:[0003]</code><br />
+        <code>YGO2 File: 4010.png</code><br />
+        <code>YGO2 ID:   0834:[4010]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/roguedoll.jpg" width="160" /><br />
+      <b>ROGUE DOLL</b><br />
+      <code>Normal Monster</code><br />
+      <small>
+        <code>YGO1 File: SDK-008.bmp</code><br />
+        <code>YGO1 ID:   0846:[0043]</code><br />
+        <code>YGO2 File: 4050.png</code><br />
+        <code>YGO2 ID:   0846:[4050]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lajinnthemysticalgenieofthelamp.jpg" width="160" /><br />
+      <b>LA JINN THE MYSTICAL GENIE OF THE LAMP</b><br />
+      <code>Normal Monster</code><br />
+      <small>
+        <code>YGO1 File: SDK026.bmp</code><br />
+        <code>YGO1 ID:   1054:[0378]</code><br />
+        <code>YGO2 File: 4385.png</code><br />
+        <code>YGO2 ID:   1054:[4385]</code>
+      </small>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/redeyesbdragon.jpg" width="160" /><br />
+      <b>RED-EYES B. DRAGON</b><br />
+      <code>Normal Monster</code><br />
+      <small>
+        <code>YGO1 File: LOB070.bmp</code><br />
+        <code>YGO1 ID:   1082:[0081]</code><br />
+        <code>YGO2 File: 4088.png</code><br />
+        <code>YGO2 ID:   1082:[4088]</code>
+      </small>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+### Effect Monster (3)
+<hr />
+<table>
+  <tr>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/reaperofthecards.jpg" width="160" /><br />
+      <b>REAPER OF THE CARDS</b><br />
+      <code>Effect Monster</code><br />
+      <small>
+        <code>YGO1 File: LOB071.bmp</code><br />
+        <code>YGO1 ID:   0132:[0083]</code><br />
+        <code>YGO2 File: 4090.png</code><br />
+        <code>YGO2 ID:   0132:[4090]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skelengel.jpg" width="160" /><br />
+      <b>SKELENGEL</b><br />
+      <code>Effect Monster</code><br />
+      <small>
+        <code>YGO1 File: zzz028.bmp</code><br />
+        <code>YGO1 ID:   0440:[0539]</code><br />
+        <code>YGO2 File: 4546.png</code><br />
+        <code>YGO2 ID:   0440:[4546]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofdarkness.jpg" width="160" /><br />
+      <b>MASK OF DARKNESS</b><br />
+      <code>Effect Monster</code><br />
+      <small>
+        <code>YGO1 File: MRD014.bmp</code><br />
+        <code>YGO1 ID:   1016:[0101]</code><br />
+        <code>YGO2 File: 4108.png</code><br />
+        <code>YGO2 ID:   1016:[4108]</code>
+      </small>
+    </td>
+  </tr>
+</table>
+
+### Fusion Monster (2)
+<hr />
+<table>
+  <tr>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flameswordsman.jpg" width="160" /><br />
+      <b>FLAME SWORDSMAN</b><br />
+      <code>Fusion Monster</code><br />
+      <small>
+        <code>YGO1 File: LOB003.bmp</code><br />
+        <code>YGO1 ID:   0858:[0014]</code><br />
+        <code>YGO2 File: 4021.png</code><br />
+        <code>YGO2 ID:   0858:[4021]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gaiathedragonchampion.jpg" width="160" /><br />
+      <b>GAIA THE DRAGON CHAMPION</b><br />
+      <code>Fusion Monster</code><br />
+      <small>
+        <code>YGO1 File: LOB125.bmp</code><br />
+        <code>YGO1 ID:   1064:[0036]</code><br />
+        <code>YGO2 File: 4043.png</code><br />
+        <code>YGO2 ID:   1064:[4043]</code>
+      </small>
+    </td>
+    <td></td>
+  </tr>
+</table>
+
+### Spell Card (4)
+<hr />
+<table>
+  <tr>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/potofgreed.jpg" width="160" /><br />
+      <b>POT OF GREED</b><br />
+      <code>Spell Card</code><br />
+      <small>
+        <code>YGO1 File: LOB119.bmp</code><br />
+        <code>YGO1 ID:   0291:[1010]</code><br />
+        <code>YGO2 File: 4844.png</code><br />
+        <code>YGO2 ID:   0291:[4844]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/legendarysword.jpg" width="160" /><br />
+      <b>LEGENDARY SWORD</b><br />
+      <code>Spell Card</code><br />
+      <small>
+        <code>YGO1 File: LOB040.bmp</code><br />
+        <code>YGO1 ID:   0614:[0300]</code><br />
+        <code>YGO2 File: 4307.png</code><br />
+        <code>YGO2 ID:   0614:[4307]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/yami.jpg" width="160" /><br />
+      <b>YAMI</b><br />
+      <code>Spell Card</code><br />
+      <small>
+        <code>YGO1 File: SDY045.bmp</code><br />
+        <code>YGO1 ID:   1008:[0334]</code><br />
+        <code>YGO2 File: 4341.png</code><br />
+        <code>YGO2 ID:   1008:[4341]</code>
+      </small>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/polymerization.jpg" width="160" /><br />
+      <b>POLYMERIZATION</b><br />
+      <code>Spell Card</code><br />
+      <small>
+        <code>YGO1 File: LOB059.bmp</code><br />
+        <code>YGO1 ID:   1026:[1003]</code><br />
+        <code>YGO2 File: 4837.png</code><br />
+        <code>YGO2 ID:   1026:[4837]</code>
+      </small>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+### Trap Card (2)
+<hr />
+<table>
+  <tr>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/callofthegrave.jpg" width="160" /><br />
+      <b>CALL OF THE GRAVE</b><br />
+      <code>Trap Card</code><br />
+      <small>
+        <code>YGO1 File: TP2005.bmp</code><br />
+        <code>YGO1 ID:   0709:[1021]</code><br />
+        <code>YGO2 File: 4854.png</code><br />
+        <code>YGO2 ID:   0709:[4854]</code>
+      </small>
+    </td>
+    <td align="center" valign="top" style="padding: 10px;">
+      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/twoprongedattack.jpg" width="160" /><br />
+      <b>TWO-PRONGED ATTACK</b><br />
+      <code>Trap Card</code><br />
+      <small>
+        <code>YGO1 File: SDY028.bmp</code><br />
+        <code>YGO1 ID:   0715:[1005]</code><br />
+        <code>YGO2 File: 4839.png</code><br />
+        <code>YGO2 ID:   0715:[4839]</code>
+      </small>
+    </td>
+    <td></td>
+  </tr>
+</table>
+</details>
 
 ---
 
@@ -558,305 +857,6 @@ Source:          p00.html
         <code>YGO1 ID:   0408:[1016]</code><br />
         <code>YGO2 File: 4850.png</code><br />
         <code>YGO2 ID:   0408:[4850]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/twoprongedattack.jpg" width="160" /><br />
-      <b>TWO-PRONGED ATTACK</b><br />
-      <code>Trap Card</code><br />
-      <small>
-        <code>YGO1 File: SDY028.bmp</code><br />
-        <code>YGO1 ID:   0715:[1005]</code><br />
-        <code>YGO2 File: 4839.png</code><br />
-        <code>YGO2 ID:   0715:[4839]</code>
-      </small>
-    </td>
-    <td></td>
-  </tr>
-</table>
-</details>
-
----
-
-# Beta Tester Participation Pack
-
-> Special promotional reward cards distributed to participants of the Yu-Gi-Oh! Online Beta Test.
-
-<details>
-<summary><b>View 21 Cards</b></summary>
-<pre>
-Booster Pack:    Beta Tester Participation Pack
-Japanese Name:   βテスト参加プレゼント 全２１種類
-Total Cards:     21
-Source:          beta.html
-</pre>
-
-<img src="https://github.com/user-attachments/assets/4fa50ea1-ce44-43e9-8401-66e971ac7b59" />
-
-
-### Normal Monster (10)
-<hr />
-<table>
-  <tr>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gaiathefierceknight.jpg" width="160" /><br />
-      <b>GAIA THE FIERCE KNIGHT</b><br />
-      <code>Normal Monster</code><br />
-      <small>
-        <code>YGO1 File: SDY007.bmp</code><br />
-        <code>YGO1 ID:   0031:[0037]</code><br />
-        <code>YGO2 File: 4044.png</code><br />
-        <code>YGO2 ID:   0031:[4044]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/celticguardian.jpg" width="160" /><br />
-      <b>CELTIC GUARDIAN</b><br />
-      <code>Normal Monster</code><br />
-      <small>
-        <code>YGO1 File: SDY009.bmp</code><br />
-        <code>YGO1 ID:   0097:[0040]</code><br />
-        <code>YGO2 File: 4047.png</code><br />
-        <code>YGO2 ID:   0097:[4047]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/judgeman.jpg" width="160" /><br />
-      <b>JUDGE MAN</b><br />
-      <code>Normal Monster</code><br />
-      <small>
-        <code>YGO1 File: SDK007.bmp</code><br />
-        <code>YGO1 ID:   0394:[0032]</code><br />
-        <code>YGO2 File: 4039.png</code><br />
-        <code>YGO2 ID:   0394:[4039]</code>
-      </small>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/summonedskull.jpg" width="160" /><br />
-      <b>SUMMONED SKULL</b><br />
-      <code>Normal Monster</code><br />
-      <small>
-        <code>YGO1 File: SDY004.bmp</code><br />
-        <code>YGO1 ID:   0582:[0021]</code><br />
-        <code>YGO2 File: 4028.png</code><br />
-        <code>YGO2 ID:   0582:[4028]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/harpielady.jpg" width="160" /><br />
-      <b>HARPIE LADY</b><br />
-      <code>Normal Monster</code><br />
-      <small>
-        <code>YGO1 File: MRD008.bmp</code><br />
-        <code>YGO1 ID:   0696:[0061]</code><br />
-        <code>YGO2 File: 4068.png</code><br />
-        <code>YGO2 ID:   0696:[4068]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/petitmoth.jpg" width="160" /><br />
-      <b>PETIT MOTH</b><br />
-      <code>Normal Monster</code><br />
-      <small>
-        <code>YGO1 File: MRD023.bmp</code><br />
-        <code>YGO1 ID:   0791:[0277]</code><br />
-        <code>YGO2 File: 4284.png</code><br />
-        <code>YGO2 ID:   0791:[4284]</code>
-      </small>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/babydragon.jpg" width="160" /><br />
-      <b>BABY DRAGON</b><br />
-      <code>Normal Monster</code><br />
-      <small>
-        <code>YGO1 File: MRD061.bmp</code><br />
-        <code>YGO1 ID:   0834:[0003]</code><br />
-        <code>YGO2 File: 4010.png</code><br />
-        <code>YGO2 ID:   0834:[4010]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/roguedoll.jpg" width="160" /><br />
-      <b>ROGUE DOLL</b><br />
-      <code>Normal Monster</code><br />
-      <small>
-        <code>YGO1 File: SDK-008.bmp</code><br />
-        <code>YGO1 ID:   0846:[0043]</code><br />
-        <code>YGO2 File: 4050.png</code><br />
-        <code>YGO2 ID:   0846:[4050]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lajinnthemysticalgenieofthelamp.jpg" width="160" /><br />
-      <b>LA JINN THE MYSTICAL GENIE OF THE LAMP</b><br />
-      <code>Normal Monster</code><br />
-      <small>
-        <code>YGO1 File: SDK026.bmp</code><br />
-        <code>YGO1 ID:   1054:[0378]</code><br />
-        <code>YGO2 File: 4385.png</code><br />
-        <code>YGO2 ID:   1054:[4385]</code>
-      </small>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/redeyesbdragon.jpg" width="160" /><br />
-      <b>RED-EYES B. DRAGON</b><br />
-      <code>Normal Monster</code><br />
-      <small>
-        <code>YGO1 File: LOB070.bmp</code><br />
-        <code>YGO1 ID:   1082:[0081]</code><br />
-        <code>YGO2 File: 4088.png</code><br />
-        <code>YGO2 ID:   1082:[4088]</code>
-      </small>
-    </td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
-
-### Effect Monster (3)
-<hr />
-<table>
-  <tr>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/reaperofthecards.jpg" width="160" /><br />
-      <b>REAPER OF THE CARDS</b><br />
-      <code>Effect Monster</code><br />
-      <small>
-        <code>YGO1 File: LOB071.bmp</code><br />
-        <code>YGO1 ID:   0132:[0083]</code><br />
-        <code>YGO2 File: 4090.png</code><br />
-        <code>YGO2 ID:   0132:[4090]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skelengel.jpg" width="160" /><br />
-      <b>SKELENGEL</b><br />
-      <code>Effect Monster</code><br />
-      <small>
-        <code>YGO1 File: zzz028.bmp</code><br />
-        <code>YGO1 ID:   0440:[0539]</code><br />
-        <code>YGO2 File: 4546.png</code><br />
-        <code>YGO2 ID:   0440:[4546]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofdarkness.jpg" width="160" /><br />
-      <b>MASK OF DARKNESS</b><br />
-      <code>Effect Monster</code><br />
-      <small>
-        <code>YGO1 File: MRD014.bmp</code><br />
-        <code>YGO1 ID:   1016:[0101]</code><br />
-        <code>YGO2 File: 4108.png</code><br />
-        <code>YGO2 ID:   1016:[4108]</code>
-      </small>
-    </td>
-  </tr>
-</table>
-
-### Fusion Monster (2)
-<hr />
-<table>
-  <tr>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flameswordsman.jpg" width="160" /><br />
-      <b>FLAME SWORDSMAN</b><br />
-      <code>Fusion Monster</code><br />
-      <small>
-        <code>YGO1 File: LOB003.bmp</code><br />
-        <code>YGO1 ID:   0858:[0014]</code><br />
-        <code>YGO2 File: 4021.png</code><br />
-        <code>YGO2 ID:   0858:[4021]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gaiathedragonchampion.jpg" width="160" /><br />
-      <b>GAIA THE DRAGON CHAMPION</b><br />
-      <code>Fusion Monster</code><br />
-      <small>
-        <code>YGO1 File: LOB125.bmp</code><br />
-        <code>YGO1 ID:   1064:[0036]</code><br />
-        <code>YGO2 File: 4043.png</code><br />
-        <code>YGO2 ID:   1064:[4043]</code>
-      </small>
-    </td>
-    <td></td>
-  </tr>
-</table>
-
-### Spell Card (4)
-<hr />
-<table>
-  <tr>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/potofgreed.jpg" width="160" /><br />
-      <b>POT OF GREED</b><br />
-      <code>Spell Card</code><br />
-      <small>
-        <code>YGO1 File: LOB119.bmp</code><br />
-        <code>YGO1 ID:   0291:[1010]</code><br />
-        <code>YGO2 File: 4844.png</code><br />
-        <code>YGO2 ID:   0291:[4844]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/legendarysword.jpg" width="160" /><br />
-      <b>LEGENDARY SWORD</b><br />
-      <code>Spell Card</code><br />
-      <small>
-        <code>YGO1 File: LOB040.bmp</code><br />
-        <code>YGO1 ID:   0614:[0300]</code><br />
-        <code>YGO2 File: 4307.png</code><br />
-        <code>YGO2 ID:   0614:[4307]</code>
-      </small>
-    </td>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/yami.jpg" width="160" /><br />
-      <b>YAMI</b><br />
-      <code>Spell Card</code><br />
-      <small>
-        <code>YGO1 File: SDY045.bmp</code><br />
-        <code>YGO1 ID:   1008:[0334]</code><br />
-        <code>YGO2 File: 4341.png</code><br />
-        <code>YGO2 ID:   1008:[4341]</code>
-      </small>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/polymerization.jpg" width="160" /><br />
-      <b>POLYMERIZATION</b><br />
-      <code>Spell Card</code><br />
-      <small>
-        <code>YGO1 File: LOB059.bmp</code><br />
-        <code>YGO1 ID:   1026:[1003]</code><br />
-        <code>YGO2 File: 4837.png</code><br />
-        <code>YGO2 ID:   1026:[4837]</code>
-      </small>
-    </td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
-
-### Trap Card (2)
-<hr />
-<table>
-  <tr>
-    <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/callofthegrave.jpg" width="160" /><br />
-      <b>CALL OF THE GRAVE</b><br />
-      <code>Trap Card</code><br />
-      <small>
-        <code>YGO1 File: TP2005.bmp</code><br />
-        <code>YGO1 ID:   0709:[1021]</code><br />
-        <code>YGO2 File: 4854.png</code><br />
-        <code>YGO2 ID:   0709:[4854]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
