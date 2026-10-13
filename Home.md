@@ -26,6 +26,14 @@ Useful in game restoration!
 
 [https://acg.gamer.com.tw/commentList.php?page=5&acg_sn=39544](https://acg.gamer.com.tw/commentList.php?page=5&acg_sn=39544) - YO3 update changelogs and events list
 
+___
+[YGO1/YGO2 geocities page](https://web.archive.org/web/20081210135833/http://www.geocities.jp/yugiohonlinepart000001) - one of the largest ygo1/2/3 pages i think. has a ton of informations and data from ygo1 up to end of ygo3. in japanese
+
+[YGO1/YGO2 geocities card pack list](https://web.archive.org/web/20070222105954/http://www.geocities.jp/yugiohonlinepart000001/pkl.html)
+
+[YGO1/YGO2 geocities card pack list (subserver)](https://web.archive.org/web/20071016043207/http://www.geocities.jp/yugiohonlinepart000002/)
+___
+
 # Lower priority source links for infos
 
 [http://gmsophia.23.dtiblog.com/](https://web.archive.org/web/20080511192811/http://gmsophia.23.dtiblog.com/)
