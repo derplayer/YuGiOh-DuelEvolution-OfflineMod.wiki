@@ -31,7 +31,7 @@ Source:          p15.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/whiptailcrow.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/91996584.jpg" width="160" /><br />
       <b>WHIPTAIL CROW</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -42,7 +42,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/guardianofthethroneroom.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/47879985.jpg" width="160" /><br />
       <b>GUARDIAN OF THE THRONE ROOM</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -53,7 +53,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/queenbird.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/73081602.jpg" width="160" /><br />
       <b>QUEEN BIRD</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -66,7 +66,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/peacock.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/20624263.jpg" width="160" /><br />
       <b>PEACOCK</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -77,7 +77,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/slotmachine.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3797883.jpg" width="160" /><br />
       <b>SLOT MACHINE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -88,7 +88,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/firekraken.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/46534755.jpg" width="160" /><br />
       <b>FIRE KRAKEN</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -101,7 +101,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkwitch.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/35565537.jpg" width="160" /><br />
       <b>DARK WITCH</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -112,7 +112,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ancientoneofthedeepforest.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/14015067.jpg" width="160" /><br />
       <b>ANCIENT ONE OF THE DEEP FOREST</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -123,7 +123,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/giantturtlewhofeedsonflames.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/96981563.jpg" width="160" /><br />
       <b>GIANT TURTLE WHO FEEDS ON FLAMES</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -136,7 +136,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hightidegyojin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/54579801.jpg" width="160" /><br />
       <b>HIGH TIDE GYOJIN</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -147,7 +147,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mechanicalsnail.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/34442949.jpg" width="160" /><br />
       <b>MECHANICAL SNAIL</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -158,7 +158,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/metalfish.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55998462.jpg" width="160" /><br />
       <b>METAL FISH</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -171,7 +171,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/redarcherygirl.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65570596.jpg" width="160" /><br />
       <b>RED ARCHERY GIRL</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -182,7 +182,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/liquidbeast.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93108297.jpg" width="160" /><br />
       <b>LIQUID BEAST</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -193,7 +193,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tyhone2.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56789759.jpg" width="160" /><br />
       <b>TYHONE #2</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -211,7 +211,7 @@ Source:          p15.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hirosshadowscout.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81863068.jpg" width="160" /><br />
       <b>HIRO'S SHADOW SCOUT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -222,7 +222,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ameba.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95174353.jpg" width="160" /><br />
       <b>AMEBA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -233,7 +233,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/beastofgilfer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/50287060.jpg" width="160" /><br />
       <b>BEAST OF GILFER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -246,7 +246,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/minar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32539892.jpg" width="160" /><br />
       <b>MINAR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -257,7 +257,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/weatherreport.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/72053645.jpg" width="160" /><br />
       <b>WEATHER REPORT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -268,7 +268,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/electricsnake.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/11324436.jpg" width="160" /><br />
       <b>ELECTRIC SNAKE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -281,7 +281,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/invaderofthethrone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3056267.jpg" width="160" /><br />
       <b>INVADER OF THE THRONE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -292,7 +292,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/griggle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95744531.jpg" width="160" /><br />
       <b>GRIGGLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -303,7 +303,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/totaldefenseshogun.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75372290.jpg" width="160" /><br />
       <b>TOTAL DEFENSE SHOGUN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -316,7 +316,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/penguinknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/36039163.jpg" width="160" /><br />
       <b>PENGUIN KNIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -327,7 +327,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mahavailo.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93013676.jpg" width="160" /><br />
       <b>MAHA VAILO</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -346,7 +346,7 @@ Source:          p15.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/relinquished.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64631466.jpg" width="160" /><br />
       <b>RELINQUISHED</b><br />
       <code>Ritual Monster</code><br />
       <small>
@@ -366,7 +366,7 @@ Source:          p15.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/malevolentnuzzler.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/99597615.jpg" width="160" /><br />
       <b>MALEVOLENT NUZZLER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -377,7 +377,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/delinquentduo.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/44763025.jpg" width="160" /><br />
       <b>DELINQUENT DUO</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -388,7 +388,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tailorofthefickle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/43641473.jpg" width="160" /><br />
       <b>TAILOR OF THE FICKLE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -401,7 +401,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/confiscation.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17375316.jpg" width="160" /><br />
       <b>CONFISCATION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -412,7 +412,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/painfulchoice.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/74191942.jpg" width="160" /><br />
       <b>PAINFUL CHOICE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -423,7 +423,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theforcefulsentry.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42829885.jpg" width="160" /><br />
       <b>THE FORCEFUL SENTRY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -436,7 +436,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/snatchsteal.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45986603.jpg" width="160" /><br />
       <b>SNATCH STEAL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -447,7 +447,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mysticalspacetyphoon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5318639.jpg" width="160" /><br />
       <b>MYSTICAL SPACE TYPHOON</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -458,7 +458,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/finaldestiny.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/18591904.jpg" width="160" /><br />
       <b>FINAL DESTINY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -471,7 +471,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/curseoffiend.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/12470447.jpg" width="160" /><br />
       <b>CURSE OF FIEND</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -482,7 +482,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/chorusofsanctuary.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81380218.jpg" width="160" /><br />
       <b>CHORUS OF SANCTUARY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -493,7 +493,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thereliableguardian.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16430187.jpg" width="160" /><br />
       <b>THE RELIABLE GUARDIAN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -506,7 +506,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toll.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/82003859.jpg" width="160" /><br />
       <b>TOLL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -517,7 +517,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/axeofdespair.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40619825.jpg" width="160" /><br />
       <b>AXE OF DESPAIR</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -528,7 +528,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/rushrecklessly.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70046172.jpg" width="160" /><br />
       <b>RUSH RECKLESSLY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -541,7 +541,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/upstartgoblin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70368879.jpg" width="160" /><br />
       <b>UPSTART GOBLIN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -552,7 +552,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/harpiesfeatherduster.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/18144506.jpg" width="160" /><br />
       <b>HARPIE'S FEATHER DUSTER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -563,7 +563,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gravekeepersservant.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16762927.jpg" width="160" /><br />
       <b>GRAVEKEEPER'S SERVANT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -576,7 +576,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gianttrunade.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42703248.jpg" width="160" /><br />
       <b>GIANT TRUNADE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -587,7 +587,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hornoflight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38552107.jpg" width="160" /><br />
       <b>HORN OF LIGHT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -598,7 +598,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blackpendant.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65169794.jpg" width="160" /><br />
       <b>BLACK PENDANT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -611,7 +611,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/chainenergy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/79323590.jpg" width="160" /><br />
       <b>CHAIN ENERGY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -622,7 +622,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darknessapproaches.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/80168720.jpg" width="160" /><br />
       <b>DARKNESS APPROACHES</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -641,7 +641,7 @@ Source:          p15.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/crushcard.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57728570.jpg" width="160" /><br />
       <b>CRUSH CARD</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -652,7 +652,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fairyshandmirror.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17653779.jpg" width="160" /><br />
       <b>FAIRY'S HAND MIRROR</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -663,7 +663,7 @@ Source:          p15.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/snakefang.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/596051.jpg" width="160" /><br />
       <b>SNAKE FANG</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -676,7 +676,7 @@ Source:          p15.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spellbindingcircle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/18807108.jpg" width="160" /><br />
       <b>SPELLBINDING CIRCLE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -721,7 +721,7 @@ Source:          p16.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/octoberser.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/74637266.jpg" width="160" /><br />
       <b>OCTOBERSER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -732,7 +732,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/psychickappa.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/7892180.jpg" width="160" /><br />
       <b>PSYCHIC KAPPA</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -743,7 +743,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/stoneogregrotto.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15023985.jpg" width="160" /><br />
       <b>STONE OGRE GROTTO</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -756,7 +756,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hyozanryu.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/62397231.jpg" width="160" /><br />
       <b>HYOZANRYU</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -767,7 +767,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/twinlongrods2.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/29692206.jpg" width="160" /><br />
       <b>TWIN LONG RODS #2</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -778,7 +778,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ryuran.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2964201.jpg" width="160" /><br />
       <b>RYU-RAN</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -791,7 +791,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/labyrinthwall.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67284908.jpg" width="160" /><br />
       <b>LABYRINTH WALL</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -811,7 +811,7 @@ Source:          p16.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/wallshadow.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/63162310.jpg" width="160" /><br />
       <b>WALL SHADOW</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -822,7 +822,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/karateman.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/23289281.jpg" width="160" /><br />
       <b>KARATE MAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -833,7 +833,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/giantrat.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/97017120.jpg" width="160" /><br />
       <b>GIANT RAT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -846,7 +846,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mystictomato.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/83011277.jpg" width="160" /><br />
       <b>MYSTIC TOMATO</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -857,7 +857,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mothergrizzly.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57839750.jpg" width="160" /><br />
       <b>MOTHER GRIZZLY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -868,7 +868,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kotodama.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/19406822.jpg" width="160" /><br />
       <b>KOTODAMA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -881,7 +881,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cyberjar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/34124316.jpg" width="160" /><br />
       <b>CYBER JAR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -892,7 +892,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/giantgerm.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95178994.jpg" width="160" /><br />
       <b>GIANT GERM</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -903,7 +903,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shiningangel.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95956346.jpg" width="160" /><br />
       <b>SHINING ANGEL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -916,7 +916,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/nimblemomonga.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/22567609.jpg" width="160" /><br />
       <b>NIMBLE MOMONGA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -927,7 +927,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ceremonialbell.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/20228463.jpg" width="160" /><br />
       <b>CEREMONIAL BELL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -938,7 +938,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/senjuofthethousandhands.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/23401839.jpg" width="160" /><br />
       <b>SENJU OF THE THOUSAND HANDS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -951,7 +951,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/sonicbird.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57617178.jpg" width="160" /><br />
       <b>SONIC BIRD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -962,7 +962,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkzebra.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/59784896.jpg" width="160" /><br />
       <b>DARK ZEBRA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -973,7 +973,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spearcretin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/58551308.jpg" width="160" /><br />
       <b>SPEAR CRETIN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -986,7 +986,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jigenbakudan.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/90020065.jpg" width="160" /><br />
       <b>JIGEN BAKUDAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -997,7 +997,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toonsummonedskull.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/91842653.jpg" width="160" /><br />
       <b>TOON SUMMONED SKULL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1008,7 +1008,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mangaryuran.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38369349.jpg" width="160" /><br />
       <b>MANGA RYU-RAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1021,7 +1021,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toonmermaid.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65458948.jpg" width="160" /><br />
       <b>TOON MERMAID</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1032,7 +1032,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flyingkamakiri1.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/84834865.jpg" width="160" /><br />
       <b>FLYING KAMAKIRI #1</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1043,7 +1043,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/banisherofthelight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61528025.jpg" width="160" /><br />
       <b>BANISHER OF THE LIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1056,7 +1056,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flashassailant.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/96890582.jpg" width="160" /><br />
       <b>FLASH ASSAILANT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1067,7 +1067,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blueeyestoondragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53183600.jpg" width="160" /><br />
       <b>BLUE-EYES TOON DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1078,7 +1078,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/boarsoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21340051.jpg" width="160" /><br />
       <b>BOAR SOLDIER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1091,7 +1091,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ufoturtle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/60806437.jpg" width="160" /><br />
       <b>UFO TURTLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1111,7 +1111,7 @@ Source:          p16.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/crabturtle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/91782219.jpg" width="160" /><br />
       <b>CRAB TURTLE</b><br />
       <code>Ritual Monster</code><br />
       <small>
@@ -1122,7 +1122,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/performanceofsword.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/4849037.jpg" width="160" /><br />
       <b>PERFORMANCE OF SWORD</b><br />
       <code>Ritual Monster</code><br />
       <small>
@@ -1133,7 +1133,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hungryburger.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/30243636.jpg" width="160" /><br />
       <b>HUNGRY BURGER</b><br />
       <code>Ritual Monster</code><br />
       <small>
@@ -1151,7 +1151,7 @@ Source:          p16.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hornoftheunicorn.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64047146.jpg" width="160" /><br />
       <b>HORN OF THE UNICORN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1162,7 +1162,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/umiiruka.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/82999629.jpg" width="160" /><br />
       <b>UMIIRUKA</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1173,7 +1173,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/commencementdance.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/43417563.jpg" width="160" /><br />
       <b>COMMENCEMENT DANCE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1186,7 +1186,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gaiapower.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56594520.jpg" width="160" /><br />
       <b>GAIA POWER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1197,7 +1197,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/turtleoath.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76806714.jpg" width="160" /><br />
       <b>TURTLE OATH</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1208,7 +1208,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/megamorph.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/22046459.jpg" width="160" /><br />
       <b>MEGAMORPH</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1221,7 +1221,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/luminousspark.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81777047.jpg" width="160" /><br />
       <b>LUMINOUS SPARK</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1232,7 +1232,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/eternalrest.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95051344.jpg" width="160" /><br />
       <b>ETERNAL REST</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1243,7 +1243,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mysticplasmazone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/18161786.jpg" width="160" /><br />
       <b>MYSTIC PLASMA ZONE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1256,7 +1256,7 @@ Source:          p16.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/risingaircurrent.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45778932.jpg" width="160" /><br />
       <b>RISING AIR CURRENT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1267,7 +1267,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toonworld.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15259703.jpg" width="160" /><br />
       <b>TOON WORLD</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1282,16 +1282,16 @@ Source:          p16.html
       <b>MOLTEN DESTRUCION</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: MRL098.bmp</code><br />
+        <code>YGO1 ID:   0691:[1127]</code><br />
+        <code>YGO2 File: 4934.png</code><br />
+        <code>YGO2 ID:   0691:[4934]</code>
       </small>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hamburgerrecipe.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/80811661.jpg" width="160" /><br />
       <b>HAMBURGER RECIPE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1302,7 +1302,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/messengerofpeace.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/44656491.jpg" width="160" /><br />
       <b>MESSENGER OF PEACE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1313,7 +1313,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magicallabyrinth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64389297.jpg" width="160" /><br />
       <b>MAGICAL LABYRINTH</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1331,7 +1331,7 @@ Source:          p16.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kunaiwithchain.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37390589.jpg" width="160" /><br />
       <b>KUNAI WITH CHAIN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1342,7 +1342,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/eatgaboon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42578427.jpg" width="160" /><br />
       <b>EATGABOON</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1353,7 +1353,7 @@ Source:          p16.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/houseofadhesivetape.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15083728.jpg" width="160" /><br />
       <b>HOUSE OF ADHESIVE TAPE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1396,7 +1396,7 @@ Source:          p17.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/steelogregrotto2.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/90908427.jpg" width="160" /><br />
       <b>STEEL OGRE GROTTO #2</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -1407,7 +1407,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/harpiesbrother.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/30532390.jpg" width="160" /><br />
       <b>HARPIE'S BROTHER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -1418,7 +1418,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkfiresoldier1.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5388481.jpg" width="160" /><br />
       <b>DARKFIRE SOLDIER #1</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -1431,7 +1431,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/twinheadedfiredragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78984772.jpg" width="160" /><br />
       <b>TWIN-HEADED FIRE DRAGON</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -1442,7 +1442,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flyingkamakiri2.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3134241.jpg" width="160" /><br />
       <b>FLYING KAMAKIRI #2</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -1453,7 +1453,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flamechampion.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42599677.jpg" width="160" /><br />
       <b>FLAME CHAMPION</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -1466,7 +1466,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkfiresoldier2.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78861134.jpg" width="160" /><br />
       <b>DARKFIRE SOLDIER #2</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -1477,7 +1477,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mrvolcano.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31477025.jpg" width="160" /><br />
       <b>MR. VOLCANO</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -1488,7 +1488,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/threeheadedgeedo.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78423643.jpg" width="160" /><br />
       <b>THREE-HEADED GEEDO</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -1501,7 +1501,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cyberfalcon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/30655537.jpg" width="160" /><br />
       <b>CYBER FALCON</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -1521,7 +1521,7 @@ Source:          p17.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/morphingjar2.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/79106360.jpg" width="160" /><br />
       <b>MORPHING JAR #2</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1532,7 +1532,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/parasiteparacide.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/27911549.jpg" width="160" /><br />
       <b>PARASITE PARACIDE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1543,7 +1543,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jinzo.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77585513.jpg" width="160" /><br />
       <b>JINZO</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1556,7 +1556,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kiseitai.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/4266839.jpg" width="160" /><br />
       <b>KISEITAI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1567,7 +1567,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/busterblader.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78193831.jpg" width="160" /><br />
       <b>BUSTER BLADER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -1586,7 +1586,7 @@ Source:          p17.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theshallowgrave.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/43434803.jpg" width="160" /><br />
       <b>THE SHALLOW GRAVE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1597,7 +1597,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/inspection.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16227556.jpg" width="160" /><br />
       <b>INSPECTION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1608,7 +1608,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/7completed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/86198326.jpg" width="160" /><br />
       <b>7 COMPLETED</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1625,14 +1625,14 @@ Source:          p17.html
       <b>GRACEFUT DICE</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: EDS002.bmp</code><br />
+        <code>YGO1 ID:   0610:[1203]</code><br />
+        <code>YGO2 File: 4815.png</code><br />
+        <code>YGO2 ID:   0610:[4815]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/prematureburial.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70828912.jpg" width="160" /><br />
       <b>PREMATURE BURIAL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1643,7 +1643,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/noblemanofextermination.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17449108.jpg" width="160" /><br />
       <b>NOBLEMAN OF EXTERMINATION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1656,7 +1656,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/noblemanofcrossout.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/71044499.jpg" width="160" /><br />
       <b>NOBLEMAN OF CROSSOUT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -1676,7 +1676,7 @@ Source:          p17.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theregulationoftribe.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/296499.jpg" width="160" /><br />
       <b>THE REGULATION OF TRIBE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1687,7 +1687,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/imperialorder.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61740673.jpg" width="160" /><br />
       <b>IMPERIAL ORDER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1698,7 +1698,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/majorriot.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/9074847.jpg" width="160" /><br />
       <b>MAJOR RIOT</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1711,7 +1711,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/armoredglass.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/36868108.jpg" width="160" /><br />
       <b>ARMORED GLASS</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1722,7 +1722,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/forcedrequisition.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/74923978.jpg" width="160" /><br />
       <b>FORCED REQUISITION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1733,7 +1733,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/metaldetector.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75646520.jpg" width="160" /><br />
       <b>METAL DETECTOR</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1746,7 +1746,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mirrorwall.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/22359980.jpg" width="160" /><br />
       <b>MIRROR WALL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1757,7 +1757,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dusttornado.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/60082869.jpg" width="160" /><br />
       <b>DUST TORNADO</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1768,7 +1768,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theeyeoftruth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/34694160.jpg" width="160" /><br />
       <b>THE EYE OF TRUTH</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1781,7 +1781,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/respectplay.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/8951260.jpg" width="160" /><br />
       <b>RESPECT PLAY</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1792,7 +1792,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lightofintervention.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/62867251.jpg" width="160" /><br />
       <b>LIGHT OF INTERVENTION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1803,7 +1803,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/worldsuppression.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/12253117.jpg" width="160" /><br />
       <b>WORLD SUPPRESSION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1816,7 +1816,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/solomonslawbook.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/23471572.jpg" width="160" /><br />
       <b>SOLOMON'S LAWBOOK</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1827,7 +1827,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/chaindestruction.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1248895.jpg" width="160" /><br />
       <b>CHAIN DESTRUCTION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1838,7 +1838,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/earthshaker.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/60866277.jpg" width="160" /><br />
       <b>EARTHSHAKER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1851,7 +1851,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dnasurgery.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/74701381.jpg" width="160" /><br />
       <b>DNA SURGERY</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1862,7 +1862,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ceasefire.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/36468556.jpg" width="160" /><br />
       <b>CEASEFIRE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1873,7 +1873,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/timeseal.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/35316708.jpg" width="160" /><br />
       <b>TIME SEAL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1886,7 +1886,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gust.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/73079365.jpg" width="160" /><br />
       <b>GUST</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1897,7 +1897,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/graverobber.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61705417.jpg" width="160" /><br />
       <b>GRAVEROBBER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1908,7 +1908,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/numinoushealer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2130625.jpg" width="160" /><br />
       <b>NUMINOUS HEALER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1921,7 +1921,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lightforcesword.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/49587034.jpg" width="160" /><br />
       <b>LIGHTFORCE SWORD</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1932,7 +1932,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/appropriate.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/48539234.jpg" width="160" /><br />
       <b>APPROPRIATE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1943,7 +1943,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/giftofthemysticalelf.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/98299011.jpg" width="160" /><br />
       <b>GIFT OF THE MYSTICAL ELF</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1956,7 +1956,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/enchantedjavelin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/96355986.jpg" width="160" /><br />
       <b>ENCHANTED JAVELIN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1967,7 +1967,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/backupsoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/36280194.jpg" width="160" /><br />
       <b>BACKUP SOLDIER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1978,7 +1978,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magicalhats.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81210420.jpg" width="160" /><br />
       <b>MAGICAL HATS</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -1991,7 +1991,7 @@ Source:          p17.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mysticprobe.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/49251811.jpg" width="160" /><br />
       <b>MYSTIC PROBE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -2002,7 +2002,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/drivingsnow.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/473469.jpg" width="160" /><br />
       <b>DRIVING SNOW</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -2013,7 +2013,7 @@ Source:          p17.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/callofthehaunted.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/97077563.jpg" width="160" /><br />
       <b>CALL OF THE HAUNTED</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -2056,7 +2056,7 @@ Source:          b1.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/armoredlizard.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15480588.jpg" width="160" /><br />
       <b>ARMORED LIZARD</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2067,7 +2067,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/aquamadoor.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/85639257.jpg" width="160" /><br />
       <b>AQUA MADOOR</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2078,7 +2078,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gaiathefierceknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/6368038.jpg" width="160" /><br />
       <b>GAIA THE FIERCE KNIGHT</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2091,7 +2091,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/celticguardian.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/91152256.jpg" width="160" /><br />
       <b>CELTIC GUARDIAN</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2102,7 +2102,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/curseofdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/28279543.jpg" width="160" /><br />
       <b>CURSE OF DRAGON</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2113,7 +2113,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/giantsoldierofstone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/13039848.jpg" width="160" /><br />
       <b>GIANT SOLDIER OF STONE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2126,7 +2126,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/feralimp.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41392891.jpg" width="160" /><br />
       <b>FERAL IMP</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2137,7 +2137,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hitotsumegiant.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76184692.jpg" width="160" /><br />
       <b>HITOTSU-ME GIANT</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2148,7 +2148,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/silverfang.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/90357090.jpg" width="160" /><br />
       <b>SILVER FANG</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2161,7 +2161,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkkingoftheabyss.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53375573.jpg" width="160" /><br />
       <b>DARK KING OF THE ABYSS</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2172,7 +2172,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/slotmachine.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3797883.jpg" width="160" /><br />
       <b>SLOT MACHINE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2183,7 +2183,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hyozanryu.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/62397231.jpg" width="160" /><br />
       <b>HYOZANRYU</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2196,7 +2196,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/summonedskull.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70781052.jpg" width="160" /><br />
       <b>SUMMONED SKULL</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2207,7 +2207,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/masakithelegendaryswordsman.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/44287299.jpg" width="160" /><br />
       <b>MASAKI THE LEGENDARY SWORDSMAN</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2222,16 +2222,16 @@ Source:          b1.html
       <b>WINGED DRAGON GUARDIAN OF THE</b><br />
       <code>Normal Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: SDY003.bmp</code><br />
+        <code>YGO1 ID:   0658:[0006]</code><br />
+        <code>YGO2 File: 4013.png</code><br />
+        <code>YGO2 ID:   0658:[4013]</code>
       </small>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/harpiesbrother.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/30532390.jpg" width="160" /><br />
       <b>HARPIE'S BROTHER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2242,7 +2242,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/harpielady.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76812113.jpg" width="160" /><br />
       <b>HARPIE LADY</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2253,7 +2253,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/leftlegoftheforbiddenone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/44519536.jpg" width="160" /><br />
       <b>LEFT LEG OF THE FORBIDDEN ONE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2266,7 +2266,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/leftarmoftheforbiddenone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/7902349.jpg" width="160" /><br />
       <b>LEFT ARM OF THE FORBIDDEN ONE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2277,7 +2277,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/rightlegoftheforbiddenone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/8124921.jpg" width="160" /><br />
       <b>RIGHT LEG OF THE FORBIDDEN ONE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2288,7 +2288,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/rightarmoftheforbiddenone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70903634.jpg" width="160" /><br />
       <b>RIGHT ARM OF THE FORBIDDEN ONE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2301,7 +2301,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/petitmoth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/58192742.jpg" width="160" /><br />
       <b>PETIT MOTH</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2312,7 +2312,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkmagician.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/46986414.jpg" width="160" /><br />
       <b>DARK MAGICIAN</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2323,7 +2323,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blueeyeswhitedragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/89631139.jpg" width="160" /><br />
       <b>BLUE-EYES WHITE DRAGON</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2336,7 +2336,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mysticalelf.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15025844.jpg" width="160" /><br />
       <b>MYSTICAL ELF</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2347,7 +2347,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flamemanipulator.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/34460851.jpg" width="160" /><br />
       <b>FLAME MANIPULATOR</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2358,7 +2358,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kojikocy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1184620.jpg" width="160" /><br />
       <b>KOJIKOCY</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2371,7 +2371,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mammothgraveyard.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40374923.jpg" width="160" /><br />
       <b>MAMMOTH GRAVEYARD</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2382,7 +2382,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/labyrinthwall.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67284908.jpg" width="160" /><br />
       <b>LABYRINTH WALL</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2393,7 +2393,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/redarcherygirl.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65570596.jpg" width="160" /><br />
       <b>RED ARCHERY GIRL</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2406,7 +2406,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/armoredzombie.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/20277860.jpg" width="160" /><br />
       <b>ARMORED ZOMBIE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2417,7 +2417,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/beaverwarrior.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32452818.jpg" width="160" /><br />
       <b>BEAVER WARRIOR</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2428,7 +2428,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/redeyesbdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/74677422.jpg" width="160" /><br />
       <b>RED-EYES B. DRAGON</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2441,7 +2441,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skullservant.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32274490.jpg" width="160" /><br />
       <b>SKULL SERVANT</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2452,7 +2452,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/uraby.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1784619.jpg" width="160" /><br />
       <b>URABY</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -2471,7 +2471,7 @@ Source:          b1.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hirosshadowscout.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81863068.jpg" width="160" /><br />
       <b>HIRO'S SHADOW SCOUT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2482,7 +2482,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ameba.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95174353.jpg" width="160" /><br />
       <b>AMEBA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2493,7 +2493,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/minar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32539892.jpg" width="160" /><br />
       <b>MINAR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2506,7 +2506,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/electricsnake.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/11324436.jpg" width="160" /><br />
       <b>ELECTRIC SNAKE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2517,7 +2517,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/invaderofthethrone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3056267.jpg" width="160" /><br />
       <b>INVADER OF THE THRONE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2528,7 +2528,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/reaperofthecards.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/33066139.jpg" width="160" /><br />
       <b>REAPER OF THE CARDS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2541,7 +2541,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/morphingjar2.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/79106360.jpg" width="160" /><br />
       <b>MORPHING JAR #2</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2552,7 +2552,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskedsorcerer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/10189126.jpg" width="160" /><br />
       <b>MASKED SORCERER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2563,7 +2563,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/karateman.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/23289281.jpg" width="160" /><br />
       <b>KARATE MAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2576,7 +2576,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/parasiteparacide.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/27911549.jpg" width="160" /><br />
       <b>PARASITE PARACIDE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2587,7 +2587,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/giantrat.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/97017120.jpg" width="160" /><br />
       <b>GIANT RAT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2598,7 +2598,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/sinisterserpent.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/8131171.jpg" width="160" /><br />
       <b>SINISTER SERPENT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2611,7 +2611,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mystictomato.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/83011277.jpg" width="160" /><br />
       <b>MYSTIC TOMATO</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2622,7 +2622,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/griggle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95744531.jpg" width="160" /><br />
       <b>GRIGGLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2633,7 +2633,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mothergrizzly.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57839750.jpg" width="160" /><br />
       <b>MOTHER GRIZZLY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2646,7 +2646,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kotodama.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/19406822.jpg" width="160" /><br />
       <b>KOTODAMA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2657,7 +2657,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cyberjar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/34124316.jpg" width="160" /><br />
       <b>CYBER JAR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2668,7 +2668,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/giantgerm.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95178994.jpg" width="160" /><br />
       <b>GIANT GERM</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2681,7 +2681,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shiningangel.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95956346.jpg" width="160" /><br />
       <b>SHINING ANGEL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2692,7 +2692,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cocoonofevolution.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40240595.jpg" width="160" /><br />
       <b>COCOON OF EVOLUTION</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2703,7 +2703,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jinzo.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77585513.jpg" width="160" /><br />
       <b>JINZO</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2716,7 +2716,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jinzo7.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32809211.jpg" width="160" /><br />
       <b>JINZO #7</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2727,7 +2727,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/suijin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/98434877.jpg" width="160" /><br />
       <b>SUIJIN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2738,7 +2738,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/nimblemomonga.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/22567609.jpg" width="160" /><br />
       <b>NIMBLE MOMONGA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2751,7 +2751,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kiseitai.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/4266839.jpg" width="160" /><br />
       <b>KISEITAI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2762,7 +2762,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magicianoffaith.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31560081.jpg" width="160" /><br />
       <b>MAGICIAN OF FAITH</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2773,7 +2773,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ceremonialbell.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/20228463.jpg" width="160" /><br />
       <b>CEREMONIAL BELL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2786,7 +2786,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/senjuofthethousandhands.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/23401839.jpg" width="160" /><br />
       <b>SENJU OF THE THOUSAND HANDS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2797,7 +2797,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/sonicbird.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57617178.jpg" width="160" /><br />
       <b>SONIC BIRD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2808,7 +2808,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bigeye.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16768387.jpg" width="160" /><br />
       <b>BIG EYE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2821,7 +2821,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toonsummonedskull.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/91842653.jpg" width="160" /><br />
       <b>TOON SUMMONED SKULL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2832,7 +2832,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mangaryuran.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38369349.jpg" width="160" /><br />
       <b>MANGA RYU-RAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2843,7 +2843,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toonmermaid.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65458948.jpg" width="160" /><br />
       <b>TOON MERMAID</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2856,7 +2856,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flyingkamakiri1.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/84834865.jpg" width="160" /><br />
       <b>FLYING KAMAKIRI #1</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2867,7 +2867,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/harpieladysisters.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/12206212.jpg" width="160" /><br />
       <b>HARPIE LADY SISTERS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2878,7 +2878,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/busterblader.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78193831.jpg" width="160" /><br />
       <b>BUSTER BLADER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2891,7 +2891,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hanehane.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/7089711.jpg" width="160" /><br />
       <b>HANE-HANE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2902,7 +2902,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/banisherofthelight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61528025.jpg" width="160" /><br />
       <b>BANISHER OF THE LIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2913,7 +2913,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maneaterbug.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/54652250.jpg" width="160" /><br />
       <b>MAN-EATER BUG</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2926,7 +2926,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flashassailant.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/96890582.jpg" width="160" /><br />
       <b>FLASH ASSAILANT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2937,7 +2937,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kazejin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/62340868.jpg" width="160" /><br />
       <b>KAZEJIN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2948,7 +2948,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blueeyestoondragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53183600.jpg" width="160" /><br />
       <b>BLUE-EYES TOON DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2961,7 +2961,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/armedninja.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/9076207.jpg" width="160" /><br />
       <b>ARMED NINJA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2972,7 +2972,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/penguinknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/36039163.jpg" width="160" /><br />
       <b>PENGUIN KNIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2983,7 +2983,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/whitemagicalhat.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15150365.jpg" width="160" /><br />
       <b>WHITE MAGICAL HAT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -2996,7 +2996,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mahavailo.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93013676.jpg" width="160" /><br />
       <b>MAHA VAILO</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -3007,7 +3007,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mysticlamp.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/98049915.jpg" width="160" /><br />
       <b>MYSTIC LAMP</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -3018,7 +3018,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blastjuggler.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70138455.jpg" width="160" /><br />
       <b>BLAST JUGGLER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -3031,7 +3031,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofdarkness.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/28933734.jpg" width="160" /><br />
       <b>MASK OF DARKNESS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -3042,7 +3042,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ufoturtle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/60806437.jpg" width="160" /><br />
       <b>UFO TURTLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -3053,7 +3053,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/larvaemoth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/87756343.jpg" width="160" /><br />
       <b>LARVAE MOTH</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -3066,7 +3066,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/sangaofthethunder.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/25955164.jpg" width="160" /><br />
       <b>SANGA OF THE THUNDER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -3086,7 +3086,7 @@ Source:          b1.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bskulldragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/11901678.jpg" width="160" /><br />
       <b>B. SKULL DRAGON</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -3097,7 +3097,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flameswordsman.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45231177.jpg" width="160" /><br />
       <b>FLAME SWORDSMAN</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -3108,7 +3108,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gaiathedragonchampion.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66889139.jpg" width="160" /><br />
       <b>GAIA THE DRAGON CHAMPION</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -3126,7 +3126,7 @@ Source:          b1.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/relinquished.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64631466.jpg" width="160" /><br />
       <b>RELINQUISHED</b><br />
       <code>Ritual Monster</code><br />
       <small>
@@ -3146,7 +3146,7 @@ Source:          b1.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/malevolentnuzzler.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/99597615.jpg" width="160" /><br />
       <b>MALEVOLENT NUZZLER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3157,7 +3157,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theshallowgrave.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/43434803.jpg" width="160" /><br />
       <b>THE SHALLOW GRAVE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3168,7 +3168,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/delinquentduo.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/44763025.jpg" width="160" /><br />
       <b>DELINQUENT DUO</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3181,7 +3181,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hornoftheunicorn.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64047146.jpg" width="160" /><br />
       <b>HORN OF THE UNICORN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3192,7 +3192,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/umiiruka.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/82999629.jpg" width="160" /><br />
       <b>UMIIRUKA</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3203,7 +3203,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tailorofthefickle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/43641473.jpg" width="160" /><br />
       <b>TAILOR OF THE FICKLE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3216,7 +3216,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/umi.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/22702055.jpg" width="160" /><br />
       <b>UMI</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3227,7 +3227,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/confiscation.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17375316.jpg" width="160" /><br />
       <b>CONFISCATION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3238,7 +3238,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gaiapower.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56594520.jpg" width="160" /><br />
       <b>GAIA POWER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3251,7 +3251,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/megamorph.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/22046459.jpg" width="160" /><br />
       <b>MEGAMORPH</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3262,7 +3262,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/painfulchoice.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/74191942.jpg" width="160" /><br />
       <b>PAINFUL CHOICE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3273,7 +3273,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theforcefulsentry.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42829885.jpg" width="160" /><br />
       <b>THE FORCEFUL SENTRY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3286,7 +3286,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/snatchsteal.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45986603.jpg" width="160" /><br />
       <b>SNATCH STEAL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3297,7 +3297,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/potofgreed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55144522.jpg" width="160" /><br />
       <b>POT OF GREED</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3308,7 +3308,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/changeofheart.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/4031928.jpg" width="160" /><br />
       <b>CHANGE OF HEART</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3321,7 +3321,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mysticalspacetyphoon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5318639.jpg" width="160" /><br />
       <b>MYSTICAL SPACE TYPHOON</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3332,7 +3332,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/finaldestiny.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/18591904.jpg" width="160" /><br />
       <b>FINAL DESTINY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3343,7 +3343,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/raigeki.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/12580477.jpg" width="160" /><br />
       <b>RAIGEKI</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3356,7 +3356,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/monsterreborn.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/83764718.jpg" width="160" /><br />
       <b>MONSTER REBORN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3367,7 +3367,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tributetothedoomed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/79759861.jpg" width="160" /><br />
       <b>TRIBUTE TO THE DOOMED</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3378,7 +3378,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/luminousspark.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81777047.jpg" width="160" /><br />
       <b>LUMINOUS SPARK</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3391,7 +3391,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/stopdefense.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/63102017.jpg" width="160" /><br />
       <b>STOP DEFENSE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3402,7 +3402,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/eternalrest.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95051344.jpg" width="160" /><br />
       <b>ETERNAL REST</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3413,7 +3413,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fissure.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66788016.jpg" width="160" /><br />
       <b>FISSURE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3426,7 +3426,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/chorusofsanctuary.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81380218.jpg" width="160" /><br />
       <b>CHORUS OF SANCTUARY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3437,7 +3437,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mysticplasmazone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/18161786.jpg" width="160" /><br />
       <b>MYSTIC PLASMA ZONE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3448,7 +3448,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thereliableguardian.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16430187.jpg" width="160" /><br />
       <b>THE RELIABLE GUARDIAN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3461,7 +3461,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/soulrelease.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5758500.jpg" width="160" /><br />
       <b>SOUL RELEASE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3472,7 +3472,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toll.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/82003859.jpg" width="160" /><br />
       <b>TOLL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3483,7 +3483,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/axeofdespair.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40619825.jpg" width="160" /><br />
       <b>AXE OF DESPAIR</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3496,7 +3496,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/risingaircurrent.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45778932.jpg" width="160" /><br />
       <b>RISING AIR CURRENT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3507,7 +3507,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toonworld.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15259703.jpg" width="160" /><br />
       <b>TOON WORLD</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3518,7 +3518,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/rushrecklessly.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70046172.jpg" width="160" /><br />
       <b>RUSH RECKLESSLY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3531,7 +3531,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/upstartgoblin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70368879.jpg" width="160" /><br />
       <b>UPSTART GOBLIN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3546,14 +3546,14 @@ Source:          b1.html
       <b>MOLTEN DESTRUCION</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: MRL098.bmp</code><br />
+        <code>YGO1 ID:   0691:[1127]</code><br />
+        <code>YGO2 File: 4934.png</code><br />
+        <code>YGO2 ID:   0691:[4934]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gravekeepersservant.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16762927.jpg" width="160" /><br />
       <b>GRAVEKEEPER'S SERVANT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3566,7 +3566,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/prematureburial.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70828912.jpg" width="160" /><br />
       <b>PREMATURE BURIAL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3577,7 +3577,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gianttrunade.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42703248.jpg" width="160" /><br />
       <b>GIANT TRUNADE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3588,7 +3588,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hinotama.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/46130346.jpg" width="160" /><br />
       <b>HINOTAMA</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3601,7 +3601,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swordsofrevealinglight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/72302403.jpg" width="160" /><br />
       <b>SWORDS OF REVEALING LIGHT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3612,7 +3612,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hornoflight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38552107.jpg" width="160" /><br />
       <b>HORN OF LIGHT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3623,7 +3623,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blackpendant.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65169794.jpg" width="160" /><br />
       <b>BLACK PENDANT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3636,7 +3636,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkhole.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53129443.jpg" width="160" /><br />
       <b>DARK HOLE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3647,7 +3647,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/messengerofpeace.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/44656491.jpg" width="160" /><br />
       <b>MESSENGER OF PEACE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3658,7 +3658,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/noblemanofextermination.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17449108.jpg" width="160" /><br />
       <b>NOBLEMAN OF EXTERMINATION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3671,7 +3671,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/noblemanofcrossout.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/71044499.jpg" width="160" /><br />
       <b>NOBLEMAN OF CROSSOUT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3682,7 +3682,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/chainenergy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/79323590.jpg" width="160" /><br />
       <b>CHAIN ENERGY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3693,7 +3693,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/elegantegotist.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/90219263.jpg" width="160" /><br />
       <b>ELEGANT EGOTIST</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3706,7 +3706,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/polymerization.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/24094653.jpg" width="160" /><br />
       <b>POLYMERIZATION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3717,7 +3717,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thecheerfulcoffin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41142615.jpg" width="160" /><br />
       <b>THE CHEERFUL COFFIN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3728,7 +3728,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/redmedicine.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38199696.jpg" width="160" /><br />
       <b>RED MEDICINE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -3746,7 +3746,7 @@ Source:          b1.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/imperialorder.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61740673.jpg" width="160" /><br />
       <b>IMPERIAL ORDER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3757,7 +3757,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/traphole.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/4206964.jpg" width="160" /><br />
       <b>TRAP HOLE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3768,7 +3768,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/forcedrequisition.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/74923978.jpg" width="160" /><br />
       <b>FORCED REQUISITION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3781,7 +3781,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mirrorwall.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/22359980.jpg" width="160" /><br />
       <b>MIRROR WALL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3792,7 +3792,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dusttornado.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/60082869.jpg" width="160" /><br />
       <b>DUST TORNADO</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3803,7 +3803,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theeyeoftruth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/34694160.jpg" width="160" /><br />
       <b>THE EYE OF TRUTH</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3816,7 +3816,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/respectplay.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/8951260.jpg" width="160" /><br />
       <b>RESPECT PLAY</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3827,7 +3827,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lightofintervention.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/62867251.jpg" width="160" /><br />
       <b>LIGHT OF INTERVENTION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3838,7 +3838,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/chaindestruction.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1248895.jpg" width="160" /><br />
       <b>CHAIN DESTRUCTION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3851,7 +3851,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dnasurgery.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/74701381.jpg" width="160" /><br />
       <b>DNA SURGERY</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3862,7 +3862,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ceasefire.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/36468556.jpg" width="160" /><br />
       <b>CEASEFIRE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3873,7 +3873,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fairyshandmirror.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17653779.jpg" width="160" /><br />
       <b>FAIRY'S HAND MIRROR</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3886,7 +3886,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/timeseal.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/35316708.jpg" width="160" /><br />
       <b>TIME SEAL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3897,7 +3897,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dragoncapturejar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/50045299.jpg" width="160" /><br />
       <b>DRAGON CAPTURE JAR</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3908,7 +3908,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/faketrap.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3027001.jpg" width="160" /><br />
       <b>FAKE TRAP</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3921,7 +3921,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/graverobber.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61705417.jpg" width="160" /><br />
       <b>GRAVEROBBER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3932,7 +3932,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/numinoushealer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2130625.jpg" width="160" /><br />
       <b>NUMINOUS HEALER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3943,7 +3943,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lightforcesword.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/49587034.jpg" width="160" /><br />
       <b>LIGHTFORCE SWORD</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3956,7 +3956,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/giftofthemysticalelf.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/98299011.jpg" width="160" /><br />
       <b>GIFT OF THE MYSTICAL ELF</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3967,7 +3967,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/enchantedjavelin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/96355986.jpg" width="160" /><br />
       <b>ENCHANTED JAVELIN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3978,7 +3978,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/backupsoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/36280194.jpg" width="160" /><br />
       <b>BACKUP SOLDIER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -3991,7 +3991,7 @@ Source:          b1.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magicalhats.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81210420.jpg" width="160" /><br />
       <b>MAGICAL HATS</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4002,7 +4002,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/callofthehaunted.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/97077563.jpg" width="160" /><br />
       <b>CALL OF THE HAUNTED</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4013,7 +4013,7 @@ Source:          b1.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spellbindingcircle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/18807108.jpg" width="160" /><br />
       <b>SPELLBINDING CIRCLE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4056,7 +4056,7 @@ Source:          p18.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/onitankt34.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66927994.jpg" width="160" /><br />
       <b>ONI TANK T-34</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4067,7 +4067,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/soulsoftheforgotten.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/4920010.jpg" width="160" /><br />
       <b>SOULS OF THE FORGOTTEN</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4078,7 +4078,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skullmariner.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5265750.jpg" width="160" /><br />
       <b>SKULL MARINER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4091,7 +4091,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/sciencesoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67532912.jpg" width="160" /><br />
       <b>SCIENCE SOLDIER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4102,7 +4102,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/overdrive.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2311603.jpg" width="160" /><br />
       <b>OVERDRIVE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4113,7 +4113,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/girochinkuwagata.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/84620194.jpg" width="160" /><br />
       <b>GIROCHIN KUWAGATA</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4126,7 +4126,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dokuroyaiba.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/30325729.jpg" width="160" /><br />
       <b>DOKUROYAIBA</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4137,7 +4137,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/islandturtle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/4042268.jpg" width="160" /><br />
       <b>ISLAND TURTLE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4148,7 +4148,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spikebot.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/87511987.jpg" width="160" /><br />
       <b>SPIKEBOT</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4161,7 +4161,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theallseeingwhitetiger.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32269855.jpg" width="160" /><br />
       <b>THE ALL-SEEING WHITE TIGER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4172,7 +4172,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thousandeyesidol.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/27125110.jpg" width="160" /><br />
       <b>THOUSAND-EYES IDOL</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4183,7 +4183,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkbat.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67049542.jpg" width="160" /><br />
       <b>DARK BAT</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4196,7 +4196,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gradius.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/10992251.jpg" width="160" /><br />
       <b>GRADIUS</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4207,7 +4207,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/wingweaver.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31447217.jpg" width="160" /><br />
       <b>WINGWEAVER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4226,7 +4226,7 @@ Source:          p18.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/biteshoes.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/50122883.jpg" width="160" /><br />
       <b>BITE SHOES</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4237,7 +4237,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/invitationtoadarksleep.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/52675689.jpg" width="160" /><br />
       <b>INVITATION TO A DARK SLEEP</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4248,7 +4248,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/goblinattackforce.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78658564.jpg" width="160" /><br />
       <b>GOBLIN ATTACK FORCE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4265,14 +4265,14 @@ Source:          p18.html
       <b>4-STRRED LADYBUG OF DOOM</b><br />
       <code>Effect Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: PSV088.bmp</code><br />
+        <code>YGO1 ID:   0375:[1338]</code><br />
+        <code>YGO2 File: 5139.png</code><br />
+        <code>YGO2 ID:   0375:[5139]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/deepseawarrior.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/24128274.jpg" width="160" /><br />
       <b>DEEPSEA WARRIOR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4283,7 +4283,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/drillbug.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88733579.jpg" width="160" /><br />
       <b>DRILL BUG</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4296,7 +4296,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swordhunter.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/51345461.jpg" width="160" /><br />
       <b>SWORD HUNTER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4307,7 +4307,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bubonicvermin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/6104968.jpg" width="160" /><br />
       <b>BUBONIC VERMIN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4318,7 +4318,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gearfriedtheironknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/423705.jpg" width="160" /><br />
       <b>GEARFRIED THE IRON KNIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4331,7 +4331,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bombardmentbeetle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57409948.jpg" width="160" /><br />
       <b>BOMBARDMENT BEETLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4342,7 +4342,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hayabusaknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21015833.jpg" width="160" /><br />
       <b>HAYABUSA KNIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4353,7 +4353,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/redmoonbaby.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56387350.jpg" width="160" /><br />
       <b>RED-MOON BABY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4366,7 +4366,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thefiendmegacyber.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66362965.jpg" width="160" /><br />
       <b>THE FIEND MEGACYBER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4377,7 +4377,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/madswordbeast.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/79870141.jpg" width="160" /><br />
       <b>MAD SWORD BEAST</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4396,7 +4396,7 @@ Source:          p18.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/exchange.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5556668.jpg" width="160" /><br />
       <b>EXCHANGE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4407,7 +4407,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/prohibition.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/43711255.jpg" width="160" /><br />
       <b>PROHIBITION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4418,7 +4418,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/groundcollapse.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/90502999.jpg" width="160" /><br />
       <b>GROUND COLLAPSE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4431,7 +4431,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/coldwave.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/60682203.jpg" width="160" /><br />
       <b>COLD WAVE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4442,7 +4442,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/insectimitation.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/96965364.jpg" width="160" /><br />
       <b>INSECT IMITATION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4453,7 +4453,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/insectbarrier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/23615409.jpg" width="160" /><br />
       <b>INSECT BARRIER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4466,7 +4466,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/rainofmercy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66719324.jpg" width="160" /><br />
       <b>RAIN OF MERCY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4477,7 +4477,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fairymeteorcrush.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/97687912.jpg" width="160" /><br />
       <b>FAIRY METEOR CRUSH</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4488,7 +4488,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/burningland.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/24294108.jpg" width="160" /><br />
       <b>BURNING LAND</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4501,7 +4501,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/monsterrecovery.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93108433.jpg" width="160" /><br />
       <b>MONSTER RECOVERY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4512,7 +4512,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/limiterremoval.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/23171610.jpg" width="160" /><br />
       <b>LIMITER REMOVAL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4523,7 +4523,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dimensionhole.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/22959079.jpg" width="160" /><br />
       <b>DIMENSIONHOLE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -4541,7 +4541,7 @@ Source:          p18.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/solemnwishes.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/35346968.jpg" width="160" /><br />
       <b>SOLEMN WISHES</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4552,7 +4552,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gamble.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37313786.jpg" width="160" /><br />
       <b>GAMBLE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4563,7 +4563,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gravitybind.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/85742772.jpg" width="160" /><br />
       <b>GRAVITY BIND</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4576,7 +4576,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/minorgoblinofficial.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1918087.jpg" width="160" /><br />
       <b>MINOR GOBLIN OFFICIAL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4587,7 +4587,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shift.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/59560625.jpg" width="160" /><br />
       <b>SHIFT</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4598,7 +4598,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skullinvitation.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/98139712.jpg" width="160" /><br />
       <b>SKULL INVITATION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4611,7 +4611,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/typezeromagiccrusher.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21237481.jpg" width="160" /><br />
       <b>TYPE ZERO MAGIC CRUSHER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4622,7 +4622,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/attackandreceive.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/63689843.jpg" width="160" /><br />
       <b>ATTACK AND RECEIVE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4633,7 +4633,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magicdrain.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/59344077.jpg" width="160" /><br />
       <b>MAGIC DRAIN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4646,7 +4646,7 @@ Source:          p18.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/michizure.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37580756.jpg" width="160" /><br />
       <b>MICHIZURE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4657,7 +4657,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/infinitedismissal.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/54109233.jpg" width="160" /><br />
       <b>INFINITE DISMISSAL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4668,7 +4668,7 @@ Source:          p18.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shadowofeyes.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/58621589.jpg" width="160" /><br />
       <b>SHADOW OF EYES</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -4711,7 +4711,7 @@ Source:          p19.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gadgetsoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/86281779.jpg" width="160" /><br />
       <b>GADGET SOLDIER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4722,7 +4722,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/grandtikielder.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/13676474.jpg" width="160" /><br />
       <b>GRAND TIKI ELDER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4733,7 +4733,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shiningabyss.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/87303357.jpg" width="160" /><br />
       <b>SHINING ABYSS</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4746,7 +4746,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/empressmantis.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/58818411.jpg" width="160" /><br />
       <b>EMPRESS MANTIS</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4757,7 +4757,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/biomage.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/58696829.jpg" width="160" /><br />
       <b>BIO-MAGE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4768,7 +4768,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/amphibianbeast.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67371383.jpg" width="160" /><br />
       <b>AMPHIBIAN BEAST</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4781,7 +4781,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/humanoidslime.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/46821314.jpg" width="160" /><br />
       <b>HUMANOID SLIME</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4792,7 +4792,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flyingfish.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31987274.jpg" width="160" /><br />
       <b>FLYING FISH</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4803,7 +4803,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/melchidthefourfacebeast.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/86569121.jpg" width="160" /><br />
       <b>MELCHID THE FOUR-FACE BEAST</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4816,7 +4816,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swordsmanoflandstar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3573512.jpg" width="160" /><br />
       <b>SWORDSMAN OF LANDSTAR</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4827,7 +4827,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/wormdrake.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/73216412.jpg" width="160" /><br />
       <b>WORM DRAKE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -4846,7 +4846,7 @@ Source:          p19.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/amazonarcher.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/91869203.jpg" width="160" /><br />
       <b>AMAZON ARCHER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4857,7 +4857,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/crimsonsentry.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/28358902.jpg" width="160" /><br />
       <b>CRIMSON SENTRY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4868,7 +4868,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swiftgaiathefierceknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16589042.jpg" width="160" /><br />
       <b>SWIFT GAIA THE FIERCE KNIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4881,7 +4881,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theforgivingmaiden.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/84080938.jpg" width="160" /><br />
       <b>THE FORGIVING MAIDEN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4892,7 +4892,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spiritofthebreeze.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53530069.jpg" width="160" /><br />
       <b>SPIRIT OF THE BREEZE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4903,7 +4903,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mariethefallenone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57579381.jpg" width="160" /><br />
       <b>MARIE THE FALLEN ONE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4916,7 +4916,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dancingfairy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/90925163.jpg" width="160" /><br />
       <b>DANCING FAIRY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4927,7 +4927,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fairyguardian.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/22419772.jpg" width="160" /><br />
       <b>FAIRY GUARDIAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4938,7 +4938,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hystericfairy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21297224.jpg" width="160" /><br />
       <b>HYSTERIC FAIRY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4951,7 +4951,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fireprincess.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64752646.jpg" width="160" /><br />
       <b>FIRE PRINCESS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4962,7 +4962,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/firesorcerer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/27132350.jpg" width="160" /><br />
       <b>FIRE SORCERER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4973,7 +4973,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/curemermaid.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/85802526.jpg" width="160" /><br />
       <b>CURE MERMAID</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4986,7 +4986,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ladyassailantofflames.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/90147755.jpg" width="160" /><br />
       <b>LADY ASSAILANT OF FLAMES</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -4997,7 +4997,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/obnoxiouscelticguard.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/52077741.jpg" width="160" /><br />
       <b>OBNOXIOUS CELTIC GUARD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5008,7 +5008,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theunfriendlyamazon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65475294.jpg" width="160" /><br />
       <b>THE UNFRIENDLY AMAZON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5021,7 +5021,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/nuviathewicked.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/12953226.jpg" width="160" /><br />
       <b>NUVIA THE WICKED</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5032,7 +5032,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/revivaljam.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31709826.jpg" width="160" /><br />
       <b>REVIVAL JAM</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5043,7 +5043,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ladypanther.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38480590.jpg" width="160" /><br />
       <b>LADY PANTHER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5060,10 +5060,10 @@ Source:          p19.html
       <b>ROCKET WARRIR</b><br />
       <code>Effect Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: zzz013.bmp</code><br />
+        <code>YGO1 ID:   1093:[1231]</code><br />
+        <code>YGO2 File: 5067.png</code><br />
+        <code>YGO2 ID:   1093:[5067]</code>
       </small>
     </td>
     <td></td>
@@ -5076,7 +5076,7 @@ Source:          p19.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/stjoan.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21175632.jpg" width="160" /><br />
       <b>ST. JOAN</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -5087,7 +5087,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/humanoidwormdrake.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5600127.jpg" width="160" /><br />
       <b>HUMANOID WORM DRAKE</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -5106,7 +5106,7 @@ Source:          p19.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lightningblade.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55226821.jpg" width="160" /><br />
       <b>LIGHTNING BLADE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5117,7 +5117,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/curseofthemaskedbeast.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94377247.jpg" width="160" /><br />
       <b>CURSE OF THE MASKED BEAST</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5128,7 +5128,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofbrutality.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/82432018.jpg" width="160" /><br />
       <b>MASK OF BRUTALITY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5141,7 +5141,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/scrollofbewitchment.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/10352095.jpg" width="160" /><br />
       <b>SCROLL OF BEWITCHMENT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5152,7 +5152,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/returnofthedoomed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/19827717.jpg" width="160" /><br />
       <b>RETURN OF THE DOOMED</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5163,7 +5163,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/offeringstothedoomed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/19230407.jpg" width="160" /><br />
       <b>OFFERINGS TO THE DOOMED</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5176,7 +5176,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskoftheaccursed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56948373.jpg" width="160" /><br />
       <b>MASK OF THE ACCURSED</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5187,7 +5187,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jambreedingmachine.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21770260.jpg" width="160" /><br />
       <b>JAM BREEDING MACHINE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5198,7 +5198,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cardofsafereturn.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57953380.jpg" width="160" /><br />
       <b>CARD OF SAFE RETURN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5211,7 +5211,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/unitedwestand.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56747793.jpg" width="160" /><br />
       <b>UNITED WE STAND</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5222,7 +5222,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magepower.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/83746708.jpg" width="160" /><br />
       <b>MAGE POWER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5233,7 +5233,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofdispel.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/20765952.jpg" width="160" /><br />
       <b>MASK OF DISPEL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5246,7 +5246,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/infinitecards.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94163677.jpg" width="160" /><br />
       <b>INFINITE CARDS</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5266,7 +5266,7 @@ Source:          p19.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofrestrict.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/29549364.jpg" width="160" /><br />
       <b>MASK OF RESTRICT</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5277,7 +5277,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/torrentialtribute.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53582587.jpg" width="160" /><br />
       <b>TORRENTIAL TRIBUTE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5288,7 +5288,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jarofgreed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/83968380.jpg" width="160" /><br />
       <b>JAR OF GREED</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5301,7 +5301,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofweakness.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57882509.jpg" width="160" /><br />
       <b>MASK OF WEAKNESS</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5312,7 +5312,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jamdefender.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21558682.jpg" width="160" /><br />
       <b>JAM DEFENDER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5323,7 +5323,7 @@ Source:          p19.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tornadowall.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/18605135.jpg" width="160" /><br />
       <b>TORNADO WALL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5336,7 +5336,7 @@ Source:          p19.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fairybox.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21598948.jpg" width="160" /><br />
       <b>FAIRY BOX</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5401,7 +5401,7 @@ Source:          p20.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/earthboundspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67105242.jpg" width="160" /><br />
       <b>EARTHBOUND SPIRIT</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -5412,7 +5412,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theportraitssecret.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32541773.jpg" width="160" /><br />
       <b>THE PORTRAIT'S SECRET</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -5423,7 +5423,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lightningconger.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/27671321.jpg" width="160" /><br />
       <b>LIGHTNING CONGER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -5436,7 +5436,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/headlessknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5434080.jpg" width="160" /><br />
       <b>HEADLESS KNIGHT</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -5447,7 +5447,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theearlofdemise.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66989694.jpg" width="160" /><br />
       <b>THE EARL OF DEMISE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -5458,7 +5458,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spherouslady.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/52121290.jpg" width="160" /><br />
       <b>SPHEROUS LADY</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -5471,7 +5471,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/flamedancer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/12883044.jpg" width="160" /><br />
       <b>FLAME DANCER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -5482,7 +5482,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/boneheimer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/98456117.jpg" width="160" /><br />
       <b>BONEHEIMER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -5493,7 +5493,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thegrossghostoffleddreams.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/68049471.jpg" width="160" /><br />
       <b>THE GROSS GHOST OF FLED DREAMS</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -5511,7 +5511,7 @@ Source:          p20.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/therockspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76305638.jpg" width="160" /><br />
       <b>THE ROCK SPIRIT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5522,7 +5522,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/garudathewindspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/12800777.jpg" width="160" /><br />
       <b>GARUDA THE WIND SPIRIT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5533,7 +5533,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dreamsprite.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/8687195.jpg" width="160" /><br />
       <b>DREAMSPRITE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5546,7 +5546,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/summonerofillusions.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/14644902.jpg" width="160" /><br />
       <b>SUMMONER OF ILLUSIONS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5557,7 +5557,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gilasaurus.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45894482.jpg" width="160" /><br />
       <b>GILASAURUS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5568,7 +5568,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jowgenthespiritualist.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41855169.jpg" width="160" /><br />
       <b>JOWGEN THE SPIRITUALIST</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5581,7 +5581,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/zombyrathedark.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88472456.jpg" width="160" /><br />
       <b>ZOMBYRA THE DARK</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5592,7 +5592,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bazoothesouleater.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40133511.jpg" width="160" /><br />
       <b>BAZOO THE SOUL-EATER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5603,7 +5603,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tornadobird.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/71283180.jpg" width="160" /><br />
       <b>TORNADO BIRD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5616,7 +5616,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/supply.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/44072894.jpg" width="160" /><br />
       <b>SUPPLY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5627,7 +5627,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/soulofpurityandlight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77527210.jpg" width="160" /><br />
       <b>SOUL OF PURITY AND LIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5638,7 +5638,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spiritofflames.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/13522325.jpg" width="160" /><br />
       <b>SPIRIT OF FLAMES</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5651,7 +5651,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maryokutai.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/71466592.jpg" width="160" /><br />
       <b>MARYOKUTAI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5662,7 +5662,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/aquaspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40916023.jpg" width="160" /><br />
       <b>AQUA SPIRIT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5673,7 +5673,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kycootheghostdestroyer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88240808.jpg" width="160" /><br />
       <b>KYCOO THE GHOST DESTROYER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -5691,7 +5691,7 @@ Source:          p20.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thelastwarriorfromanotherplanet.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/86099788.jpg" width="160" /><br />
       <b>THE LAST WARRIOR FROM ANOTHER PLANET</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -5711,7 +5711,7 @@ Source:          p20.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/nightmaressteelcage.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/58775978.jpg" width="160" /><br />
       <b>NIGHTMARE'S STEELCAGE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5722,7 +5722,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thedarkdoor.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/30606547.jpg" width="160" /><br />
       <b>THE DARK DOOR</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5733,7 +5733,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ekibyodrakmord.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/69954399.jpg" width="160" /><br />
       <b>EKIBYO DRAKMORD</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5746,7 +5746,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/chosenone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21888494.jpg" width="160" /><br />
       <b>CHOSEN ONE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5757,7 +5757,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/baitdoll.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/7165085.jpg" width="160" /><br />
       <b>BAIT DOLL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5768,7 +5768,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/vengefulbogspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95220856.jpg" width="160" /><br />
       <b>VENGEFUL BOG SPIRIT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5781,7 +5781,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/miracledig.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/6343408.jpg" width="160" /><br />
       <b>MIRACLE DIG</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5792,7 +5792,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cyclonlaser.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5494820.jpg" width="160" /><br />
       <b>CYCLON LASER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5807,10 +5807,10 @@ Source:          p20.html
       <b>SPIRIT MASSAGE "I"</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON089.bmp</code><br />
+        <code>YGO1 ID:   0371:[1541]</code><br />
+        <code>YGO2 File: 5271.png</code><br />
+        <code>YGO2 ID:   0371:[5271]</code>
       </small>
     </td>
   </tr>
@@ -5820,10 +5820,10 @@ Source:          p20.html
       <b>SPIRIT MASSAGE "L"</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON092.bmp</code><br />
+        <code>YGO1 ID:   0372:[1544]</code><br />
+        <code>YGO2 File: 5274.png</code><br />
+        <code>YGO2 ID:   0372:[5274]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
@@ -5831,10 +5831,10 @@ Source:          p20.html
       <b>SPIRIT MASSAGE "N"</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON090.bmp</code><br />
+        <code>YGO1 ID:   0373:[1542]</code><br />
+        <code>YGO2 File: 5272.png</code><br />
+        <code>YGO2 ID:   0373:[5272]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
@@ -5842,16 +5842,16 @@ Source:          p20.html
       <b>SPIRIT MASSAGE "A"</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON091.bmp</code><br />
+        <code>YGO1 ID:   0374:[1543]</code><br />
+        <code>YGO2 File: 5273.png</code><br />
+        <code>YGO2 ID:   0374:[5273]</code>
       </small>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dragonicattack.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32437102.jpg" width="160" /><br />
       <b>DRAGONIC ATTACK</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5862,7 +5862,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fusiongate.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/33550694.jpg" width="160" /><br />
       <b>FUSION GATE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5873,7 +5873,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spiritualism.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15866454.jpg" width="160" /><br />
       <b>SPIRITUALISM</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5886,7 +5886,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/defusion.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95286165.jpg" width="160" /><br />
       <b>DE-FUSION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -5901,10 +5901,10 @@ Source:          p20.html
       <b>SPRIRIT ELIMINATION</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON102.bmp</code><br />
+        <code>YGO1 ID:   1072:[1551]</code><br />
+        <code>YGO2 File: 5280.png</code><br />
+        <code>YGO2 ID:   1072:[5280]</code>
       </small>
     </td>
     <td></td>
@@ -5916,7 +5916,7 @@ Source:          p20.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/royalcommand.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/33950246.jpg" width="160" /><br />
       <b>ROYAL COMMAND</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5927,7 +5927,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/destructionpunch.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5616412.jpg" width="160" /><br />
       <b>DESTRUCTION PUNCH</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5938,7 +5938,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dealofphantom.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/69122763.jpg" width="160" /><br />
       <b>DEAL OF PHANTOM</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5951,7 +5951,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skulllair.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/6733059.jpg" width="160" /><br />
       <b>SKULL LAIR</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5962,7 +5962,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/collectedpower.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/7565547.jpg" width="160" /><br />
       <b>COLLECTED POWER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5977,16 +5977,16 @@ Source:          p20.html
       <b>DARK SPIRT OF THE SILENT</b><br />
       <code>Trap Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON079.bmp</code><br />
+        <code>YGO1 ID:   0561:[1529]</code><br />
+        <code>YGO2 File: 5227.png</code><br />
+        <code>YGO2 ID:   0561:[5227]</code>
       </small>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/graverobbersretribution.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/33737664.jpg" width="160" /><br />
       <b>GRAVEROBBER'S RETRIBUTION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -5997,7 +5997,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theemperorsholiday.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/68400115.jpg" width="160" /><br />
       <b>THE EMPEROR'S HOLIDAY</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6008,7 +6008,7 @@ Source:          p20.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/riryokufield.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70344351.jpg" width="160" /><br />
       <b>RIRYOKU FIELD</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6021,7 +6021,7 @@ Source:          p20.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blinddestruction.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32015116.jpg" width="160" /><br />
       <b>BLIND DESTRUCTION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6066,7 +6066,7 @@ Source:          p21.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lusterdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/11091375.jpg" width="160" /><br />
       <b>LUSTER DRAGON</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -6077,7 +6077,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/warriordaigrepher.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75953262.jpg" width="160" /><br />
       <b>WARRIOR DAI GREPHER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -6088,7 +6088,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thedragondwellinginthecave.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93346024.jpg" width="160" /><br />
       <b>THE DRAGON DWELLING IN THE CAVE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -6101,7 +6101,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lizardsoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/20831168.jpg" width="160" /><br />
       <b>LIZARD SOLDIER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -6112,7 +6112,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/opticlops.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/14531242.jpg" width="160" /><br />
       <b>OPTICLOPS</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -6131,7 +6131,7 @@ Source:          p21.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/troopdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55013285.jpg" width="160" /><br />
       <b>TROOP DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6142,7 +6142,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ryukishinclown.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42647539.jpg" width="160" /><br />
       <b>RYU-KISHIN CLOWN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6153,7 +6153,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maraudingcaptain.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2460565.jpg" width="160" /><br />
       <b>MARAUDING CAPTAIN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6166,7 +6166,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cavedragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93220472.jpg" width="160" /><br />
       <b>CAVE DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6177,7 +6177,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/graywing.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/29618570.jpg" width="160" /><br />
       <b>GRAY WING</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6188,7 +6188,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/freedthematchlessgeneral.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/49681811.jpg" width="160" /><br />
       <b>FREED THE MATCHLESS GENERAL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6201,7 +6201,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skullknight2.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15653824.jpg" width="160" /><br />
       <b>SKULL KNIGHT #2</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6212,7 +6212,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/speardragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31553716.jpg" width="160" /><br />
       <b>SPEAR DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6223,7 +6223,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spiritryu.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67957315.jpg" width="160" /><br />
       <b>SPIRIT RYU</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6236,7 +6236,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mysteriousguard.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1347977.jpg" width="160" /><br />
       <b>MYSTERIOUS GUARD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6247,7 +6247,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tyrantdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94568601.jpg" width="160" /><br />
       <b>TYRANT DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6258,7 +6258,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/twinheadedwolf.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88132637.jpg" width="160" /><br />
       <b>TWIN-HEADED WOLF</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6271,7 +6271,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shadowtamer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37620434.jpg" width="160" /><br />
       <b>SHADOW TAMER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6282,7 +6282,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dragonmanipulator.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/63018132.jpg" width="160" /><br />
       <b>DRAGON MANIPULATOR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6293,7 +6293,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thehunterwith7weapons.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1525329.jpg" width="160" /><br />
       <b>THE HUNTER WITH 7 WEAPONS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6306,7 +6306,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/exiledforce.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/74131780.jpg" width="160" /><br />
       <b>EXILED FORCE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6317,7 +6317,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/slatewarrior.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78636495.jpg" width="160" /><br />
       <b>SLATE WARRIOR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6328,7 +6328,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/wingedminion.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/89258225.jpg" width="160" /><br />
       <b>WINGED MINION</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6341,7 +6341,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bigshieldgardna.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65240384.jpg" width="160" /><br />
       <b>BIG SHIELD GARDNA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6352,7 +6352,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/possesseddarksoul.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/52860176.jpg" width="160" /><br />
       <b>POSSESSED DARK SOUL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6363,7 +6363,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/frontierwiseman.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38742075.jpg" width="160" /><br />
       <b>FRONTIER WISEMAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6376,7 +6376,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fairykingtruesdale.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45425051.jpg" width="160" /><br />
       <b>FAIRY KING TRUESDALE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6387,7 +6387,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lesserfiend.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16475472.jpg" width="160" /><br />
       <b>LESSER FIEND</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6406,7 +6406,7 @@ Source:          p21.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fiendskulldragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66235877.jpg" width="160" /><br />
       <b>FIEND SKULL DRAGON</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -6417,7 +6417,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ryusenshi.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/49868263.jpg" width="160" /><br />
       <b>RYU SENSHI</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -6436,7 +6436,7 @@ Source:          p21.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dragonsgunfire.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55991637.jpg" width="160" /><br />
       <b>DRAGON'S GUNFIRE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6447,7 +6447,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/awingbeatofgiantdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/28596933.jpg" width="160" /><br />
       <b>A WINGBEAT OF GIANT DRAGON</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6458,7 +6458,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/stampingdestruction.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81385346.jpg" width="160" /><br />
       <b>STAMPING DESTRUCTION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6471,7 +6471,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thewarriorreturningalive.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95281259.jpg" width="160" /><br />
       <b>THE WARRIOR RETURNING ALIVE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6482,7 +6482,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/reinforcementofthearmy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32807846.jpg" width="160" /><br />
       <b>REINFORCEMENT OF THE ARMY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6493,7 +6493,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/doublesnare.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3682106.jpg" width="160" /><br />
       <b>DOUBLE SNARE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6506,7 +6506,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/superrejuvenation.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/27770341.jpg" width="160" /><br />
       <b>SUPER REJUVENATION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6517,7 +6517,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/arrayofrevealinglight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/69296555.jpg" width="160" /><br />
       <b>ARRAY OF REVEALING LIGHT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6528,7 +6528,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/emergencyprovisions.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53046408.jpg" width="160" /><br />
       <b>EMERGENCY PROVISIONS</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6541,7 +6541,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thepuppetmagicofdarkruler.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40703393.jpg" width="160" /><br />
       <b>THE PUPPET MAGIC OF DARK RULER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6552,7 +6552,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theaforces.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/403847.jpg" width="160" /><br />
       <b>THE A. FORCES</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -6571,7 +6571,7 @@ Source:          p21.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skulldice.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/126218.jpg" width="160" /><br />
       <b>SKULL DICE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6582,7 +6582,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/readyforintercepting.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31785398.jpg" width="160" /><br />
       <b>READY FOR INTERCEPTING</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6593,7 +6593,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lifeabsorbingmachine.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/14318794.jpg" width="160" /><br />
       <b>LIFE ABSORBING MACHINE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6606,7 +6606,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/souldemolition.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76297408.jpg" width="160" /><br />
       <b>SOUL DEMOLITION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6617,7 +6617,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fatalabacus.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77910045.jpg" width="160" /><br />
       <b>FATAL ABACUS</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6628,7 +6628,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thedragonsbead.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/92408984.jpg" width="160" /><br />
       <b>THE DRAGON'S BEAD</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6641,7 +6641,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/burstbreath.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/80163754.jpg" width="160" /><br />
       <b>BURST BREATH</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6652,7 +6652,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/barkofdarkruler.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41925941.jpg" width="160" /><br />
       <b>BARK OF DARK RULER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6663,7 +6663,7 @@ Source:          p21.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/afeintplan.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/68170903.jpg" width="160" /><br />
       <b>A FEINT PLAN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6676,7 +6676,7 @@ Source:          p21.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dragonsrage.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/54178050.jpg" width="160" /><br />
       <b>DRAGON'S RAGE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -6721,7 +6721,7 @@ Source:          p22.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/wolfaxwielder.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56369281.jpg" width="160" /><br />
       <b>WOLF AXWIELDER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -6732,7 +6732,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theillusorygentleman.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/83764996.jpg" width="160" /><br />
       <b>THE ILLUSORY GENTLEMAN</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -6743,7 +6743,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/roboyarou.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38916461.jpg" width="160" /><br />
       <b>ROBOYAROU</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -6756,7 +6756,7 @@ Source:          p22.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/robolady.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/92421852.jpg" width="160" /><br />
       <b>ROBOLADY</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -6776,7 +6776,7 @@ Source:          p22.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/asurapriest.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2134346.jpg" width="160" /><br />
       <b>ASURA PRIEST</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6787,7 +6787,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/exarionuniverse.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/63749102.jpg" width="160" /><br />
       <b>EXARION UNIVERSE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6798,7 +6798,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/inabawhiterabbit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77084837.jpg" width="160" /><br />
       <b>INABA WHITE RABBIT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6815,14 +6815,14 @@ Source:          p22.html
       <b>AIRKINGHT PARSHATH</b><br />
       <code>Effect Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5023.bmp</code><br />
+        <code>YGO1 ID:   1205:[1889]</code><br />
+        <code>YGO2 File: 5023.png</code><br />
+        <code>YGO2 ID:   1205:[5023]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/injectionfairylily.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/79575620.jpg" width="160" /><br />
       <b>INJECTION FAIRY LILY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6833,7 +6833,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/otohime.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/39751093.jpg" width="160" /><br />
       <b>OTOHIME</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6850,14 +6850,14 @@ Source:          p22.html
       <b>GRADIUS'S OPTION</b><br />
       <code>Effect Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5372.bmp</code><br />
+        <code>YGO1 ID:   1267:[1975]</code><br />
+        <code>YGO2 File: 5372.png</code><br />
+        <code>YGO2 ID:   1267:[5372]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/greatlongnose.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2356994.jpg" width="160" /><br />
       <b>GREAT LONG NOSE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6868,7 +6868,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/susasoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40473581.jpg" width="160" /><br />
       <b>SUSA SOLDIER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6881,7 +6881,7 @@ Source:          p22.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/luminoussoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57482479.jpg" width="160" /><br />
       <b>LUMINOUS SOLDIER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6892,7 +6892,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/twinheadedbehemoth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/43586926.jpg" width="160" /><br />
       <b>TWIN-HEADED BEHEMOTH</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6903,7 +6903,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/serpentineprincess.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/71829750.jpg" width="160" /><br />
       <b>SERPENTINE PRINCESS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6916,7 +6916,7 @@ Source:          p22.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/patricianofdarkness.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/19153634.jpg" width="160" /><br />
       <b>PATRICIAN OF DARKNESS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6927,7 +6927,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hinokagutsuchi.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75745607.jpg" width="160" /><br />
       <b>HINO-KAGU-TSUCHI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6938,7 +6938,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fiberjar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78706415.jpg" width="160" /><br />
       <b>FIBER JAR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6951,7 +6951,7 @@ Source:          p22.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fushinotori.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38538445.jpg" width="160" /><br />
       <b>FUSHI NO TORI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6966,14 +6966,14 @@ Source:          p22.html
       <b>MAHARAGI</b><br />
       <code>Effect Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5373.bmp</code><br />
+        <code>YGO1 ID:   1268:[1976]</code><br />
+        <code>YGO2 File: 5373.png</code><br />
+        <code>YGO2 ID:   1268:[5373]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/yatagarasu.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3078576.jpg" width="160" /><br />
       <b>YATA-GARASU</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6986,7 +6986,7 @@ Source:          p22.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/yamatadragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76862289.jpg" width="160" /><br />
       <b>YAMATA DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -6997,7 +6997,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thundernyannyan.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70797118.jpg" width="160" /><br />
       <b>THUNDER NYAN NYAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7008,7 +7008,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/woodlandsprite.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/6979239.jpg" width="160" /><br />
       <b>WOODLAND SPRITE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7026,7 +7026,7 @@ Source:          p22.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/superroboyarou.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1412158.jpg" width="160" /><br />
       <b>SUPER ROBOYAROU</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -7037,7 +7037,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/superrobolady.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75923050.jpg" width="160" /><br />
       <b>SUPER ROBOLADY</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -7056,7 +7056,7 @@ Source:          p22.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/springofrebirth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94425169.jpg" width="160" /><br />
       <b>SPRING OF REBIRTH</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7067,7 +7067,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/creatureswap.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31036355.jpg" width="160" /><br />
       <b>CREATURE SWAP</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7078,7 +7078,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/afterthestruggle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/25345186.jpg" width="160" /><br />
       <b>AFTER THE STRUGGLE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7091,7 +7091,7 @@ Source:          p22.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/secondcointoss.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/36562627.jpg" width="160" /><br />
       <b>SECOND COIN TOSS</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7102,7 +7102,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/alegendaryocean.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/295517.jpg" width="160" /><br />
       <b>A LEGENDARY OCEAN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7113,7 +7113,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/convulsionofnature.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/62966332.jpg" width="160" /><br />
       <b>CONVULSION OF NATURE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7130,10 +7130,10 @@ Source:          p22.html
       <b>THE SECRET OF THE BUNDIT</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5393.bmp</code><br />
+        <code>YGO1 ID:   1288:[1996]</code><br />
+        <code>YGO2 File: 5393.png</code><br />
+        <code>YGO2 ID:   1288:[5393]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
@@ -7141,14 +7141,14 @@ Source:          p22.html
       <b>SMOKE GERNADE OF THE THIEF</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5389.bmp</code><br />
+        <code>YGO1 ID:   1284:[1992]</code><br />
+        <code>YGO2 File: 5389.png</code><br />
+        <code>YGO2 ID:   1284:[5389]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fengshengmirror.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37406863.jpg" width="160" /><br />
       <b>FENGSHENG MIRROR</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7161,7 +7161,7 @@ Source:          p22.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magicreflector.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61844784.jpg" width="160" /><br />
       <b>MAGIC REFLECTOR</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7172,7 +7172,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/heartofclearwater.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64801562.jpg" width="160" /><br />
       <b>HEART OF CLEAR WATER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7183,7 +7183,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fusionswordmurasameblade.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37684215.jpg" width="160" /><br />
       <b>FUSION SWORD MURASAME BLADE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7200,10 +7200,10 @@ Source:          p22.html
       <b>SPIRITUAL ENERGY SETTILE MACHINE</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5390.bmp</code><br />
+        <code>YGO1 ID:   1285:[1993]</code><br />
+        <code>YGO2 File: 5390.png</code><br />
+        <code>YGO2 ID:   1285:[5390]</code>
       </small>
     </td>
     <td></td>
@@ -7216,7 +7216,7 @@ Source:          p22.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/royaloppression.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93016201.jpg" width="160" /><br />
       <b>ROYAL OPPRESSION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7227,7 +7227,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blastwithchain.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/98239899.jpg" width="160" /><br />
       <b>BLAST WITH CHAIN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7238,7 +7238,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/badreactiontosimochi.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40633297.jpg" width="160" /><br />
       <b>BAD REACTION TO SIMOCHI</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7251,7 +7251,7 @@ Source:          p22.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spiritsinvitation.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/92394653.jpg" width="160" /><br />
       <b>SPIRIT'S INVITATION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7262,7 +7262,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/nutrientz.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/29389368.jpg" width="160" /><br />
       <b>NUTRIENT Z</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7277,16 +7277,16 @@ Source:          p22.html
       <b>FIEND CIMEDIAN</b><br />
       <code>Trap Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5405.bmp</code><br />
+        <code>YGO1 ID:   1300:[2008]</code><br />
+        <code>YGO2 File: 5405.png</code><br />
+        <code>YGO2 ID:   1300:[5405]</code>
       </small>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bottomlesstraphole.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/29401950.jpg" width="160" /><br />
       <b>BOTTOMLESS TRAP HOLE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7297,7 +7297,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dropoff.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55773067.jpg" width="160" /><br />
       <b>DROP OFF</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7308,7 +7308,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bubblecrash.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61622107.jpg" width="160" /><br />
       <b>BUBBLE CRASH</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7321,7 +7321,7 @@ Source:          p22.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ominousfortunetelling.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56995655.jpg" width="160" /><br />
       <b>OMINOUS FORTUNETELLING</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7332,7 +7332,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/despellgermweapon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/24668830.jpg" width="160" /><br />
       <b>DE-SPELL GERM WEAPON</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7343,7 +7343,7 @@ Source:          p22.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lastturn.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/28566710.jpg" width="160" /><br />
       <b>LAST TURN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7356,7 +7356,7 @@ Source:          p22.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/disappear.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/24623598.jpg" width="160" /><br />
       <b>DISAPPEAR</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7401,7 +7401,7 @@ Source:          p23.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shapesnatch.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/4035199.jpg" width="160" /><br />
       <b>SHAPESNATCH</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -7412,7 +7412,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/souleater.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31242786.jpg" width="160" /><br />
       <b>SOULEATER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -7423,7 +7423,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/moltenbehemoth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17192817.jpg" width="160" /><br />
       <b>MOLTEN BEHEMOTH</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -7441,7 +7441,7 @@ Source:          p23.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/arsenalbug.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42364374.jpg" width="160" /><br />
       <b>ARSENAL BUG</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7452,7 +7452,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/servantofcatabolism.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2792265.jpg" width="160" /><br />
       <b>SERVANT OF CATABOLISM</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7463,7 +7463,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/sasukesamurai.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16222645.jpg" width="160" /><br />
       <b>SASUKE SAMURAI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7476,7 +7476,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swarmoflocusts.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41872150.jpg" width="160" /><br />
       <b>SWARM OF LOCUSTS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7487,7 +7487,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maidenoftheaqua.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17214465.jpg" width="160" /><br />
       <b>MAIDEN OF THE AQUA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7498,7 +7498,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kingtigerwanghu.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/83986578.jpg" width="160" /><br />
       <b>KING TIGER WANGHU</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7511,7 +7511,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/royalkeeper.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16509093.jpg" width="160" /><br />
       <b>ROYAL KEEPER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7522,7 +7522,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/guardiansphinx.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40659562.jpg" width="160" /><br />
       <b>GUARDIAN SPHINX</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7533,7 +7533,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kaiserseahorse.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17444133.jpg" width="160" /><br />
       <b>KAISER SEA HORSE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7546,7 +7546,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mucusyolk.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70307656.jpg" width="160" /><br />
       <b>MUCUS YOLK</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7557,7 +7557,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kryuel.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/82642348.jpg" width="160" /><br />
       <b>KRYUEL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7568,7 +7568,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkscorpionburglars.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40933924.jpg" width="160" /><br />
       <b>DARK SCORPION BURGLARS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7581,7 +7581,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/goraturtle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/80233946.jpg" width="160" /><br />
       <b>GORA TURTLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7592,7 +7592,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkdustspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/89111398.jpg" width="160" /><br />
       <b>DARK DUST SPIRIT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7603,7 +7603,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/wanderingmummy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42994702.jpg" width="160" /><br />
       <b>WANDERING MUMMY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7616,7 +7616,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/giantaxemummy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78266168.jpg" width="160" /><br />
       <b>GIANT AXE MUMMY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7627,7 +7627,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swarmofscarabs.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15383415.jpg" width="160" /><br />
       <b>SWARM OF SCARABS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7638,7 +7638,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jowlsofdarkdemise.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5257687.jpg" width="160" /><br />
       <b>JOWLS OF DARK DEMISE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7651,7 +7651,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/greatdezard.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88989706.jpg" width="160" /><br />
       <b>GREAT DEZARD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7662,7 +7662,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dicejar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3549275.jpg" width="160" /><br />
       <b>DICE JAR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7673,7 +7673,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/timeater.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/44913552.jpg" width="160" /><br />
       <b>TIMEATER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7686,7 +7686,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/deslacooda.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2326738.jpg" width="160" /><br />
       <b>DES LACOODA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7697,7 +7697,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/donzaloog.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76922029.jpg" width="160" /><br />
       <b>DON ZALOOG</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7708,7 +7708,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fushiohrichie.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/39711336.jpg" width="160" /><br />
       <b>FUSHIOH RICHIE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7721,7 +7721,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/birdface.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45547649.jpg" width="160" /><br />
       <b>BIRDFACE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7732,7 +7732,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cobramansakuzy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75109441.jpg" width="160" /><br />
       <b>COBRAMAN SAKUZY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7743,7 +7743,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/pyramidturtle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77044671.jpg" width="160" /><br />
       <b>PYRAMID TURTLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7756,7 +7756,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/vampirelord.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53839837.jpg" width="160" /><br />
       <b>VAMPIRE LORD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7767,7 +7767,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/poisonmummy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/43716289.jpg" width="160" /><br />
       <b>POISON MUMMY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7778,7 +7778,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/moisturecreature.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75285069.jpg" width="160" /><br />
       <b>MOISTURE CREATURE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7791,7 +7791,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/8clawsscorpion.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/14261867.jpg" width="160" /><br />
       <b>8-CLAWS SCORPION</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -7811,7 +7811,7 @@ Source:          p23.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mirageofnightmare.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41482598.jpg" width="160" /><br />
       <b>MIRAGE OF NIGHTMARE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7822,7 +7822,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/timidity.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40350910.jpg" width="160" /><br />
       <b>TIMIDITY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7833,7 +7833,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/secretpasstothetreasures.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77876207.jpg" width="160" /><br />
       <b>SECRET PASS TO THE TREASURES</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7846,7 +7846,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bookoflife.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2204140.jpg" width="160" /><br />
       <b>BOOK OF LIFE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7861,14 +7861,14 @@ Source:          p23.html
       <b>BOOK OF SUN</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5431.bmp</code><br />
+        <code>YGO1 ID:   1325:[2033]</code><br />
+        <code>YGO2 File: 5431.png</code><br />
+        <code>YGO2 ID:   1325:[5431]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bookofmoon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/14087893.jpg" width="160" /><br />
       <b>BOOK OF MOON</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7881,7 +7881,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/pyramidenergy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76754619.jpg" width="160" /><br />
       <b>PYRAMID ENERGY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7892,7 +7892,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/callofthemummy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/4861205.jpg" width="160" /><br />
       <b>CALL OF THE MUMMY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -7911,7 +7911,7 @@ Source:          p23.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/pyroclockofdestiny.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1082946.jpg" width="160" /><br />
       <b>PYRO CLOCK OF DESTINY</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7922,7 +7922,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/pharaohstreasure.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/63571750.jpg" width="160" /><br />
       <b>PHARAOH'S TREASURE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7933,7 +7933,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/curseofroyal.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2926176.jpg" width="160" /><br />
       <b>CURSE OF ROYAL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7946,7 +7946,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/statueofthewicked.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65810489.jpg" width="160" /><br />
       <b>STATUE OF THE WICKED</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7957,7 +7957,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bottomlessshiftingsand.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76532077.jpg" width="160" /><br />
       <b>BOTTOMLESS SHIFTING SAND</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7968,7 +7968,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/trapdustshoot.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64697231.jpg" width="160" /><br />
       <b>TRAP DUSTSHOOT</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7981,7 +7981,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ordealofatraveler.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/39537362.jpg" width="160" /><br />
       <b>ORDEAL OF A TRAVELER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -7992,7 +7992,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tutanmask.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3149764.jpg" width="160" /><br />
       <b>TUTAN MASK</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -8003,7 +8003,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/needleceiling.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38411870.jpg" width="160" /><br />
       <b>NEEDLE CEILING</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -8016,7 +8016,7 @@ Source:          p23.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/needlewall.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38299233.jpg" width="160" /><br />
       <b>NEEDLE WALL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -8027,7 +8027,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkcoffin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1804528.jpg" width="160" /><br />
       <b>DARK COFFIN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -8038,7 +8038,7 @@ Source:          p23.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/recklessgreed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37576645.jpg" width="160" /><br />
       <b>RECKLESS GREED</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -8101,7 +8101,7 @@ Source:          b2.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/axeraider.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/48305365.jpg" width="160" /><br />
       <b>AXE RAIDER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8112,7 +8112,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blacklandfiredragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/87564352.jpg" width="160" /><br />
       <b>BLACKLAND FIRE DRAGON</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8123,7 +8123,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lusterdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/11091375.jpg" width="160" /><br />
       <b>LUSTER DRAGON</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8136,7 +8136,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/oscillohero2.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17882664.jpg" width="160" /><br />
       <b>OSCILLO HERO #2</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8147,7 +8147,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ryukishinpowered.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/24611934.jpg" width="160" /><br />
       <b>RYU-KISHIN POWERED</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8158,7 +8158,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theportraitssecret.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32541773.jpg" width="160" /><br />
       <b>THE PORTRAIT'S SECRET</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8171,7 +8171,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/grandtikielder.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/13676474.jpg" width="160" /><br />
       <b>GRAND TIKI ELDER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8182,7 +8182,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/headlessknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5434080.jpg" width="160" /><br />
       <b>HEADLESS KNIGHT</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8193,7 +8193,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mystichorseman.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/68516705.jpg" width="160" /><br />
       <b>MYSTIC HORSEMAN</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8206,7 +8206,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tigeraxe.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/49791927.jpg" width="160" /><br />
       <b>TIGER AXE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8217,7 +8217,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/geminielf.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/69140098.jpg" width="160" /><br />
       <b>GEMINI ELF</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8228,7 +8228,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gradius.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/10992251.jpg" width="160" /><br />
       <b>GRADIUS</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8241,7 +8241,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/launcherspider.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/87322377.jpg" width="160" /><br />
       <b>LAUNCHER SPIDER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8252,7 +8252,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/amphibianbeast.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67371383.jpg" width="160" /><br />
       <b>AMPHIBIAN BEAST</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8263,7 +8263,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thegrossghostoffleddreams.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/68049471.jpg" width="160" /><br />
       <b>THE GROSS GHOST OF FLED DREAMS</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8276,7 +8276,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kingofyamimakai.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/69455834.jpg" width="160" /><br />
       <b>KING OF YAMIMAKAI</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8287,7 +8287,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swordsmanoflandstar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3573512.jpg" width="160" /><br />
       <b>SWORDSMAN OF LANDSTAR</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8298,7 +8298,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/wormdrake.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/73216412.jpg" width="160" /><br />
       <b>WORM DRAKE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -8316,7 +8316,7 @@ Source:          b2.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/arsenalbug.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42364374.jpg" width="160" /><br />
       <b>ARSENAL BUG</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8327,7 +8327,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/troopdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55013285.jpg" width="160" /><br />
       <b>TROOP DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8338,7 +8338,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/amazonarcher.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/91869203.jpg" width="160" /><br />
       <b>AMAZON ARCHER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8351,7 +8351,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swarmoflocusts.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41872150.jpg" width="160" /><br />
       <b>SWARM OF LOCUSTS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8362,7 +8362,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/inabawhiterabbit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77084837.jpg" width="160" /><br />
       <b>INABA WHITE RABBIT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8373,7 +8373,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/therockspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76305638.jpg" width="160" /><br />
       <b>THE ROCK SPIRIT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8386,7 +8386,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/insectqueen.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/91512835.jpg" width="160" /><br />
       <b>INSECT QUEEN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8397,7 +8397,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kingtigerwanghu.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/83986578.jpg" width="160" /><br />
       <b>KING TIGER WANGHU</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8408,7 +8408,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/guardiansphinx.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40659562.jpg" width="160" /><br />
       <b>GUARDIAN SPHINX</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8421,7 +8421,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kaiserseahorse.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17444133.jpg" width="160" /><br />
       <b>KAISER SEA HORSE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8432,7 +8432,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theimmortalofthunder.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/84926738.jpg" width="160" /><br />
       <b>THE IMMORTAL OF THUNDER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8443,7 +8443,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/machineking.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/46700124.jpg" width="160" /><br />
       <b>MACHINE KING</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8456,7 +8456,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cannonsoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/11384280.jpg" width="160" /><br />
       <b>CANNON SOLDIER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8467,7 +8467,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maraudingcaptain.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2460565.jpg" width="160" /><br />
       <b>MARAUDING CAPTAIN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8478,7 +8478,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kuriboh.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40640057.jpg" width="160" /><br />
       <b>KURIBOH</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8491,7 +8491,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kryuel.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/82642348.jpg" width="160" /><br />
       <b>KRYUEL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8502,7 +8502,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/graywing.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/29618570.jpg" width="160" /><br />
       <b>GRAY WING</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8513,7 +8513,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/greatmoth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/14141448.jpg" width="160" /><br />
       <b>GREAT MOTH</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8526,7 +8526,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkscorpionburglars.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40933924.jpg" width="160" /><br />
       <b>DARK SCORPION BURGLARS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8537,7 +8537,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/goblinattackforce.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78658564.jpg" width="160" /><br />
       <b>GOBLIN ATTACK FORCE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8548,7 +8548,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkdustspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/89111398.jpg" width="160" /><br />
       <b>DARK DUST SPIRIT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8561,7 +8561,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thunderdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31786629.jpg" width="160" /><br />
       <b>THUNDER DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8572,7 +8572,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/freedthematchlessgeneral.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/49681811.jpg" width="160" /><br />
       <b>FREED THE MATCHLESS GENERAL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8583,7 +8583,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swiftgaiathefierceknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16589042.jpg" width="160" /><br />
       <b>SWIFT GAIA THE FIERCE KNIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8600,14 +8600,14 @@ Source:          b2.html
       <b>4-STRRED LADYBUG OF DOOM</b><br />
       <code>Effect Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: PSV088.bmp</code><br />
+        <code>YGO1 ID:   0375:[1338]</code><br />
+        <code>YGO2 File: 5139.png</code><br />
+        <code>YGO2 ID:   0375:[5139]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/giantaxemummy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/78266168.jpg" width="160" /><br />
       <b>GIANT AXE MUMMY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8618,7 +8618,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gilasaurus.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45894482.jpg" width="160" /><br />
       <b>GILASAURUS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8631,7 +8631,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jowgenthespiritualist.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41855169.jpg" width="160" /><br />
       <b>JOWGEN THE SPIRITUALIST</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8642,7 +8642,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/deepseawarrior.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/24128274.jpg" width="160" /><br />
       <b>DEEPSEA WARRIOR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8653,7 +8653,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skullknight2.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15653824.jpg" width="160" /><br />
       <b>SKULL KNIGHT #2</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8666,7 +8666,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mysteriousguard.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1347977.jpg" width="160" /><br />
       <b>MYSTERIOUS GUARD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8677,7 +8677,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jowlsofdarkdemise.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5257687.jpg" width="160" /><br />
       <b>JOWLS OF DARK DEMISE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8688,7 +8688,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/drillbug.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88733579.jpg" width="160" /><br />
       <b>DRILL BUG</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8701,7 +8701,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/zombyrathedark.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88472456.jpg" width="160" /><br />
       <b>ZOMBYRA THE DARK</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8712,7 +8712,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/greatdezard.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88989706.jpg" width="160" /><br />
       <b>GREAT DEZARD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8723,7 +8723,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tyrantdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94568601.jpg" width="160" /><br />
       <b>TYRANT DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8736,7 +8736,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mariethefallenone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57579381.jpg" width="160" /><br />
       <b>MARIE THE FALLEN ONE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8747,7 +8747,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bazoothesouleater.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40133511.jpg" width="160" /><br />
       <b>BAZOO THE SOUL-EATER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8758,7 +8758,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dancingfairy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/90925163.jpg" width="160" /><br />
       <b>DANCING FAIRY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8771,7 +8771,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/princessoftsurugi.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/51371017.jpg" width="160" /><br />
       <b>PRINCESS OF TSURUGI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8782,7 +8782,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cyberstein.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/69015963.jpg" width="160" /><br />
       <b>CYBER-STEIN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8793,7 +8793,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toonmaskedsorcerer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16392422.jpg" width="160" /><br />
       <b>TOON MASKED SORCERER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8806,7 +8806,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toongeminielf.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42386471.jpg" width="160" /><br />
       <b>TOON GEMINI ELF</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8817,7 +8817,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dragonseeker.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/28563545.jpg" width="160" /><br />
       <b>DRAGON SEEKER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8828,7 +8828,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/twinheadedbehemoth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/43586926.jpg" width="160" /><br />
       <b>TWIN-HEADED BEHEMOTH</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8841,7 +8841,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/exiledforce.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/74131780.jpg" width="160" /><br />
       <b>EXILED FORCE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8852,7 +8852,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/needleworm.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81843628.jpg" width="160" /><br />
       <b>NEEDLE WORM</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8863,7 +8863,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/birdface.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45547649.jpg" width="160" /><br />
       <b>BIRDFACE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8876,7 +8876,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hinokagutsuchi.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75745607.jpg" width="160" /><br />
       <b>HINO-KAGU-TSUCHI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8887,7 +8887,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/possesseddarksoul.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/52860176.jpg" width="160" /><br />
       <b>POSSESSED DARK SOUL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8898,7 +8898,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/pyramidturtle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77044671.jpg" width="160" /><br />
       <b>PYRAMID TURTLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8911,7 +8911,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fushinotori.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38538445.jpg" width="160" /><br />
       <b>FUSHI NO TORI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8922,7 +8922,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/frontierwiseman.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38742075.jpg" width="160" /><br />
       <b>FRONTIER WISEMAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8933,7 +8933,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/penguinsoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93920745.jpg" width="160" /><br />
       <b>PENGUIN SOLDIER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8946,7 +8946,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/obnoxiouscelticguard.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/52077741.jpg" width="160" /><br />
       <b>OBNOXIOUS CELTIC GUARD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8957,7 +8957,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/crassclown.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93889755.jpg" width="160" /><br />
       <b>CRASS CLOWN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8968,7 +8968,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/witchsapprentice.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/80741828.jpg" width="160" /><br />
       <b>WITCH'S APPRENTICE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8981,7 +8981,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/milusradiant.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/7489323.jpg" width="160" /><br />
       <b>MILUS RADIANT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -8992,7 +8992,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mukamuka.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/46657337.jpg" width="160" /><br />
       <b>MUKA MUKA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -9003,7 +9003,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/moisturecreature.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75285069.jpg" width="160" /><br />
       <b>MOISTURE CREATURE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -9016,7 +9016,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/madswordbeast.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/79870141.jpg" width="160" /><br />
       <b>MAD SWORD BEAST</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -9027,7 +9027,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/yamatadragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76862289.jpg" width="160" /><br />
       <b>YAMATA DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -9038,7 +9038,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thundernyannyan.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70797118.jpg" width="160" /><br />
       <b>THUNDER NYAN NYAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -9051,7 +9051,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/littlechimera.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/68658728.jpg" width="160" /><br />
       <b>LITTLE CHIMERA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -9062,7 +9062,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/revivaljam.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31709826.jpg" width="160" /><br />
       <b>REVIVAL JAM</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -9073,7 +9073,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lesserfiend.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16475472.jpg" width="160" /><br />
       <b>LESSER FIEND</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -9091,7 +9091,7 @@ Source:          b2.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thousanddragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41462083.jpg" width="160" /><br />
       <b>THOUSAND DRAGON</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -9102,7 +9102,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/stjoan.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21175632.jpg" width="160" /><br />
       <b>ST. JOAN</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -9113,7 +9113,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/twinheadedthunderdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/54752875.jpg" width="160" /><br />
       <b>TWIN-HEADED THUNDER DRAGON</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -9126,7 +9126,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fiendskulldragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66235877.jpg" width="160" /><br />
       <b>FIEND SKULL DRAGON</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -9137,7 +9137,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ryusenshi.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/49868263.jpg" width="160" /><br />
       <b>RYU SENSHI</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -9148,7 +9148,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/rabidhorseman.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94905343.jpg" width="160" /><br />
       <b>RABID HORSEMAN</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -9166,7 +9166,7 @@ Source:          b2.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/springofrebirth.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94425169.jpg" width="160" /><br />
       <b>SPRING OF REBIRTH</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9177,7 +9177,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/timidity.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40350910.jpg" width="160" /><br />
       <b>TIMIDITY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9188,7 +9188,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/vengefulbogspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95220856.jpg" width="160" /><br />
       <b>VENGEFUL BOG SPIRIT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9201,7 +9201,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dragonsgunfire.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55991637.jpg" width="160" /><br />
       <b>DRAGON'S GUNFIRE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9212,7 +9212,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/miracledig.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/6343408.jpg" width="160" /><br />
       <b>MIRACLE DIG</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9223,7 +9223,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/creatureswap.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31036355.jpg" width="160" /><br />
       <b>CREATURE SWAP</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9236,7 +9236,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofbrutality.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/82432018.jpg" width="160" /><br />
       <b>MASK OF BRUTALITY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9247,7 +9247,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/awingbeatofgiantdragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/28596933.jpg" width="160" /><br />
       <b>A WINGBEAT OF GIANT DRAGON</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9258,7 +9258,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/scrollofbewitchment.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/10352095.jpg" width="160" /><br />
       <b>SCROLL OF BEWITCHMENT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9271,7 +9271,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blockattack.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/25880422.jpg" width="160" /><br />
       <b>BLOCK ATTACK</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9282,7 +9282,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cyclonlaser.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5494820.jpg" width="160" /><br />
       <b>CYCLON LASER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9293,7 +9293,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/secretpasstothetreasures.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77876207.jpg" width="160" /><br />
       <b>SECRET PASS TO THE TREASURES</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9310,10 +9310,10 @@ Source:          b2.html
       <b>SPIRIT MASSAGE "I"</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON089.bmp</code><br />
+        <code>YGO1 ID:   0371:[1541]</code><br />
+        <code>YGO2 File: 5271.png</code><br />
+        <code>YGO2 ID:   0371:[5271]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
@@ -9321,10 +9321,10 @@ Source:          b2.html
       <b>SPIRIT MASSAGE "L"</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON092.bmp</code><br />
+        <code>YGO1 ID:   0372:[1544]</code><br />
+        <code>YGO2 File: 5274.png</code><br />
+        <code>YGO2 ID:   0372:[5274]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
@@ -9332,10 +9332,10 @@ Source:          b2.html
       <b>SPIRIT MASSAGE "N"</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON090.bmp</code><br />
+        <code>YGO1 ID:   0373:[1542]</code><br />
+        <code>YGO2 File: 5272.png</code><br />
+        <code>YGO2 ID:   0373:[5272]</code>
       </small>
     </td>
   </tr>
@@ -9345,14 +9345,14 @@ Source:          b2.html
       <b>SPIRIT MASSAGE "A"</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON091.bmp</code><br />
+        <code>YGO1 ID:   0374:[1543]</code><br />
+        <code>YGO2 File: 5273.png</code><br />
+        <code>YGO2 ID:   0374:[5273]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/groundcollapse.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/90502999.jpg" width="160" /><br />
       <b>GROUND COLLAPSE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9363,7 +9363,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cardofsafereturn.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57953380.jpg" width="160" /><br />
       <b>CARD OF SAFE RETURN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9376,7 +9376,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/secondcointoss.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/36562627.jpg" width="160" /><br />
       <b>SECOND COIN TOSS</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9387,7 +9387,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thewarriorreturningalive.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95281259.jpg" width="160" /><br />
       <b>THE WARRIOR RETURNING ALIVE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9398,7 +9398,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/doublesnare.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3682106.jpg" width="160" /><br />
       <b>DOUBLE SNARE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9411,7 +9411,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bookofmoon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/14087893.jpg" width="160" /><br />
       <b>BOOK OF MOON</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9422,7 +9422,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/convulsionofnature.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/62966332.jpg" width="160" /><br />
       <b>CONVULSION OF NATURE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9433,7 +9433,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/callofthemummy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/4861205.jpg" width="160" /><br />
       <b>CALL OF THE MUMMY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9446,7 +9446,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/infinitecards.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94163677.jpg" width="160" /><br />
       <b>INFINITE CARDS</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9457,7 +9457,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thepuppetmagicofdarkruler.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40703393.jpg" width="160" /><br />
       <b>THE PUPPET MAGIC OF DARK RULER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9468,7 +9468,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/rainofmercy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66719324.jpg" width="160" /><br />
       <b>RAIN OF MERCY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9481,7 +9481,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fairymeteorcrush.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/97687912.jpg" width="160" /><br />
       <b>FAIRY METEOR CRUSH</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9492,7 +9492,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/burningland.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/24294108.jpg" width="160" /><br />
       <b>BURNING LAND</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9503,7 +9503,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/monsterrecovery.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93108433.jpg" width="160" /><br />
       <b>MONSTER RECOVERY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9516,7 +9516,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkpiercinglight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/45895206.jpg" width="160" /><br />
       <b>DARK-PIERCING LIGHT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9531,14 +9531,14 @@ Source:          b2.html
       <b>SPIRITUAL ENERGY SETTILE MACHINE</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5390.bmp</code><br />
+        <code>YGO1 ID:   1285:[1993]</code><br />
+        <code>YGO2 File: 5390.png</code><br />
+        <code>YGO2 ID:   1285:[5390]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theaforces.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/403847.jpg" width="160" /><br />
       <b>THE A. FORCES</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9551,7 +9551,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dimensionhole.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/22959079.jpg" width="160" /><br />
       <b>DIMENSIONHOLE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -9571,7 +9571,7 @@ Source:          b2.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/royaloppression.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93016201.jpg" width="160" /><br />
       <b>ROYAL OPPRESSION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9582,7 +9582,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/pharaohstreasure.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/63571750.jpg" width="160" /><br />
       <b>PHARAOH'S TREASURE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9593,7 +9593,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/curseofroyal.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2926176.jpg" width="160" /><br />
       <b>CURSE OF ROYAL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9606,7 +9606,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/statueofthewicked.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65810489.jpg" width="160" /><br />
       <b>STATUE OF THE WICKED</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9617,7 +9617,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gamble.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37313786.jpg" width="160" /><br />
       <b>GAMBLE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9628,7 +9628,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blastwithchain.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/98239899.jpg" width="160" /><br />
       <b>BLAST WITH CHAIN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9641,7 +9641,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/torrentialtribute.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53582587.jpg" width="160" /><br />
       <b>TORRENTIAL TRIBUTE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9652,7 +9652,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jarofgreed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/83968380.jpg" width="160" /><br />
       <b>JAR OF GREED</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9663,7 +9663,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/badreactiontosimochi.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40633297.jpg" width="160" /><br />
       <b>BAD REACTION TO SIMOCHI</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9676,7 +9676,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofweakness.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57882509.jpg" width="160" /><br />
       <b>MASK OF WEAKNESS</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9687,7 +9687,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hornofheaven.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/98069388.jpg" width="160" /><br />
       <b>HORN OF HEAVEN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9698,7 +9698,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skullinvitation.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/98139712.jpg" width="160" /><br />
       <b>SKULL INVITATION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9711,7 +9711,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/skulllair.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/6733059.jpg" width="160" /><br />
       <b>SKULL LAIR</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9722,7 +9722,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/typezeromagiccrusher.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21237481.jpg" width="160" /><br />
       <b>TYPE ZERO MAGIC CRUSHER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9733,7 +9733,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bottomlessshiftingsand.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76532077.jpg" width="160" /><br />
       <b>BOTTOMLESS SHIFTING SAND</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9746,7 +9746,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/trapdustshoot.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64697231.jpg" width="160" /><br />
       <b>TRAP DUSTSHOOT</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9757,7 +9757,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ordealofatraveler.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/39537362.jpg" width="160" /><br />
       <b>ORDEAL OF A TRAVELER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9772,16 +9772,16 @@ Source:          b2.html
       <b>DARK SPIRT OF THE SILENT</b><br />
       <code>Trap Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: LON079.bmp</code><br />
+        <code>YGO1 ID:   0561:[1529]</code><br />
+        <code>YGO2 File: 5227.png</code><br />
+        <code>YGO2 ID:   0561:[5227]</code>
       </small>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tutanmask.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3149764.jpg" width="160" /><br />
       <b>TUTAN MASK</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9792,7 +9792,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/needleceiling.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38411870.jpg" width="160" /><br />
       <b>NEEDLE CEILING</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9803,7 +9803,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jamdefender.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21558682.jpg" width="160" /><br />
       <b>JAM DEFENDER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9816,7 +9816,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fatalabacus.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77910045.jpg" width="160" /><br />
       <b>FATAL ABACUS</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9827,7 +9827,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/seventoolsofthebandit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3819470.jpg" width="160" /><br />
       <b>SEVEN TOOLS OF THE BANDIT</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9838,7 +9838,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bottomlesstraphole.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/29401950.jpg" width="160" /><br />
       <b>BOTTOMLESS TRAP HOLE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9851,7 +9851,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/attackandreceive.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/63689843.jpg" width="160" /><br />
       <b>ATTACK AND RECEIVE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9862,7 +9862,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theemperorsholiday.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/68400115.jpg" width="160" /><br />
       <b>THE EMPEROR'S HOLIDAY</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9873,7 +9873,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bubblecrash.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61622107.jpg" width="160" /><br />
       <b>BUBBLE CRASH</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9886,7 +9886,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/riryokufield.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70344351.jpg" width="160" /><br />
       <b>RIRYOKU FIELD</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9897,7 +9897,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magicdrain.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/59344077.jpg" width="160" /><br />
       <b>MAGIC DRAIN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9908,7 +9908,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/infinitedismissal.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/54109233.jpg" width="160" /><br />
       <b>INFINITE DISMISSAL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9921,7 +9921,7 @@ Source:          b2.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fairybox.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21598948.jpg" width="160" /><br />
       <b>FAIRY BOX</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -9932,7 +9932,7 @@ Source:          b2.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dragonsrage.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/54178050.jpg" width="160" /><br />
       <b>DRAGON'S RAGE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -10006,7 +10006,7 @@ Source:          b3.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/earthboundspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67105242.jpg" width="160" /><br />
       <b>EARTHBOUND SPIRIT</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10017,7 +10017,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thestatueofeasterisland.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/10262698.jpg" width="160" /><br />
       <b>THE STATUE OF EASTER ISLAND</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10028,7 +10028,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/illusionistfacelessmage.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/28546905.jpg" width="160" /><br />
       <b>ILLUSIONIST FACELESS MAGE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10041,7 +10041,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/battlesteer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/18246479.jpg" width="160" /><br />
       <b>BATTLE STEER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10056,14 +10056,14 @@ Source:          b3.html
       <b>GAZELLE THE KING MYTHICAL BEASTS</b><br />
       <code>Normal Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: MRD124.bmp</code><br />
+        <code>YGO1 ID:   0277:[0746]</code><br />
+        <code>YGO2 File: 4753.png</code><br />
+        <code>YGO2 ID:   0277:[4753]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shiningabyss.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/87303357.jpg" width="160" /><br />
       <b>SHINING ABYSS</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10076,7 +10076,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theearlofdemise.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66989694.jpg" width="160" /><br />
       <b>THE EARL OF DEMISE</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10087,7 +10087,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thousandeyesidol.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/27125110.jpg" width="160" /><br />
       <b>THOUSAND-EYES IDOL</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10098,7 +10098,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/warriordaigrepher.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75953262.jpg" width="160" /><br />
       <b>WARRIOR DAI GREPHER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10111,7 +10111,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/twoheadedkingrex.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94119974.jpg" width="160" /><br />
       <b>TWO-HEADED KING REX</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10122,7 +10122,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/humanoidslime.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/46821314.jpg" width="160" /><br />
       <b>HUMANOID SLIME</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10133,7 +10133,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shiningfriendship.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/82085619.jpg" width="160" /><br />
       <b>SHINING FRIENDSHIP</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10146,7 +10146,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/babydragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88819587.jpg" width="160" /><br />
       <b>BABY DRAGON</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10157,7 +10157,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mechanicalchaser.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/7359741.jpg" width="160" /><br />
       <b>MECHANICALCHASER</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10168,7 +10168,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/melchidthefourfacebeast.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/86569121.jpg" width="160" /><br />
       <b>MELCHID THE FOUR-FACE BEAST</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10181,7 +10181,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/saggithedarkclown.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66602787.jpg" width="160" /><br />
       <b>SAGGI THE DARK CLOWN</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10192,7 +10192,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lordofthelamp.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/99510761.jpg" width="160" /><br />
       <b>LORD OF THE LAMP</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10203,7 +10203,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/opticlops.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/14531242.jpg" width="160" /><br />
       <b>OPTICLOPS</b><br />
       <code>Normal Monster</code><br />
       <small>
@@ -10221,7 +10221,7 @@ Source:          b3.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/asurapriest.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2134346.jpg" width="160" /><br />
       <b>ASURA PRIEST</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10232,7 +10232,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/sasukesamurai.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16222645.jpg" width="160" /><br />
       <b>SASUKE SAMURAI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10243,7 +10243,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maidenoftheaqua.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/17214465.jpg" width="160" /><br />
       <b>MAIDEN OF THE AQUA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10260,14 +10260,14 @@ Source:          b3.html
       <b>AIRKINGHT PARSHATH</b><br />
       <code>Effect Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5023.bmp</code><br />
+        <code>YGO1 ID:   1205:[1889]</code><br />
+        <code>YGO2 File: 5023.png</code><br />
+        <code>YGO2 ID:   1205:[5023]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/royalkeeper.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/16509093.jpg" width="160" /><br />
       <b>ROYAL KEEPER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10278,7 +10278,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/otohime.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/39751093.jpg" width="160" /><br />
       <b>OTOHIME</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10295,14 +10295,14 @@ Source:          b3.html
       <b>GRADIUS'S OPTION</b><br />
       <code>Effect Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5372.bmp</code><br />
+        <code>YGO1 ID:   1267:[1975]</code><br />
+        <code>YGO2 File: 5372.png</code><br />
+        <code>YGO2 ID:   1267:[5372]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/catapultturtle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95727991.jpg" width="160" /><br />
       <b>CATAPULT TURTLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10313,7 +10313,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/mucusyolk.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/70307656.jpg" width="160" /><br />
       <b>MUCUS YOLK</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10326,7 +10326,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/cavedragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/93220472.jpg" width="160" /><br />
       <b>CAVE DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10337,7 +10337,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/sangan.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/26202165.jpg" width="160" /><br />
       <b>SANGAN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10348,7 +10348,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/greatlongnose.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2356994.jpg" width="160" /><br />
       <b>GREAT LONG NOSE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10361,7 +10361,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/goraturtle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/80233946.jpg" width="160" /><br />
       <b>GORA TURTLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10372,7 +10372,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/wanderingmummy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/42994702.jpg" width="160" /><br />
       <b>WANDERING MUMMY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10383,7 +10383,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theforgivingmaiden.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/84080938.jpg" width="160" /><br />
       <b>THE FORGIVING MAIDEN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10396,7 +10396,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thewickedwormbeast.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/6285791.jpg" width="160" /><br />
       <b>THE WICKED WORM BEAST</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10407,7 +10407,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shadowghoul.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/30778711.jpg" width="160" /><br />
       <b>SHADOW GHOUL</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10418,7 +10418,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jiraigumo.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94773007.jpg" width="160" /><br />
       <b>JIRAI GUMO</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10431,7 +10431,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/goddesswiththethirdeye.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53493204.jpg" width="160" /><br />
       <b>GODDESS WITH THE THIRD EYE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10442,7 +10442,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hoshiningen.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67629977.jpg" width="160" /><br />
       <b>HOSHININGEN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10453,7 +10453,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swarmofscarabs.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15383415.jpg" width="160" /><br />
       <b>SWARM OF SCARABS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10466,7 +10466,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/susasoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40473581.jpg" width="160" /><br />
       <b>SUSA SOLDIER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10477,7 +10477,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/starboy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/8201910.jpg" width="160" /><br />
       <b>STAR BOY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10488,7 +10488,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/speardragon.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/31553716.jpg" width="160" /><br />
       <b>SPEAR DRAGON</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10501,7 +10501,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spiritryu.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/67957315.jpg" width="160" /><br />
       <b>SPIRIT RYU</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10512,7 +10512,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/totaldefenseshogun.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/75372290.jpg" width="160" /><br />
       <b>TOTAL DEFENSE SHOGUN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10523,7 +10523,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/swordhunter.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/51345461.jpg" width="160" /><br />
       <b>SWORD HUNTER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10536,7 +10536,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spiritofthebreeze.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53530069.jpg" width="160" /><br />
       <b>SPIRIT OF THE BREEZE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10547,7 +10547,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dicejar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/3549275.jpg" width="160" /><br />
       <b>DICE JAR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10558,7 +10558,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/luminoussoldier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57482479.jpg" width="160" /><br />
       <b>LUMINOUS SOLDIER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10571,7 +10571,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/twinheadedwolf.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88132637.jpg" width="160" /><br />
       <b>TWIN-HEADED WOLF</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10582,7 +10582,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dragonpiper.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55763552.jpg" width="160" /><br />
       <b>DRAGON PIPER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10593,7 +10593,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shadowtamer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37620434.jpg" width="160" /><br />
       <b>SHADOW TAMER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10606,7 +10606,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bubonicvermin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/6104968.jpg" width="160" /><br />
       <b>BUBONIC VERMIN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10617,7 +10617,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gearfriedtheironknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/423705.jpg" width="160" /><br />
       <b>GEARFRIED THE IRON KNIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10628,7 +10628,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thebistrobutcher.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/71107816.jpg" width="160" /><br />
       <b>THE BISTRO BUTCHER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10641,7 +10641,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toongoblinattackforce.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15270885.jpg" width="160" /><br />
       <b>TOON GOBLIN ATTACK FORCE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10652,7 +10652,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/greenkappa.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61831093.jpg" width="160" /><br />
       <b>GREENKAPPA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10663,7 +10663,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dragonmanipulator.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/63018132.jpg" width="160" /><br />
       <b>DRAGON MANIPULATOR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10676,7 +10676,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dreamclown.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/13215230.jpg" width="160" /><br />
       <b>DREAM CLOWN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10687,7 +10687,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tornadobird.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/71283180.jpg" width="160" /><br />
       <b>TORNADO BIRD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10698,7 +10698,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/donzaloog.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76922029.jpg" width="160" /><br />
       <b>DON ZALOOG</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10711,7 +10711,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/serpentineprincess.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/71829750.jpg" width="160" /><br />
       <b>SERPENTINE PRINCESS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10722,7 +10722,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/patricianofdarkness.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/19153634.jpg" width="160" /><br />
       <b>PATRICIAN OF DARKNESS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10733,7 +10733,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fushiohrichie.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/39711336.jpg" width="160" /><br />
       <b>FUSHIOH RICHIE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10746,7 +10746,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bombardmentbeetle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/57409948.jpg" width="160" /><br />
       <b>BOMBARDMENT BEETLE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10757,7 +10757,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/theunhappymaiden.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/51275027.jpg" width="160" /><br />
       <b>THE UNHAPPY MAIDEN</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10768,7 +10768,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/wingedminion.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/89258225.jpg" width="160" /><br />
       <b>WINGED MINION</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10781,7 +10781,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hayabusaknight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21015833.jpg" width="160" /><br />
       <b>HAYABUSA KNIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10792,7 +10792,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/hystericfairy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21297224.jpg" width="160" /><br />
       <b>HYSTERIC FAIRY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10803,7 +10803,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bigshieldgardna.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/65240384.jpg" width="160" /><br />
       <b>BIG SHIELD GARDNA</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10816,7 +10816,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fireprincess.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64752646.jpg" width="160" /><br />
       <b>FIRE PRINCESS</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10827,7 +10827,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/redmoonbaby.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56387350.jpg" width="160" /><br />
       <b>RED-MOON BABY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10838,7 +10838,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/vampirelord.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53839837.jpg" width="160" /><br />
       <b>VAMPIRE LORD</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10851,7 +10851,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/curemermaid.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/85802526.jpg" width="160" /><br />
       <b>CURE MERMAID</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10862,7 +10862,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bladefly.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/28470714.jpg" width="160" /><br />
       <b>BLADEFLY</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10873,7 +10873,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/soulofpurityandlight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77527210.jpg" width="160" /><br />
       <b>SOUL OF PURITY AND LIGHT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10886,7 +10886,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thefiendmegacyber.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/66362965.jpg" width="160" /><br />
       <b>THE FIEND MEGACYBER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10901,14 +10901,14 @@ Source:          b3.html
       <b>MAHARAGI</b><br />
       <code>Effect Monster</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5373.bmp</code><br />
+        <code>YGO1 ID:   1268:[1976]</code><br />
+        <code>YGO2 File: 5373.png</code><br />
+        <code>YGO2 ID:   1268:[5373]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maryokutai.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/71466592.jpg" width="160" /><br />
       <b>MARYOKUTAI</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10921,7 +10921,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/aquaspirit.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/40916023.jpg" width="160" /><br />
       <b>AQUA SPIRIT</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10932,7 +10932,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/nuviathewicked.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/12953226.jpg" width="160" /><br />
       <b>NUVIA THE WICKED</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10943,7 +10943,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/morphingjar.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/33508719.jpg" width="160" /><br />
       <b>MORPHING JAR</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10956,7 +10956,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/woodlandsprite.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/6979239.jpg" width="160" /><br />
       <b>WOODLAND SPRITE</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10967,7 +10967,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/kycootheghostdestroyer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88240808.jpg" width="160" /><br />
       <b>KYCOO THE GHOST DESTROYER</b><br />
       <code>Effect Monster</code><br />
       <small>
@@ -10986,7 +10986,7 @@ Source:          b3.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thelastwarriorfromanotherplanet.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/86099788.jpg" width="160" /><br />
       <b>THE LAST WARRIOR FROM ANOTHER PLANET</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -10997,7 +10997,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/humanoidwormdrake.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5600127.jpg" width="160" /><br />
       <b>HUMANOID WORM DRAKE</b><br />
       <code>Fusion Monster</code><br />
       <small>
@@ -11016,7 +11016,7 @@ Source:          b3.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thedarkdoor.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/30606547.jpg" width="160" /><br />
       <b>THE DARK DOOR</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11027,7 +11027,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/sharethepain.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56830749.jpg" width="160" /><br />
       <b>SHARE THE PAIN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11038,7 +11038,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/lightningblade.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55226821.jpg" width="160" /><br />
       <b>LIGHTNING BLADE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11051,7 +11051,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blackillusionritual.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41426869.jpg" width="160" /><br />
       <b>BLACK ILLUSION RITUAL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11062,7 +11062,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ekibyodrakmord.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/69954399.jpg" width="160" /><br />
       <b>EKIBYO DRAKMORD</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11073,7 +11073,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/exchange.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5556668.jpg" width="160" /><br />
       <b>EXCHANGE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11086,7 +11086,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/chosenone.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21888494.jpg" width="160" /><br />
       <b>CHOSEN ONE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11097,7 +11097,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/heavystorm.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/19613556.jpg" width="160" /><br />
       <b>HEAVY STORM</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11108,7 +11108,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tremendousfire.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/46918794.jpg" width="160" /><br />
       <b>TREMENDOUS FIRE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11121,7 +11121,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/restructerrevolution.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/99518961.jpg" width="160" /><br />
       <b>RESTRUCTER REVOLUTION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11132,7 +11132,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/curseofthemaskedbeast.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/94377247.jpg" width="160" /><br />
       <b>CURSE OF THE MASKED BEAST</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11143,7 +11143,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/afterthestruggle.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/25345186.jpg" width="160" /><br />
       <b>AFTER THE STRUGGLE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11156,7 +11156,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/returnofthedoomed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/19827717.jpg" width="160" /><br />
       <b>RETURN OF THE DOOMED</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11167,7 +11167,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskoftheaccursed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56948373.jpg" width="160" /><br />
       <b>MASK OF THE ACCURSED</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11178,7 +11178,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ringofmagnetism.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/20436034.jpg" width="160" /><br />
       <b>RING OF MAGNETISM</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11191,7 +11191,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/stampingdestruction.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/81385346.jpg" width="160" /><br />
       <b>STAMPING DESTRUCTION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11202,7 +11202,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/jambreedingmachine.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/21770260.jpg" width="160" /><br />
       <b>JAM BREEDING MACHINE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11213,7 +11213,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/bookoflife.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/2204140.jpg" width="160" /><br />
       <b>BOOK OF LIFE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11226,7 +11226,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/reinforcementofthearmy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32807846.jpg" width="160" /><br />
       <b>REINFORCEMENT OF THE ARMY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11241,14 +11241,14 @@ Source:          b3.html
       <b>BOOK OF SUN</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5431.bmp</code><br />
+        <code>YGO1 ID:   1325:[2033]</code><br />
+        <code>YGO2 File: 5431.png</code><br />
+        <code>YGO2 ID:   1325:[5431]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/unitedwestand.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56747793.jpg" width="160" /><br />
       <b>UNITED WE STAND</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11261,7 +11261,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/superrejuvenation.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/27770341.jpg" width="160" /><br />
       <b>SUPER REJUVENATION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11272,7 +11272,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/soulofthepure.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/47852924.jpg" width="160" /><br />
       <b>SOUL OF THE PURE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11283,7 +11283,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gracefulcharity.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/79571449.jpg" width="160" /><br />
       <b>GRACEFUL CHARITY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11296,7 +11296,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/alegendaryocean.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/295517.jpg" width="160" /><br />
       <b>A LEGENDARY OCEAN</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11307,7 +11307,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toontableofcontents.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/89997728.jpg" width="160" /><br />
       <b>TOON TABLE OF CONTENTS</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11322,10 +11322,10 @@ Source:          b3.html
       <b>THE SECRET OF THE BUNDIT</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5393.bmp</code><br />
+        <code>YGO1 ID:   1288:[1996]</code><br />
+        <code>YGO2 File: 5393.png</code><br />
+        <code>YGO2 ID:   1288:[5393]</code>
       </small>
     </td>
   </tr>
@@ -11335,14 +11335,14 @@ Source:          b3.html
       <b>SMOKE GERNADE OF THE THIEF</b><br />
       <code>Spell Card</code><br />
       <small>
-        <code>YGO1 File: UNK</code><br />
-        <code>YGO1 ID:   UNK</code><br />
-        <code>YGO2 File: UNK</code><br />
-        <code>YGO2 ID:   UNK</code>
+        <code>YGO1 File: 5389.bmp</code><br />
+        <code>YGO1 ID:   1284:[1992]</code><br />
+        <code>YGO2 File: 5389.png</code><br />
+        <code>YGO2 ID:   1284:[5389]</code>
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/arrayofrevealinglight.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/69296555.jpg" width="160" /><br />
       <b>ARRAY OF REVEALING LIGHT</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11353,7 +11353,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/emergencyprovisions.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53046408.jpg" width="160" /><br />
       <b>EMERGENCY PROVISIONS</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11366,7 +11366,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/pyramidenergy.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76754619.jpg" width="160" /><br />
       <b>PYRAMID ENERGY</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11377,7 +11377,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fusiongate.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/33550694.jpg" width="160" /><br />
       <b>FUSION GATE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11388,7 +11388,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spiritualism.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/15866454.jpg" width="160" /><br />
       <b>SPIRITUALISM</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11401,7 +11401,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magicreflector.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/61844784.jpg" width="160" /><br />
       <b>MAGIC REFLECTOR</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11412,7 +11412,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magepower.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/83746708.jpg" width="160" /><br />
       <b>MAGE POWER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11423,7 +11423,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofdispel.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/20765952.jpg" width="160" /><br />
       <b>MASK OF DISPEL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11436,7 +11436,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shieldsword.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/52097679.jpg" width="160" /><br />
       <b>SHIELD & SWORD</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11447,7 +11447,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/insectbarrier.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/23615409.jpg" width="160" /><br />
       <b>INSECT BARRIER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11458,7 +11458,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/heartofclearwater.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/64801562.jpg" width="160" /><br />
       <b>HEART OF CLEAR WATER</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11471,7 +11471,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/defusion.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/95286165.jpg" width="160" /><br />
       <b>DE-FUSION</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11482,7 +11482,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fusionsage.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/26902560.jpg" width="160" /><br />
       <b>FUSION SAGE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11493,7 +11493,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/fusionswordmurasameblade.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37684215.jpg" width="160" /><br />
       <b>FUSION SWORD MURASAME BLADE</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11506,7 +11506,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/limiterremoval.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/23171610.jpg" width="160" /><br />
       <b>LIMITER REMOVAL</b><br />
       <code>Spell Card</code><br />
       <small>
@@ -11526,7 +11526,7 @@ Source:          b3.html
 <table>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/maskofrestrict.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/29549364.jpg" width="160" /><br />
       <b>MASK OF RESTRICT</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11537,7 +11537,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/robbingoblin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/88279736.jpg" width="160" /><br />
       <b>ROBBIN' GOBLIN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11548,7 +11548,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/royaldecree.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/51452091.jpg" width="160" /><br />
       <b>ROYAL DECREE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11561,7 +11561,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/royalcommand.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/33950246.jpg" width="160" /><br />
       <b>ROYAL COMMAND</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11572,7 +11572,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/destructionpunch.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/5616412.jpg" width="160" /><br />
       <b>DESTRUCTION PUNCH</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11583,7 +11583,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/solemnjudgment.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41420027.jpg" width="160" /><br />
       <b>SOLEMN JUDGMENT</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11596,7 +11596,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/solemnwishes.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/35346968.jpg" width="160" /><br />
       <b>SOLEMN WISHES</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11607,7 +11607,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/gravitybind.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/85742772.jpg" width="160" /><br />
       <b>GRAVITY BIND</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11618,7 +11618,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/minorgoblinofficial.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1918087.jpg" width="160" /><br />
       <b>MINOR GOBLIN OFFICIAL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11631,7 +11631,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shift.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/59560625.jpg" width="160" /><br />
       <b>SHIFT</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11642,7 +11642,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/spiritsinvitation.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/92394653.jpg" width="160" /><br />
       <b>SPIRIT'S INVITATION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11653,7 +11653,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/souldemolition.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/76297408.jpg" width="160" /><br />
       <b>SOUL DEMOLITION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11666,7 +11666,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/toondefense.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/43509019.jpg" width="160" /><br />
       <b>TOON DEFENSE</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11677,7 +11677,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/thedragonsbead.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/92408984.jpg" width="160" /><br />
       <b>THE DRAGON'S BEAD</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11688,7 +11688,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/tornadowall.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/18605135.jpg" width="160" /><br />
       <b>TORNADO WALL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11701,7 +11701,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/needlewall.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/38299233.jpg" width="160" /><br />
       <b>NEEDLE WALL</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11712,7 +11712,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/darkcoffin.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/1804528.jpg" width="160" /><br />
       <b>DARK COFFIN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11723,7 +11723,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/burstbreath.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/80163754.jpg" width="160" /><br />
       <b>BURST BREATH</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11736,7 +11736,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/graverobbersretribution.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/33737664.jpg" width="160" /><br />
       <b>GRAVEROBBER'S RETRIBUTION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11747,7 +11747,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/dropoff.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/55773067.jpg" width="160" /><br />
       <b>DROP OFF</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11758,7 +11758,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/ominousfortunetelling.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/56995655.jpg" width="160" /><br />
       <b>OMINOUS FORTUNETELLING</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11771,7 +11771,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magicjammer.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/77414722.jpg" width="160" /><br />
       <b>MAGIC JAMMER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11782,7 +11782,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/magicthorn.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/53119267.jpg" width="160" /><br />
       <b>MAGIC THORN</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11793,7 +11793,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/blinddestruction.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/32015116.jpg" width="160" /><br />
       <b>BLIND DESTRUCTION</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11806,7 +11806,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/recklessgreed.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/37576645.jpg" width="160" /><br />
       <b>RECKLESS GREED</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11817,7 +11817,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/barkofdarkruler.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/41925941.jpg" width="160" /><br />
       <b>BARK OF DARK RULER</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11828,7 +11828,7 @@ Source:          b3.html
       </small>
     </td>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/shadowofeyes.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/58621589.jpg" width="160" /><br />
       <b>SHADOW OF EYES</b><br />
       <code>Trap Card</code><br />
       <small>
@@ -11841,7 +11841,7 @@ Source:          b3.html
   </tr>
   <tr>
     <td align="center" valign="top" style="padding: 10px;">
-      <img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000004/imgs/disappear.jpg" width="160" /><br />
+      <img src="https://images.ygoprodeck.com/images/cards_small/24623598.jpg" width="160" /><br />
       <b>DISAPPEAR</b><br />
       <code>Trap Card</code><br />
       <small>
