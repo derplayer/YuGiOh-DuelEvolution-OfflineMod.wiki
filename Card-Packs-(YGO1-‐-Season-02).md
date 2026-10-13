@@ -1,6 +1,6 @@
 # Yu-Gi-Oh! Online - Season 2 (第２期)
 
-> Booster Packs 15 to 23 and Beginner's Packs 1 to 3 (November 2005 – October 2006).
+> Booster Packs 15 to 23 and Beginner's Packs 1 to 3 (September 2005 – July 2006).
 
 ---
 
