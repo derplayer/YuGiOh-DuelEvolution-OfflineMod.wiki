@@ -582,7 +582,7 @@ Source:          p00.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p01.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p01.jpg" />
 
 <details>
 <summary><b>View 44 Cards</b></summary>
@@ -1152,7 +1152,7 @@ Source:          p01.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p02.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p02.jpg" />
 
 <details>
 <summary><b>View 44 Cards</b></summary>
@@ -1722,7 +1722,7 @@ Source:          p02.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p03.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p03.jpg" />
 
 <details>
 <summary><b>View 44 Cards</b></summary>
@@ -2292,7 +2292,7 @@ Source:          p03.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p04.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p04.jpg" />
 
 <details>
 <summary><b>View 44 Cards</b></summary>
@@ -2862,7 +2862,7 @@ Source:          p04.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p05.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p05.jpg" />
 
 <details>
 <summary><b>View 51 Cards</b></summary>
@@ -3507,7 +3507,7 @@ Source:          p05.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p06.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p06.jpg" />
 
 <details>
 <summary><b>View 51 Cards</b></summary>
@@ -4157,7 +4157,7 @@ Source:          p06.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p07.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p07.jpg" />
 
 <details>
 <summary><b>View 55 Cards</b></summary>
@@ -4862,7 +4862,7 @@ Source:          p07.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p08.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p08.jpg" />
 
 <details>
 <summary><b>View 55 Cards</b></summary>
@@ -5562,7 +5562,7 @@ Source:          p08.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p09.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p09.jpg" />
 
 <details>
 <summary><b>View 55 Cards</b></summary>
@@ -6262,7 +6262,7 @@ Source:          p09.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p10.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p10.jpg" />
 
 <details>
 <summary><b>View 55 Cards</b></summary>
@@ -6972,7 +6972,7 @@ Source:          p10.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p11.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p11.jpg" />
 
 <details>
 <summary><b>View 45 Cards</b></summary>
@@ -7562,7 +7562,7 @@ Source:          p11.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p12.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p12.jpg" />
 
 <details>
 <summary><b>View 45 Cards</b></summary>
@@ -8147,7 +8147,7 @@ Source:          p12.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p13.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p13.jpg" />
 
 <details>
 <summary><b>View 46 Cards</b></summary>
@@ -8762,7 +8762,7 @@ Source:          p13.html
 
 > A rearranged pack comprising of season 1 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p14.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p14.jpg" />
 
 <details>
 <summary><b>View 47 Cards</b></summary>
@@ -9382,7 +9382,7 @@ Source:          p14.html
 
 > A rearranged pack comprising of season 2 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p15.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p15.jpg" />
 
 <details>
 <summary><b>View 54 Cards</b></summary>
@@ -10072,7 +10072,7 @@ Source:          p15.html
 
 > A rearranged pack comprising of season 2 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p16.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p16.jpg" />
 
 <details>
 <summary><b>View 53 Cards</b></summary>
@@ -10747,7 +10747,7 @@ Source:          p16.html
 
 > A rearranged pack comprising of season 2 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p17.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p17.jpg" />
 
 <details>
 <summary><b>View 52 Cards</b></summary>
@@ -11407,7 +11407,7 @@ Source:          p17.html
 
 > A rearranged pack comprising of season 2 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p18.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p18.jpg" />
 
 <details>
 <summary><b>View 52 Cards</b></summary>
@@ -12062,7 +12062,7 @@ Source:          p18.html
 
 > A rearranged pack comprising of season 2 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p19.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p19.jpg" />
 
 <details>
 <summary><b>View 53 Cards</b></summary>
@@ -12752,7 +12752,7 @@ Source:          p19.html
 
 > A rearranged pack comprising of season 2 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p20.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p20.jpg" />
 
 <details>
 <summary><b>View 52 Cards</b></summary>
@@ -13417,7 +13417,7 @@ Source:          p20.html
 
 > A rearranged pack comprising of season 2 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p21.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p21.jpg" />
 
 <details>
 <summary><b>View 51 Cards</b></summary>
@@ -14072,7 +14072,7 @@ Source:          p21.html
 
 > A rearranged pack comprising of season 2 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p22.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p22.jpg" />
 
 <details>
 <summary><b>View 53 Cards</b></summary>
@@ -14752,7 +14752,7 @@ Source:          p22.html
 
 > A rearranged pack comprising of season 2 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p23.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p23.jpg" />
 
 <details>
 <summary><b>View 55 Cards</b></summary>
@@ -15452,7 +15452,7 @@ Source:          p23.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p24.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p24.jpg" />
 
 <details>
 <summary><b>View 58 Cards</b></summary>
@@ -16207,7 +16207,7 @@ Source:          p24.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p25.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p25.jpg" />
 
 <details>
 <summary><b>View 55 Cards</b></summary>
@@ -16932,7 +16932,7 @@ Source:          p25.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p26.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p26.jpg" />
 
 <details>
 <summary><b>View 56 Cards</b></summary>
@@ -17632,7 +17632,7 @@ Source:          p26.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p27.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p27.jpg" />
 
 <details>
 <summary><b>View 58 Cards</b></summary>
@@ -18392,7 +18392,7 @@ Source:          p27.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p28.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p28.jpg" />
 
 <details>
 <summary><b>View 50 Cards</b></summary>
@@ -19032,7 +19032,7 @@ Source:          p28.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p29.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p29.jpg" />
 
 <details>
 <summary><b>View 51 Cards</b></summary>
@@ -19692,7 +19692,7 @@ Source:          p29.html
 
 > A rearranged pack comprising of season 3 Cards.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/p30.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/p30.jpg" />
 
 <details>
 <summary><b>View 53 Cards</b></summary>
@@ -20387,7 +20387,7 @@ Source:          p30.html
 
 > A pack perfect for Novice Duelists comprising of cards from seasons 1 to 3.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/b1.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/b1.jpg" />
 
 <details>
 <summary><b>View 166 Cards</b></summary>
@@ -22387,7 +22387,7 @@ Source:          b1.html
 
 > A pack perfect for Novice Duelists comprising of cards from seasons 1 to 3.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/b2.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/b2.jpg" />
 
 <details>
 <summary><b>View 158 Cards</b></summary>
@@ -24292,7 +24292,7 @@ Source:          b2.html
 
 > A pack perfect for Novice Duelists comprising of cards from seasons 1 to 3.
 
-<img src="http://www.geocities.jp/yugiohonlinepart000003/imgs/b3.jpg" />
+<img src="https://web.archive.org/web/2012/http://www.geocities.jp/yugiohonlinepart000003/imgs/b3.jpg" />
 
 <details>
 <summary><b>View 157 Cards</b></summary>
